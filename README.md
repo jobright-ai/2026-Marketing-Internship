@@ -57,12 +57,13 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[MediaMaxxing](https://mediamaxxing.com)** | **[Social Media Marketing and Growth Intern](https://jobright.ai/jobs/info/6b0b6601a30f88bec139d4dd?utm_campaign=1065&utm_source=git)** | Miami, FL, United States | On Site | Nov 28 |
 | **[Electro](electrogum.com)** | **[Social Media & NIL Athlete Relations Intern](https://jobright.ai/jobs/info/6b0b4eff4f5bb7ef3fe16f3d?utm_campaign=1065&utm_source=git)** | United States | Remote | Nov 28 |
 | **[ARTPEEK](https://peekbox.art-peek.com/)** | **[Social Media Marketing Intern](https://jobright.ai/jobs/info/6b0b48db4f5bb7ef3fe16f1f?utm_campaign=1065&utm_source=git)** | Chicago, IL, United States | Hybrid | Nov 28 |
 | **[Forwards Fund](https://forwardsfund.com)** | **[Ambassador Program Intern](https://jobright.ai/jobs/info/6b0b2a2b5f0c27a3a3cefb20?utm_campaign=1065&utm_source=git)** | Austin, TX, United States | On Site | Nov 28 |
-| **[Sanofi](https://www.sanofi.com)** | **[2027 Summer Intern Commercial Graduate Program Associate, General Medicines, Morristown, NJ](https://jobright.ai/jobs/info/6b0a24605f0c27a3a3ceded0?utm_campaign=1065&utm_source=git)** | Morristown, NJ, United States | On Site | Nov 28 |
+| **[Sanofi](https://www.sanofi.com)** | **[2027 Summer Intern Commercial Graduate Program Associate, Vaccines, Morristown, NJ](https://jobright.ai/jobs/info/6b0a246462c6023db3023a16?utm_campaign=1065&utm_source=git)** | Morristown, NJ, United States | On Site | Nov 28 |
 | ↳ | **[2027 Summer Intern Commercial Graduate Program Associate, Specialty Care, Cambridge, MA](https://jobright.ai/jobs/info/6b0a24780dcf7f64923b6564?utm_campaign=1065&utm_source=git)** | Cambridge, MA, United States | On Site | Nov 28 |
-| ↳ | **[2027 Summer Intern Commercial Graduate Program Associate, Vaccines, Morristown, NJ](https://jobright.ai/jobs/info/6b0a246462c6023db3023a16?utm_campaign=1065&utm_source=git)** | Morristown, NJ, United States | On Site | Nov 28 |
+| ↳ | **[2027 Summer Intern Commercial Graduate Program Associate, General Medicines, Morristown, NJ](https://jobright.ai/jobs/info/6b0a24605f0c27a3a3ceded0?utm_campaign=1065&utm_source=git)** | Morristown, NJ, United States | On Site | Nov 28 |
 | **[Shure](http://www.shure.com)** | **[Global Marketing Intern (Events & Content Small Scale)](https://jobright.ai/jobs/info/6a99a2dfad752e2ad5500ce1?utm_campaign=1065&utm_source=git)** | Niles, IL, United States | Hybrid | Nov 28 |
 | **[Electro](electrogum.com)** | **[Social Media & Athlete Content Intern](https://jobright.ai/jobs/info/6b0b02bd2baa9fb07ea4aac7?utm_campaign=1065&utm_source=git)** | United States | Remote | Nov 28 |
 | **[David Zwirner](http://www.davidzwirner.com/)** | **[Events Intern](https://jobright.ai/jobs/info/6af790053ba46d7b6c1680da?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Nov 28 |
@@ -83,7 +84,7 @@ For a complete list, click the following sortable link below:
 | **[Reply](http://www.reply.com)** | **[Social Network Intern](https://jobright.ai/jobs/info/6a9061c7a198864866760b0c?utm_campaign=1065&utm_source=git)** | Chicago, IL, United States | On Site | Nov 28 |
 | ↳ | **[Social Network Intern](https://jobright.ai/jobs/info/6ad14b94e2d41540d4a6fc49?utm_campaign=1065&utm_source=git)** | Chicago, IL, United States | On Site | Nov 28 |
 | **[Huntington National Bank](http://www.huntington.com)** | **[Summer 2027 Social Media Internship](https://jobright.ai/jobs/info/6a99d357ad752e2ad55023bf?utm_campaign=1065&utm_source=git)** | Columbus, OH, United States | On Site | Nov 28 |
-| **[The Marzetti Company](http://www.marzetticompany.com)** | **[MBA - Brand Management Internship - Summer 2027](https://jobright.ai/jobs/info/6ab55ae4c6fe0dec811a0a8a?utm_campaign=1065&utm_source=git)** | Columbus, OH, United States | On Site | Nov 28 |
+| **[The Marzetti Company](http://www.marzetticompany.com)** | **[MBA - Brand Management Internship - Summer 2027](https://jobright.ai/jobs/info/6ab56097d85922de20ce0c2d?utm_campaign=1065&utm_source=git)** | Columbus, OH, United States | On Site | Nov 28 |
 | **[Allied Solutions LLC](http://www.alliedsolutions.net/)** | **[Field Communications Intern](https://jobright.ai/jobs/info/6ad13103a4f99fef81942912?utm_campaign=1065&utm_source=git)** | Saint Paul, MN, United States | On Site | Nov 28 |
 | **[Center for Internet Security](http://cisecurity.org/)** | **[Marketing Operations Intern - Remote](https://jobright.ai/jobs/info/6aee2d51e0c9de7b05f8b8a9?utm_campaign=1065&utm_source=git)** | United States | Remote | Nov 28 |
 | **[Holmes Murphy](http://www.holmesmurphy.com/)** | **[Marketing Intern - Summer 2027](https://jobright.ai/jobs/info/6ad10cc718608b6f36f80f52?utm_campaign=1065&utm_source=git)** | West Des Moines, IA, United States | On Site | Nov 28 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Tri Delta](https://www.tridelta.org)** | **[Merchandising Intern](https://jobright.ai/jobs/info/6b095fefb80cc2b409d8445f?utm_campaign=1065&utm_source=git)** | Dallas, TX, United States | Remote | Nov 27 |
 | **[International Rescue Committee](http://www.rescue.org)** | **[Spring 2027: IRC San Diego - Communications and Development Intern (Unpaid)](https://jobright.ai/jobs/info/6b011521a512f514bbde248f?utm_campaign=1065&utm_source=git)** | San Diego, CA, United States | Hybrid | Nov 27 |
 | **[Q2](https://www.q2.com)** | **[2027 Summer Internship - Marketing](https://jobright.ai/jobs/info/6ad13fc0a4f99fef819430d4?utm_campaign=1065&utm_source=git)** | Austin, TX, United States | On Site | Nov 27 |
-| **[TikTok](https://www.tiktok.com)** | **[Category Manager Intern (TikTok Shop - Operations, Beauty, Food & Beverage) - 2027 Summer (MBA)](https://jobright.ai/jobs/info/6ab495367bd081371331806b?utm_campaign=1065&utm_source=git)** | Los Angeles, CA, United States | On Site | Nov 27 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
