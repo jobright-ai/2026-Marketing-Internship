@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[ejobs Finland](http://www.ejobs.fi/)** | **[Social Media Intern](https://jobright.ai/jobs/info/6b0c14592baa9fb07ea4c128?utm_campaign=1065&utm_source=git)** | Miami, FL, United States | Hybrid | Nov 29 |
+| **[Travelpro Products, Inc.](http://www.travelpro.com)** | **[Social Media & Content Intern](https://jobright.ai/jobs/info/6acfc837fe7a9bd5a6b99f5b?utm_campaign=1065&utm_source=git)** | Boca Raton, FL, United States | Hybrid | Nov 29 |
 | **[TikTok](https://www.tiktok.com)** | **[Campaign Traffic Strategy & Operations Project Intern (TikTok Shop - US Operation) - 2026 Start (BS/MS)](https://jobright.ai/jobs/info/6a3e1e6c122f340d29cf2b04?utm_campaign=1065&utm_source=git)** | Seattle, WA, United States | On Site | Nov 29 |
 | **[Lockton](https://global.lockton.com)** | **[Summer 2027 Market Strategy and Engagement Internship](https://jobright.ai/jobs/info/6ab6f7c581e327c4bf20207a?utm_campaign=1065&utm_source=git)** | Kansas City, MO, United States | On Site | Nov 29 |
 | **[Bobcat Company](https://www.bobcat.com)** | **[Marketing Student Experience - Summer 2027 Job Details / Doosan Corp](https://jobright.ai/jobs/info/6af904fc9501ee962015def7?utm_campaign=1065&utm_source=git)** | West Fargo, ND, United States | On Site | Nov 29 |
@@ -74,7 +76,6 @@ For a complete list, click the following sortable link below:
 | **[Forwards Fund](https://forwardsfund.com)** | **[Ambassador Program Intern](https://jobright.ai/jobs/info/6b0b2a2b5f0c27a3a3cefb20?utm_campaign=1065&utm_source=git)** | Austin, TX, United States | On Site | Nov 28 |
 | **[Atlas Copco Group](https://www.atlascopcogroup.com)** | **[Product Marketing Intern - Rock Hill, SC](https://jobright.ai/jobs/info/6aee6172e0c9de7b05f8e822?utm_campaign=1065&utm_source=git)** | Rock Hill, SC, United States | Hybrid | Nov 28 |
 | **[Shure](http://www.shure.com)** | **[Global Marketing Intern (Events & Content Small Scale)](https://jobright.ai/jobs/info/6a989de9c8ed473c5c765209?utm_campaign=1065&utm_source=git)** | Niles, IL, United States | Hybrid | Nov 28 |
-| **[Electro](electrogum.com)** | **[Social Media & Athlete Content Intern](https://jobright.ai/jobs/info/6b0b02bd2baa9fb07ea4aac7?utm_campaign=1065&utm_source=git)** | United States | Remote | Nov 28 |
 | **[David Zwirner](http://www.davidzwirner.com/)** | **[Events Intern](https://jobright.ai/jobs/info/6af790053ba46d7b6c1680da?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Nov 28 |
 | **[SouthState Bank](https://southstatebank.com)** | **[Summer 2027 Marketing and Communications Banking Intern (Remote)](https://jobright.ai/jobs/info/6ab426d10e0ae54eeea46ea6?utm_campaign=1065&utm_source=git)** | Virginia, United States | Remote | Nov 28 |
 | **[Diversified Energy Company](https://www.div.energy/)** | **[2027 Summer Intern- Marketing/ Trading](https://jobright.ai/jobs/info/6ad2db2f810010ec72f5a6ee?utm_campaign=1065&utm_source=git)** | Lexington, KY, United States | On Site | Nov 28 |
@@ -106,7 +107,7 @@ For a complete list, click the following sortable link below:
 | ↳ | **[PCL Category Project Intern (TikTok Shop - Home & Kitchen - US Operation) - 2026 Start (BS) - 2027 Start](https://jobright.ai/jobs/info/6ae553a3d45dc30fb7d36646?utm_campaign=1065&utm_source=git)** | Seattle, WA, United States | On Site | Nov 28 |
 | **[Intuitive](https://www.intuitive.com/)** | **[Marketing Events Intern](https://jobright.ai/jobs/info/6b0aa887b80cc2b409d87a7d?utm_campaign=1065&utm_source=git)** | Sunnyvale, CA, United States | On Site | Nov 28 |
 | **[Clera](https://www.getclera.com/)** | **[Growth & Marketing Intern / New-Grad](https://jobright.ai/jobs/info/6b0bae834f5bb7ef3fe17847?utm_campaign=1065&utm_source=git)** | San Francisco, CA, United States | On Site | Nov 28 |
-| **[Meritage Homes](https://www.meritagehomes.com)** | **[Marketing Internship](https://jobright.ai/jobs/info/6ae861b96c51033758f3ff10?utm_campaign=1065&utm_source=git)** | Jacksonville, FL, United States | On Site | Nov 28 |
+| **[Meritage Homes](https://www.meritagehomes.com)** | **[Marketing Internship](https://jobright.ai/jobs/info/6ad15d603d3a5aa909b3a19e?utm_campaign=1065&utm_source=git)** | Jacksonville, FL, United States | On Site | Nov 28 |
 | **[TikTok](https://www.tiktok.com)** | **[Dine-In Creator Operations Intern (TikTok Local Services) - 2027 Start](https://jobright.ai/jobs/info/6aee71ecbd2f33eea72dc396?utm_campaign=1065&utm_source=git)** | Los Angeles, United States | On Site | Nov 28 |
 | **[Omnicom](https://www.omc.com)** | **[Intern, Corporate & Public Affairs](https://jobright.ai/jobs/info/6aee1764bd2f33eea72d70e0?utm_campaign=1065&utm_source=git)** | Washington, DC, United States | Hybrid | Nov 28 |
 | ↳ | **[Intern, Social & Influencer](https://jobright.ai/jobs/info/6aee171bc7498922fe0c7a66?utm_campaign=1065&utm_source=git)** | Washington, DC, United States | Hybrid | Nov 28 |
@@ -146,7 +147,7 @@ For a complete list, click the following sortable link below:
 | **[Talbert, Bright & Ellington](http://tbeclt.com/)** | **[Marketing Intern](https://jobright.ai/jobs/info/6b09a3e3aaf0c31c7c96f754?utm_campaign=1065&utm_source=git)** | Charlotte, NC, United States | On Site | Nov 27 |
 | **[Amcor](http://www.amcor.com/)** | **[Intern - Corporate Communications](https://jobright.ai/jobs/info/6aed0e34a9ea762a0409499b?utm_campaign=1065&utm_source=git)** | Manchester, MI, United States | Hybrid | Nov 27 |
 | **[Zipline](https://www.zipline.com)** | **[Commercial Marketplace Strategy and Operations Intern MBA (Spring 2027)](https://jobright.ai/jobs/info/6a992c9c138838706058ca20?utm_campaign=1065&utm_source=git)** | South San Francisco, CA, United States | On Site | Nov 27 |
-| **[WSFS Bank](http://www.wsfsbank.com/)** | **[2027 Summer Internship - Marketing and Communications](https://jobright.ai/jobs/info/6ad11ead18608b6f36f81a87?utm_campaign=1065&utm_source=git)** | Philadelphia, PA, United States | On Site | Nov 27 |
+| **[WSFS Bank](http://www.wsfsbank.com/)** | **[2027 Summer Internship - Marketing and Communications](https://jobright.ai/jobs/info/6ad1072b18608b6f36f80cce?utm_campaign=1065&utm_source=git)** | Philadelphia, PA, United States | On Site | Nov 27 |
 | **[Holmes Murphy](http://www.holmesmurphy.com/)** | **[Event Management Intern - Summer 2027](https://jobright.ai/jobs/info/6ad10ca7256e49282e6520f9?utm_campaign=1065&utm_source=git)** | West Des Moines, IA, United States | On Site | Nov 27 |
 | **[Walbridge](http://www.walbridge.com)** | **[Communications Intern](https://jobright.ai/jobs/info/6aed03d4a9ea762a0409426c?utm_campaign=1065&utm_source=git)** | Detroit, MI, United States | On Site | Nov 27 |
 | **[Mawave](https://mawave.de)** | **[Minijob Social Media - Reddit Redakteur (m/w/d)](https://jobright.ai/jobs/info/6b09932062c6023db3021af7?utm_campaign=1065&utm_source=git)** | United States | Remote | Nov 27 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Daiichi Sankyo](https://daiichisankyo.us)** | **[Omnichannel Marketing Intern](https://jobright.ai/jobs/info/6b0991500dcf7f64923b43a6?utm_campaign=1065&utm_source=git)** | Basking Ridge, NJ, United States | On Site | Nov 27 |
 | **[Matte PR](http://mattepr.com)** | **[Public Relations Intern (Co-op)](https://jobright.ai/jobs/info/6b098c87b80cc2b409d84a9f?utm_campaign=1065&utm_source=git)** | Toronto, ON, Canada | Remote | Nov 27 |
 | **[Amazon](https://amazon.com)** | **[Communications Assistant Summer Intern – Summer 2027](https://jobright.ai/jobs/info/6acfc5b22cc4e9d17e90a585?utm_campaign=1065&utm_source=git)** | Seattle, WA, United States | On Site | Nov 27 |
-| **[Siemens Digital Industries Software](https://www.sw.siemens.com/)** | **[Strategic Student Program: Search Marketing Intern (CMMK, Spring 2027)](https://jobright.ai/jobs/info/6acc6f02002e496d4beee856?utm_campaign=1065&utm_source=git)** | United States | Remote | Nov 27 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
