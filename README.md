@@ -71,14 +71,14 @@ For a complete list, click the following sortable link below:
 | **[The Post and Courier](http://www.postandcourier.com/)** | **[The Post and Courier Marketing and Graphics Design Intern - USCB](https://jobright.ai/jobs/info/6a54d0c781744f383a3134f5?utm_campaign=1065&utm_source=git)** | Bluffton, SC, United States | On Site | Nov 29 |
 | **[BNSF Railway](http://www.bnsf.com/)** | **[Marketing (B2B) Summer Intern 2027](https://jobright.ai/jobs/info/6a9e8334a7ba386c5d672601?utm_campaign=1065&utm_source=git)** | Fort Worth, TX, United States | Hybrid | Nov 29 |
 | **[The IRONMAN Group](https://www.ironman.com/)** | **[Marketing Intern - North America](https://jobright.ai/jobs/info/6a94ec649864261ccd2a4b7e?utm_campaign=1065&utm_source=git)** | Tampa, FL, United States | On Site | Nov 29 |
-| **[D.R. Horton](http://drhorton.com)** | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6afe63de4ab3081626ab12b9?utm_campaign=1065&utm_source=git)** | Knoxville, TN, United States | On Site | Nov 29 |
-| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6aadacce3dbb1f8967ceef28?utm_campaign=1065&utm_source=git)** | IN-Indianapolis | On Site | Nov 29 |
-| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6ac0337fd9621c5b28396eba?utm_campaign=1065&utm_source=git)** | Greenville, South Carolina, United States | On Site | Nov 29 |
-| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6b05a3ad0a025d0ca4ff405f?utm_campaign=1065&utm_source=git)** | Indianapolis, IN, United States | On Site | Nov 29 |
-| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6aa1781f500b01124c77cca9?utm_campaign=1065&utm_source=git)** | Florida, United States | On Site | Nov 29 |
-| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6abaa3d4ee0b348be729a9f8?utm_campaign=1065&utm_source=git)** | Mason, OH, United States | On Site | Nov 29 |
-| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6abfe9708ff3fb9b3bc798ad?utm_campaign=1065&utm_source=git)** | High Point, North Carolina, United States | On Site | Nov 29 |
+| **[D.R. Horton](http://drhorton.com)** | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6abaa3d4ee0b348be729a9f8?utm_campaign=1065&utm_source=git)** | Mason, OH, United States | On Site | Nov 29 |
 | ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6ab4c62e3362fb9a8705f0a5?utm_campaign=1065&utm_source=git)** | Smyrna, Delaware, United States | On Site | Nov 29 |
+| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6ab4b2a13362fb9a8705ef19?utm_campaign=1065&utm_source=git)** | Greenville, South Carolina, United States | On Site | Nov 29 |
+| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6aa1781f500b01124c77cca9?utm_campaign=1065&utm_source=git)** | Florida, United States | On Site | Nov 29 |
+| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6aa177e13272060a8e3efe84?utm_campaign=1065&utm_source=git)** | Knoxville, TN, United States | On Site | Nov 29 |
+| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6aadacce3dbb1f8967ceef28?utm_campaign=1065&utm_source=git)** | IN-Indianapolis | On Site | Nov 29 |
+| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6abfea15372c01f6cd7297a9?utm_campaign=1065&utm_source=git)** | High Point, North Carolina, United States | On Site | Nov 29 |
+| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6b05a3ad0a025d0ca4ff405f?utm_campaign=1065&utm_source=git)** | Indianapolis, IN, United States | On Site | Nov 29 |
 | **[Orgill](https://orgill.com)** | **[Intern-Merchandising and Supply Chain](https://jobright.ai/jobs/info/6aac14132e757fcb5c8b3978?utm_campaign=1065&utm_source=git)** | Collierville, TN, United States | On Site | Nov 29 |
 | **[Momentive](https://www.momentive.com/)** | **[Summer 2027 Intern - Coatings Marketing](https://jobright.ai/jobs/info/6a9931218974952dfc949c39?utm_campaign=1065&utm_source=git)** | Niskayuna, NY, United States | On Site | Nov 29 |
 | **[Fanatics](http://www.fanaticsinc.com)** | **[Summer 2027 Internship - Athlete Partnerships Planner Intern](https://jobright.ai/jobs/info/6af9ad2fa68705504beba380?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Nov 29 |
