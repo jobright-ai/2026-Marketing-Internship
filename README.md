@@ -57,6 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[dataing](https://www.dataing.io/)** | **[Marketing Intern -- Content💘](https://jobright.ai/jobs/info/6b10f4977b95ec2d6bf96f39?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 02 |
+| **[Biggbell.com](https://www.biggbell.com)** | **[International Brand Partnerships & Success Internship](https://jobright.ai/jobs/info/6b10f37ea82eed946e87684e?utm_campaign=1065&utm_source=git)** | New York, NY, United States | Remote | Dec 02 |
+| **[Systems Engineering](https://www.systemsengineering.com/)** | **[Marketing Internship](https://jobright.ai/jobs/info/6b1094e46429fb42eecf9e54?utm_campaign=1065&utm_source=git)** | Portland, ME, United States | Hybrid | Dec 02 |
 | **[Electro](electrogum.com)** | **[Social Media & Sports Brand Marketing Intern](https://jobright.ai/jobs/info/6b10e1dd277b2b5c22f4a16b?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 02 |
 | **[Vent Now](https://www.ventnow.ai/)** | **[GTM Internship](https://jobright.ai/jobs/info/6b10dd393cc7346fb0b2a478?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 02 |
 | **[Electro](electrogum.com)** | **[Social Media & College Sports Marketing Intern](https://jobright.ai/jobs/info/6b10dcec277b2b5c22f4a051?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 02 |
@@ -71,20 +74,19 @@ For a complete list, click the following sortable link below:
 | **[Yelp](https://www.yelp.com)** | **[Community Intern, Cleveland](https://jobright.ai/jobs/info/6b108503311724ec505fa4f7?utm_campaign=1065&utm_source=git)** | Cleveland, OH, United States | Remote | Dec 02 |
 | **[SRS Real Estate Partners](http://srsre.com/)** | **[Intern](https://jobright.ai/jobs/info/6b05b0822835ccc63ff53c8a?utm_campaign=1065&utm_source=git)** | Fort Lauderdale, FL, United States | On Site | Dec 02 |
 | **[Ferris State University](http://www.ferris.edu)** | **[Housing Marketing & Communications Intern (Student Position)](https://jobright.ai/jobs/info/6b10b55a21c4a2a667e93991?utm_campaign=1065&utm_source=git)** | Big Rapids, MI, United States | On Site | Dec 02 |
-| **[Samantha Siu New York](https://www.samanthasiu.com)** | **[Social Media Marketing Intern](https://jobright.ai/jobs/info/6b10d06ea82eed946e875f65?utm_campaign=1065&utm_source=git)** | New York City metropolitan area, United States | Hybrid | Dec 02 |
 | **[Art and Wellness Enterprises](https://aweoffice.org)** | **[Art Bridges Academic Year 2027-28 Marketing & Communications Internship](https://jobright.ai/jobs/info/6aff2b9aaea17e3f50eae098?utm_campaign=1065&utm_source=git)** | Bentonville, AR, United States | Hybrid | Dec 02 |
 | **[Dakota College at Bottineau](https://www.dakotacollege.edu/)** | **[Marketing & Communications Intern](https://jobright.ai/jobs/info/6b10b20b3cc7346fb0b290de?utm_campaign=1065&utm_source=git)** | Fargo, ND, United States | On Site | Dec 02 |
 | **[Servco Pacific Inc.](http://www.servco.com)** | **[2027 Summer Intern - Marketing AI Creative Intelligence](https://jobright.ai/jobs/info/6b04ae5758147eafa29951c0?utm_campaign=1065&utm_source=git)** | Honolulu, HI, United States | On Site | Dec 02 |
 | **[J Street](https://jstreet.org/)** | **[Communications Intern](https://jobright.ai/jobs/info/6b1068ad6aaa284d4e201f38?utm_campaign=1065&utm_source=git)** | Washington, DC, United States | Remote | Dec 02 |
 | **[Guarantee Electrical Company](http://geco.com)** | **[Marketing Technology Intern](https://jobright.ai/jobs/info/6adbf74b9e3e874dbfba2cdb?utm_campaign=1065&utm_source=git)** | Denver, CO, United States | On Site | Dec 02 |
-| **[State Farm Agent](https://www.statefarm.com/)** | **[Future Opening:  Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a5646b953b3962b910af106?utm_campaign=1065&utm_source=git)** | Vestal, NY, United States | On Site | Dec 02 |
+| **[State Farm Agent](https://www.statefarm.com/)** | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a551262377f983ce8a97987?utm_campaign=1065&utm_source=git)** | San Lorenzo, CA, United States | On Site | Dec 02 |
+| ↳ | **[Future Opening:  Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a5646b953b3962b910af106?utm_campaign=1065&utm_source=git)** | Vestal, NY, United States | On Site | Dec 02 |
 | ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a5ddcdbf3674a0545d256ff?utm_campaign=1065&utm_source=git)** | Raytown, MO, United States | On Site | Dec 02 |
-| ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a551262377f983ce8a97987?utm_campaign=1065&utm_source=git)** | San Lorenzo, CA, United States | On Site | Dec 02 |
+| ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a53174f8576ec69c014e979?utm_campaign=1065&utm_source=git)** | Columbus, GA, United States | On Site | Dec 02 |
 | ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a51af718d7d3e6cf1cc1071?utm_campaign=1065&utm_source=git)** | Garner, NC, United States | On Site | Dec 02 |
 | ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a59ca4e686b4755d1e11d45?utm_campaign=1065&utm_source=git)** | Riverside, CA, United States | On Site | Dec 02 |
-| ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a53174f8576ec69c014e979?utm_campaign=1065&utm_source=git)** | Columbus, GA, United States | On Site | Dec 02 |
-| ↳ | **[Future Opening:  Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a5d32eb856af468ab0106af?utm_campaign=1065&utm_source=git)** | Jackson, GA, United States | On Site | Dec 02 |
 | ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a5c1953686b4755d1e1af17?utm_campaign=1065&utm_source=git)** | Clarkston, MI, United States | On Site | Dec 02 |
+| ↳ | **[Future Opening:  Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a5d32eb856af468ab0106af?utm_campaign=1065&utm_source=git)** | Jackson, GA, United States | On Site | Dec 02 |
 | **[Kuvare Holdings](http://kuvare.com/)** | **[Intern - Marketing Summer 2027](https://jobright.ai/jobs/info/6b107eec9889c8801051a957?utm_campaign=1065&utm_source=git)** | Cedar Rapids, IA, United States | On Site | Dec 02 |
 | **[North Carolina State University](http://www.ncsu.edu)** | **[Event Coordinator Intern](https://jobright.ai/jobs/info/6b10a8fd54b2ba99e32cc149?utm_campaign=1065&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 02 |
 | **[Pull Public Relations](http://pull-pr.com)** | **[PR Intern - Spring 2027](https://jobright.ai/jobs/info/6b10a8a021c4a2a667e9350f?utm_campaign=1065&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 02 |
@@ -107,17 +109,17 @@ For a complete list, click the following sortable link below:
 | **[Electro](electrogum.com)** | **[Social Media Marketing Intern (Sports)](https://jobright.ai/jobs/info/6b1098176429fb42eecfa22b?utm_campaign=1065&utm_source=git)** | California, United States | Remote | Dec 02 |
 | **[Democratic Governors Association (DGA)](https://democraticgovernors.org)** | **[Spring 2026 Fundraising Internship](https://jobright.ai/jobs/info/6b10947d47161f4e18f5d48b?utm_campaign=1065&utm_source=git)** | Washington, DC, United States | Remote | Dec 02 |
 | **[CUDDLY](http://www.cuddly.com)** | **[Social Media Marketing Intern](https://jobright.ai/jobs/info/6b10960e6429fb42eecf9f80?utm_campaign=1065&utm_source=git)** | Grapevine, TX, United States | Hybrid | Dec 02 |
-| **[Staples](http://www.staples.com)** | **[Print & Marketing Services Merchandising Intern - June 2027](https://jobright.ai/jobs/info/6b10891b311724ec505fa95c?utm_campaign=1065&utm_source=git)** | Framingham, MA, United States | Hybrid | Dec 02 |
-| ↳ | **[Print & Marketing Services Merchandising Intern - June 2027](https://jobright.ai/jobs/info/6b10920a6429fb42eecf9cb0?utm_campaign=1065&utm_source=git)** | Framingham, MA, United States | Hybrid | Dec 02 |
+| **[Staples](http://www.staples.com)** | **[Print & Marketing Services Merchandising Intern - June 2027](https://jobright.ai/jobs/info/6b10920a6429fb42eecf9cb0?utm_campaign=1065&utm_source=git)** | Framingham, MA, United States | Hybrid | Dec 02 |
+| ↳ | **[Print & Marketing Services Merchandising Intern - June 2027](https://jobright.ai/jobs/info/6b108926311724ec505fa96d?utm_campaign=1065&utm_source=git)** | Framingham, MA, United States | Hybrid | Dec 02 |
 | **[Anderson Group Public Relations](https://andersongrouppr.com/)** | **[Winter Internship - Public Relations](https://jobright.ai/jobs/info/6b1093ce47161f4e18f5d416?utm_campaign=1065&utm_source=git)** | Los Angeles metropolitan area, United States | On Site | Dec 02 |
 | **[Live Nation Entertainment](https://www.livenationentertainment.com)** | **[Marketing Intern](https://jobright.ai/jobs/info/6b0dbce1621caf01dbd9df3f?utm_campaign=1065&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 02 |
-| ↳ | **[Marketing Intern](https://jobright.ai/jobs/info/6b1095588ada6a6f3d8d90a6?utm_campaign=1065&utm_source=git)** | Las Vegas, NV, United States | On Site | Dec 02 |
-| ↳ | **[Marketing Intern](https://jobright.ai/jobs/info/6b0dbd004ecd54c2a7eca569?utm_campaign=1065&utm_source=git)** | San Diego, CA, United States | Hybrid | Dec 02 |
+| ↳ | **[Marketing Intern](https://jobright.ai/jobs/info/6b0d347d39539c788e6d8b97?utm_campaign=1065&utm_source=git)** | New Orleans, LA, United States | On Site | Dec 02 |
 | ↳ | **[Marketing Intern](https://jobright.ai/jobs/info/6b0d3485621caf01dbd9b28f?utm_campaign=1065&utm_source=git)** | Minneapolis, MN, United States | Hybrid | Dec 02 |
+| ↳ | **[Marketing Intern](https://jobright.ai/jobs/info/6b0dbcf1f91499900ee58f37?utm_campaign=1065&utm_source=git)** | Phoenix, AZ, United States | Hybrid | Dec 02 |
 | ↳ | **[Marketing Intern](https://jobright.ai/jobs/info/6b0d349773801517ffcc3f2e?utm_campaign=1065&utm_source=git)** | Chicago, IL, United States | On Site | Dec 02 |
 | ↳ | **[Marketing Intern](https://jobright.ai/jobs/info/6b0d34ad4ecd54c2a7ec7830?utm_campaign=1065&utm_source=git)** | University City, MO, United States | Hybrid | Dec 02 |
-| ↳ | **[Marketing Intern](https://jobright.ai/jobs/info/6b0d347d39539c788e6d8b97?utm_campaign=1065&utm_source=git)** | New Orleans, LA, United States | On Site | Dec 02 |
-| ↳ | **[Marketing Intern](https://jobright.ai/jobs/info/6b0dbcf1f91499900ee58f37?utm_campaign=1065&utm_source=git)** | Phoenix, AZ, United States | Hybrid | Dec 02 |
+| ↳ | **[Marketing Intern](https://jobright.ai/jobs/info/6b1095588ada6a6f3d8d90a6?utm_campaign=1065&utm_source=git)** | Las Vegas, NV, United States | On Site | Dec 02 |
+| ↳ | **[Marketing Intern](https://jobright.ai/jobs/info/6b0dbd004ecd54c2a7eca569?utm_campaign=1065&utm_source=git)** | San Diego, CA, United States | Hybrid | Dec 02 |
 | **[Electro](electrogum.com)** | **[Social Media Partnerships Intern](https://jobright.ai/jobs/info/6b1093b88ada6a6f3d8d8f6a?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 02 |
 | **[Nabors Industries](http://www.nabors.com)** | **[Intern - Corporate Communications](https://jobright.ai/jobs/info/6b108e61a32d5866a7ba7f9a?utm_campaign=1065&utm_source=git)** | Houston, TX, United States | On Site | Dec 02 |
 | **[Staples Canada](http://www.staples.ca)** | **[Print & Marketing Services Merchandising Intern - June 2027](https://jobright.ai/jobs/info/6b108931311724ec505fa976?utm_campaign=1065&utm_source=git)** | Framingham, MA, United States | Hybrid | Dec 02 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Paid Marketing & Customer Engagement – Full-Time Early Career](https://jobright.ai/jobs/info/6b1060774594df9bdec1d3cf?utm_campaign=1065&utm_source=git)** | Ashburn, VA, United States | On Site | Dec 02 |
 | **[Senergy Petroleum](https://www.gosenergy.com)** | **[Social Media Intern](https://jobright.ai/jobs/info/6b105ff49889c880105197f6?utm_campaign=1065&utm_source=git)** | Gilbert, AZ, United States | On Site | Dec 02 |
 | **[Ameritech Construction](https://www.ameritechwindows.com/)** | **[Paid Marketing & Customer Engagement – Full-Time Early Career](https://jobright.ai/jobs/info/6b105ff49889c880105197f7?utm_campaign=1065&utm_source=git)** | Bowie, MD, United States | On Site | Dec 02 |
-| ↳ | **[Paid Marketing & Customer Engagement – Full-Time Early Career](https://jobright.ai/jobs/info/6b105fd6311724ec505f8da2?utm_campaign=1065&utm_source=git)** | Vienna, VA, United States | On Site | Dec 02 |
-| ↳ | **[Paid Marketing & Customer Engagement – Full-Time Early Career](https://jobright.ai/jobs/info/6b105fa96aaa284d4e2018e8?utm_campaign=1065&utm_source=git)** | Bethesda, MD, United States | On Site | Dec 02 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
