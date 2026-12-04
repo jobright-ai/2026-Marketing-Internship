@@ -57,6 +57,11 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[TravelMakers Inc.](TravelMakers.com)** | **[Content Writer Intern](https://jobright.ai/jobs/info/6b12331a16fb26a9adf2fef3?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 03 |
+| **[Wolf Trap Foundation for the Performing Arts](https://www.wolftrap.org/)** | **[Intern, Marketing (Summer 2027) (33094)](https://jobright.ai/jobs/info/6b122bb8085aa0770a932c97?utm_campaign=1065&utm_source=git)** | Vienna, VA, United States | On Site | Dec 03 |
+| ↳ | **[Intern, Media & Public Relations (Summer 2027) (33095)](https://jobright.ai/jobs/info/6b122bb5cb4e76ecee63e7ae?utm_campaign=1065&utm_source=git)** | Vienna, VA, United States | On Site | Dec 03 |
+| ↳ | **[Intern, Audience Development (Summer 2027) (33092)](https://jobright.ai/jobs/info/6b122bb259467c9f3c099e0e?utm_campaign=1065&utm_source=git)** | Vienna, VA, United States | On Site | Dec 03 |
+| **[Grace Church](http://www.grace.church)** | **[Communications & Events Intern](https://jobright.ai/jobs/info/6b122b62cb4e76ecee63e7a6?utm_campaign=1065&utm_source=git)** | Eden Prairie, MN, United States | On Site | Dec 03 |
 | **[Tri Delta](https://www.tridelta.org)** | **[Events Intern Spring 27](https://jobright.ai/jobs/info/6b122917085aa0770a932bc8?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 03 |
 | **[Electro](electrogum.com)** | **[Social Media & Digital Marketing Intern](https://jobright.ai/jobs/info/6b12211516fb26a9adf2f909?utm_campaign=1065&utm_source=git)** | United States | On Site | Dec 03 |
 | **[Red Wing Shoe Co.](http://www.redwingshoes.com/)** | **[Channel & Performance Marketing Internship - Summer 2027](https://jobright.ai/jobs/info/6aed06033967d67f635a1d68?utm_campaign=1065&utm_source=git)** | Red Wing, MN, United States | Hybrid | Dec 03 |
@@ -85,7 +90,6 @@ For a complete list, click the following sortable link below:
 | **[NYU Langone Health](https://nyulangone.org/)** | **[Student Intern](https://jobright.ai/jobs/info/6b119e4aa7230599b17d97a7?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 03 |
 | **[Unison](http://www.unison.com)** | **[Marketing Operations Intern](https://jobright.ai/jobs/info/6b11fa3aceef8eadd2d721f1?utm_campaign=1065&utm_source=git)** | Omaha, NE, United States | On Site | Dec 03 |
 | **[Life Time Inc.](https://www.lifetime.life/)** | **[Corporate Communications Intern](https://jobright.ai/jobs/info/6b11f73a59467c9f3c098840?utm_campaign=1065&utm_source=git)** | Chanhassen, MN, United States | On Site | Dec 03 |
-| **[UPMC](https://www.upmc.com/)** | **[2027 Summer Associate - Corporate Marketing](https://jobright.ai/jobs/info/6b1197b42334ce8f253bf2e3?utm_campaign=1065&utm_source=git)** | Pittsburgh, PA, United States | Hybrid | Dec 03 |
 | **[dataing](https://www.dataing.io/)** | **[Marketing Intern 💘 (Content)💘](https://jobright.ai/jobs/info/6b11f3e2d9699dd7c0d90caa?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 03 |
 | **[Clark National Accounts](https://www.clarknationalaccounts.com)** | **[Marketing Intern (Summer 2027)](https://jobright.ai/jobs/info/6b11f27816fb26a9adf2e3d9?utm_campaign=1065&utm_source=git)** | Lititz, PA, United States | Hybrid | Dec 03 |
 | **[PGA Tour](http://www.pgatour.com)** | **[Event Services Intern](https://jobright.ai/jobs/info/6b0f4d2b1878ab7c82034b0c?utm_campaign=1065&utm_source=git)** | Richmond, VA, United States | On Site | Dec 03 |
@@ -96,9 +100,9 @@ For a complete list, click the following sortable link below:
 | **[Open Fertility](https://openfertility.com)** | **[Community Events Marketing Intern](https://jobright.ai/jobs/info/6b11d600d9699dd7c0d8f3a5?utm_campaign=1065&utm_source=git)** | Astoria, NY, United States | On Site | Dec 03 |
 | **[Reyes Coca-Cola Bottling](https://www.reyescocacola.com/)** | **[Campus Marketing Representative (University of Michigan)](https://jobright.ai/jobs/info/6b119ce21ea92104b5f82b11?utm_campaign=1065&utm_source=git)** | New Hudson, MI, United States | On Site | Dec 03 |
 | **[Medtronic](https://www.medtronic.com)** | **[Marketing Intern – OR/ICU - Indigenous Stream](https://jobright.ai/jobs/info/6b045a10c8533c23e3c34ff2?utm_campaign=1065&utm_source=git)** | Brampton, ON, Canada | On Site | Dec 03 |
-| **[Clark Associates](http://clarkassociatesinc.biz)** | **[Procurement Merchandising Intern](https://jobright.ai/jobs/info/6ae8896077c09cb3bd4bbbd0?utm_campaign=1065&utm_source=git)** | Lancaster, PA, United States | On Site | Dec 03 |
+| **[Clark Associates](http://clarkassociatesinc.biz)** | **[Summer Procurement Merchandising Intern](https://jobright.ai/jobs/info/6b11d160085aa0770a92f6f9?utm_campaign=1065&utm_source=git)** | Lancaster, PA, United States | On Site | Dec 03 |
 | ↳ | **[Procurement Merchandising Intern](https://jobright.ai/jobs/info/6b11d15c16fb26a9adf2c67c?utm_campaign=1065&utm_source=git)** | Lancaster, PA, United States | On Site | Dec 03 |
-| ↳ | **[Summer Procurement Merchandising Intern](https://jobright.ai/jobs/info/6b11d160085aa0770a92f6f9?utm_campaign=1065&utm_source=git)** | Lancaster, PA, United States | On Site | Dec 03 |
+| ↳ | **[Procurement Merchandising Intern](https://jobright.ai/jobs/info/6ae8896077c09cb3bd4bbbd0?utm_campaign=1065&utm_source=git)** | Lancaster, PA, United States | On Site | Dec 03 |
 | **[Coty](https://www.coty.com/)** | **[Marketing Intern](https://jobright.ai/jobs/info/6b11da4bd9699dd7c0d8f747?utm_campaign=1065&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 03 |
 | **[Strategic Risk Solutions](https://www.strategicrisks.com)** | **[Market Research Intern](https://jobright.ai/jobs/info/6b11ec85d9699dd7c0d90317?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 03 |
 | **[JonnyPops](https://www.jonnypops.com/)** | **[Social Content Intern](https://jobright.ai/jobs/info/6b11845affcc4a68edc4ec7e?utm_campaign=1065&utm_source=git)** | Minneapolis, MN, United States | On Site | Dec 03 |
@@ -125,6 +129,7 @@ For a complete list, click the following sortable link below:
 | **[Anchor Home](https://anchorhomeinc.com)** | **[Content Creation & Marketing Intern - Spring 2027](https://jobright.ai/jobs/info/6ad0fffa3d3a5aa909b36d3a?utm_campaign=1065&utm_source=git)** | Timonium, MD, United States | On Site | Dec 03 |
 | **[Oklahoma City Indian Clinic](http://okcic.com)** | **[Communications Intern (90 days)](https://jobright.ai/jobs/info/6b11d524ceef8eadd2d7042b?utm_campaign=1065&utm_source=git)** | Oklahoma City, OK, United States | On Site | Dec 03 |
 | **[Appalachian Voices](https://appvoices.org)** | **[Tennessee Communications & Outreach Intern](https://jobright.ai/jobs/info/6b11d506d9699dd7c0d8f2ff?utm_campaign=1065&utm_source=git)** | Knoxville, TN, United States | Hybrid | Dec 03 |
+| **[Hunter Roberts Construction Group](https://www.hrcg.com)** | **[2027 Summer Internship Program - Marketing Intern](https://jobright.ai/jobs/info/6af76d05e3d8d612bf42344f?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 03 |
 | **[Montgomery Investment Technology, Inc.](http://www.fintools.com/)** | **[Marketing and Social Media Internship Winter 2027](https://jobright.ai/jobs/info/6afc8d3d3786d28f2145a1ca?utm_campaign=1065&utm_source=git)** | Cinnaminson, NJ, United States | On Site | Dec 03 |
 | **[Bread Financial](https://www.breadfinancial.com)** | **[Intern - Performance Marketing](https://jobright.ai/jobs/info/6b11e9df085aa0770a930966?utm_campaign=1065&utm_source=git)** | Columbus, OH, United States | Remote | Dec 03 |
 | **[Business Insider](http://www.businessinsider.com)** | **[Audience Fellowship (January 2027)](https://jobright.ai/jobs/info/6b11cd773e3468f6f3dbb583?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 03 |
@@ -151,10 +156,5 @@ For a complete list, click the following sortable link below:
 | **[The Atlas Network, LLC](https://www.theatlasnetwork.com/)** | **[Speaker Engagement & Booking Intern](https://jobright.ai/jobs/info/6b11c8e0ffcc4a68edc52631?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 03 |
 | **[St. Ann Center for Intergenerational Care](https://stanncenter.org)** | **[Social Media Intern](https://jobright.ai/jobs/info/6b04c2f57fd2e33bde0973ef?utm_campaign=1065&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 03 |
 | **[Independent Living Systems, LLC](http://ilshealthservices.com)** | **[Marketing Intern](https://jobright.ai/jobs/info/6aeac6031ba298c777774cfa?utm_campaign=1065&utm_source=git)** | Miami, FL, United States | On Site | Dec 03 |
-| **[Classic Fun Center](https://www.classicfuncenter.com)** | **[Marketing Intern](https://jobright.ai/jobs/info/6a53e1178ef95364ead93b32?utm_campaign=1065&utm_source=git)** | Orem, UT, United States | Hybrid | Dec 03 |
-| ↳ | **[Marketing Intern](https://jobright.ai/jobs/info/69fc5c6e48ae18086721338a?utm_campaign=1065&utm_source=git)** | Orem, Utah, United States | Hybrid | Dec 03 |
-| **[National Exchange Bank & Trust](https://nebat.com/)** | **[Marketing Intern](https://jobright.ai/jobs/info/6afdbf360324c008a17e09c5?utm_campaign=1065&utm_source=git)** | Fond du Lac, WI, United States | On Site | Dec 03 |
-| **[NinjaHoldings](https://www.ninjaholdings.com/)** | **[Content Marketing Intern](https://jobright.ai/jobs/info/6aa1fc74ef23570cae2472bd?utm_campaign=1065&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 03 |
-| **[One More Child](https://onemorechild.org)** | **[Intern - Marketing and Communications](https://jobright.ai/jobs/info/6a93cbecd18f75674827ea0f?utm_campaign=1065&utm_source=git)** | Lakeland, FL, United States | Hybrid | Dec 03 |
-| **[Berkshire Hathaway Energy](https://www.brkenergy.com/)** | **[Intern (Commercial/Marketing)](https://jobright.ai/jobs/info/6af6253cf10ae27369e1711b?utm_campaign=1065&utm_source=git)** | Columbia, SC, United States | On Site | Dec 03 |
+| **[Classic Fun Center](https://www.classicfuncenter.com)** | **[Marketing Intern](https://jobright.ai/jobs/info/69fc5c6e48ae18086721338a?utm_campaign=1065&utm_source=git)** | Orem, Utah, United States | Hybrid | Dec 03 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
