@@ -57,6 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[dataing](https://www.dataing.io/)** | **[Marketing Intern  -  Content](https://jobright.ai/jobs/info/6b159bafb9ba3f5e95301191?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 06 |
+| **[Sandhills Global](https://www.sandhills.com/)** | **[Digital Marketing Specialist Intern](https://jobright.ai/jobs/info/6b0104e82ad6cde5ef250ade?utm_campaign=1065&utm_source=git)** | Lincoln, NE, United States | On Site | Dec 06 |
+| ↳ | **[Equine Marketing Intern](https://jobright.ai/jobs/info/6b0100d12ad6cde5ef250848?utm_campaign=1065&utm_source=git)** | Lincoln, NE, United States | On Site | Dec 06 |
+| ↳ | **[Dairy Cattle Marketing Intern](https://jobright.ai/jobs/info/6b0100c3df73191d2e6b01ba?utm_campaign=1065&utm_source=git)** | Lincoln, NE, United States | On Site | Dec 06 |
 | **[Genuine Parts Company](http://genpt.com)** | **[Marketing Intern - Summer 2027](https://jobright.ai/jobs/info/6adbc679389e06bb41ad3bee?utm_campaign=1065&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 06 |
 | **[Ibotta](https://home.ibotta.com)** | **[D2C Marketing Intern](https://jobright.ai/jobs/info/6aa4310af3aa936e2cdb02bb?utm_campaign=1065&utm_source=git)** | Denver, CO, United States | Hybrid | Dec 06 |
 | **[New York Post](http://nypost.com/)** | **[Social Media Intern (Newsroom)](https://jobright.ai/jobs/info/6938b274aabec14a727da1c9?utm_campaign=1065&utm_source=git)** | NYC - 1211 Ave of the Americas | On Site | Dec 06 |
@@ -72,8 +76,8 @@ For a complete list, click the following sortable link below:
 | **[Insomniac Events](http://insomniac.com)** | **[Insomniac - Paid Fall Street Marketing Internship](https://jobright.ai/jobs/info/6a6be8ebacb0a61f9dbc36ff?utm_campaign=1065&utm_source=git)** | Calabasas, CA, United States | On Site | Dec 06 |
 | **[The Peacock Inn](http://www.peacockinn.com)** | **[For-Credit Events Intern (Spring 2027)](https://jobright.ai/jobs/info/6b14f4397a738ffbabad6eaa?utm_campaign=1065&utm_source=git)** | Hamilton Township, NJ, United States | On Site | Dec 06 |
 | **[RF-SMART](http://rfsmart.com/)** | **[Digital Marketing Intern - Spring 2027](https://jobright.ai/jobs/info/6abff54d372c01f6cd729c50?utm_campaign=1065&utm_source=git)** | Jacksonville, FL, United States | On Site | Dec 06 |
-| **[Bimbo Bakeries USA](https://bimbobakeriesusa.com)** | **[Marketing Summer MBA Intern](https://jobright.ai/jobs/info/6af358c4f6053e296fc7ba96?utm_campaign=1065&utm_source=git)** | Irving, TX, United States | On Site | Dec 06 |
-| ↳ | **[Marketing Intern](https://jobright.ai/jobs/info/6ac822f4fcdafb60c6a47d26?utm_campaign=1065&utm_source=git)** | Irving, TX, United States | On Site | Dec 06 |
+| **[Bimbo Bakeries USA](https://bimbobakeriesusa.com)** | **[Marketing Summer MBA Intern](https://jobright.ai/jobs/info/6af368b7769e9374033c5f08?utm_campaign=1065&utm_source=git)** | Irving, TX, United States | On Site | Dec 06 |
+| ↳ | **[Marketing Intern](https://jobright.ai/jobs/info/6ac7e9ae44d6e65604a05115?utm_campaign=1065&utm_source=git)** | Irving, TX, United States | On Site | Dec 06 |
 | ↳ | **[Marketing Foodservice Intern](https://jobright.ai/jobs/info/6ad13486a4f99fef81942a8b?utm_campaign=1065&utm_source=git)** | Chicago, IL, United States | Remote | Dec 06 |
 | **[Obble](https://obble.ai/)** | **[Marketing Intern](https://jobright.ai/jobs/info/6b15341ea46132e54641a2a4?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 06 |
 | **[Jewelers Mutual Group](https://www.jewelersmutual.com/)** | **[Marketing Strategy Intern - Summer 2027](https://jobright.ai/jobs/info/6aa498251d92e2d05d1156c3?utm_campaign=1065&utm_source=git)** | Dallas, TX, United States | On Site | Dec 06 |
@@ -82,7 +86,6 @@ For a complete list, click the following sortable link below:
 | **[15Wins](https://www.15wins.com)** | **[Sales And Marketing Intern](https://jobright.ai/jobs/info/6b151b6f7a738ffbabad7136?utm_campaign=1065&utm_source=git)** | New York, NY, United States | Hybrid | Dec 06 |
 | **[City of Plymouth](https://www.plymouthmn.gov/)** | **[Social Media & Communications Intern](https://jobright.ai/jobs/info/6b130df21d0a5ca530b40325?utm_campaign=1065&utm_source=git)** | Plymouth, MN, United States | On Site | Dec 06 |
 | **[Electro](https://electrogum.com)** | **[Social Media & NIL Relations Intern](https://jobright.ai/jobs/info/6b14eec3741fcdbeaa4726d8?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 05 |
-| ↳ | **[Social Media & Athlete Brand Partnerships Intern](https://jobright.ai/jobs/info/6b14d6e4741fcdbeaa4724bf?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 05 |
 | ↳ | **[NIL Athlete Outreach & Social Media Intern](https://jobright.ai/jobs/info/6b14c47a741fcdbeaa4722cd?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 05 |
 | **[UPS](http://www.ups.com)** | **[Americas Region Marketing Strategy Summer 2027 Intern (Evergreen)](https://jobright.ai/jobs/info/6a96f2b0246d697dcee02255?utm_campaign=1065&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 05 |
 | ↳ | **[MBA Marketing Summer 2027 Intern](https://jobright.ai/jobs/info/6a8dbc6ad34f700f87fd57c3?utm_campaign=1065&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 05 |
@@ -101,11 +104,11 @@ For a complete list, click the following sortable link below:
 | **[Anduril Industries](https://www.anduril.com)** | **[2027 Brand Marketing Intern](https://jobright.ai/jobs/info/6af777383ba46d7b6c167097?utm_campaign=1065&utm_source=git)** | Costa Mesa, CA, United States | On Site | Dec 05 |
 | **[Epiroc](https://www.epirocgroup.com)** | **[Intern - Product Application & Marketing Engineer (Summer 2027)](https://jobright.ai/jobs/info/6af7eba242ae65e2c8f3a358?utm_campaign=1065&utm_source=git)** | Garland, Texas, United States | On Site | Dec 05 |
 | **[David Yurman](http://www.davidyurman.com)** | **[Events Intern](https://jobright.ai/jobs/info/6ada47354c3adc437cecb4ce?utm_campaign=1065&utm_source=git)** | New York, NY, United States | Hybrid | Dec 05 |
-| **[D.R. Horton](http://drhorton.com)** | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6aa17849ef23570cae243ffb?utm_campaign=1065&utm_source=git)** | Knoxville, TN, United States | On Site | Dec 05 |
-| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6aa1781f500b01124c77cca9?utm_campaign=1065&utm_source=git)** | Florida, United States | On Site | Dec 05 |
-| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6abaa346ee0b348be729a9b9?utm_campaign=1065&utm_source=git)** | Mason, OH, United States | On Site | Dec 05 |
-| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6ac0337fd9621c5b28396eba?utm_campaign=1065&utm_source=git)** | Greenville, South Carolina, United States | On Site | Dec 05 |
+| **[D.R. Horton](http://drhorton.com)** | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6aba995f7220f52e62ae724e?utm_campaign=1065&utm_source=git)** | Mason, OH, United States | On Site | Dec 05 |
+| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6afe63de4ab3081626ab12b9?utm_campaign=1065&utm_source=git)** | Knoxville, TN, United States | On Site | Dec 05 |
 | ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6aea55154f991d64376cd146?utm_campaign=1065&utm_source=git)** | Smyrna, Delaware, United States | On Site | Dec 05 |
+| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6ac0337fd9621c5b28396eba?utm_campaign=1065&utm_source=git)** | Greenville, South Carolina, United States | On Site | Dec 05 |
+| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6aa177e60ffb3d4fea6b4dec?utm_campaign=1065&utm_source=git)** | Florida, United States | On Site | Dec 05 |
 | ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6abfea15372c01f6cd7297a9?utm_campaign=1065&utm_source=git)** | High Point, North Carolina, United States | On Site | Dec 05 |
 | **[Genmab](https://www.genmab.com)** | **[EPKINLY FL/DLBCL Commercial Marketing Intern](https://jobright.ai/jobs/info/6ada741103d2da75289154eb?utm_campaign=1065&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 05 |
 | **[Rocket](https://www.rocketcompanies.com)** | **[Digital Strategy & Creator Intern - Summer 2027](https://jobright.ai/jobs/info/6afdd59d758942b6422b4704?utm_campaign=1065&utm_source=git)** | Detroit, MI, United States | On Site | Dec 05 |
@@ -118,7 +121,7 @@ For a complete list, click the following sortable link below:
 | **[Everus](https://everus.com/)** | **[Communications Intern - Summer 2027](https://jobright.ai/jobs/info/6af76e19e3d8d612bf4234d8?utm_campaign=1065&utm_source=git)** | Bismarck, ND, United States | On Site | Dec 05 |
 | **[Together AI](https://www.together.ai)** | **[Growth Marketing Intern (Summer 2027)](https://jobright.ai/jobs/info/6ada40da950ef68d51855898?utm_campaign=1065&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 05 |
 | **[JE Dunn Construction](http://www.jedunn.com)** | **[Campus Intern- Marketing](https://jobright.ai/jobs/info/6af5454bcd7be4db20d8baa3?utm_campaign=1065&utm_source=git)** | Nashville, TN, United States | On Site | Dec 05 |
-| **[HDR](http://www.hdrinc.com)** | **[Marketing Intern](https://jobright.ai/jobs/info/6aa38cec959a10d7230d2552?utm_campaign=1065&utm_source=git)** | Round Rock, TX, United States | On Site | Dec 05 |
+| **[HDR](http://www.hdrinc.com)** | **[Marketing Intern](https://jobright.ai/jobs/info/6aa3c6334233a2201a2b38d6?utm_campaign=1065&utm_source=git)** | Round Rock, TX, United States | On Site | Dec 05 |
 | ↳ | **[Resources Marketing Intern](https://jobright.ai/jobs/info/6b12e1d064a918e3999f5d93?utm_campaign=1065&utm_source=git)** | Seattle, WA, United States | On Site | Dec 05 |
 | **[Grassroots Analytics](https://www.grassrootsanalytics.com/)** | **[Digital Intern / Spring 2027](https://jobright.ai/jobs/info/6ada5173e4b94611ab85b35a?utm_campaign=1065&utm_source=git)** | Washington, DC, United States | On Site | Dec 05 |
 | **[Entegris](http://www.entegris.com)** | **[Technical Marketing Intern](https://jobright.ai/jobs/info/6af7448ee3d8d612bf421a5a?utm_campaign=1065&utm_source=git)** | Chaska, MN, United States | On Site | Dec 05 |
@@ -132,8 +135,8 @@ For a complete list, click the following sortable link below:
 | **[Love's Travel Stops](http://www.loves.com)** | **[Marketing Execution Intern](https://jobright.ai/jobs/info/6b12ca307a4d7d5d6e918f7f?utm_campaign=1065&utm_source=git)** | Oklahoma City, OK, United States | On Site | Dec 04 |
 | **[Sourcebooks](http://www.sourcebooks.com/)** | **[Summer Intern - Digital & Audience Marketing](https://jobright.ai/jobs/info/6b139bb519a2251d9057def9?utm_campaign=1065&utm_source=git)** | New York, NY, United States | Hybrid | Dec 04 |
 | ↳ | **[Summer Intern - Kids/YA Marketing & Publicity](https://jobright.ai/jobs/info/6b139bb5de6c72603b512c1c?utm_campaign=1065&utm_source=git)** | Naperville, IL, United States | Hybrid | Dec 04 |
-| ↳ | **[Summer Intern - International Marketing](https://jobright.ai/jobs/info/6b139bb494d171c12f0e27c0?utm_campaign=1065&utm_source=git)** | Naperville, IL, United States | Hybrid | Dec 04 |
 | ↳ | **[Summer Intern - Retail Marketing & Creative Services](https://jobright.ai/jobs/info/6b139bb419a2251d9057def8?utm_campaign=1065&utm_source=git)** | Naperville, IL, United States | Hybrid | Dec 04 |
+| ↳ | **[Summer Intern - International Marketing](https://jobright.ai/jobs/info/6b139bb494d171c12f0e27c0?utm_campaign=1065&utm_source=git)** | Naperville, IL, United States | Hybrid | Dec 04 |
 | ↳ | **[Summer Intern - Library Marketing](https://jobright.ai/jobs/info/6b139bb394d171c12f0e27bf?utm_campaign=1065&utm_source=git)** | Naperville, IL, United States | Hybrid | Dec 04 |
 | ↳ | **[Summer Intern – Adult Nonfiction Marketing & Publicity](https://jobright.ai/jobs/info/6b139bb1de6c72603b512c19?utm_campaign=1065&utm_source=git)** | Naperville, IL, United States | Hybrid | Dec 04 |
 | **[National Immigrant Justice Center](https://immigrantjustice.org/)** | **[Summer Intern Development, NIJC](https://jobright.ai/jobs/info/6b0fbd4e5f38f8f66eaa2db1?utm_campaign=1065&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 04 |
@@ -154,7 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Janicki](http://www.janicki.com/)** | **[Marketing Intern](https://jobright.ai/jobs/info/6b1350e4b9c61e97cf3cf521?utm_campaign=1065&utm_source=git)** | Sedro-Woolley, WA, United States | On Site | Dec 04 |
 | ↳ | **[Marketing Intern](https://jobright.ai/jobs/info/6b1350a419a2251d9057caf8?utm_campaign=1065&utm_source=git)** | Sedro-Woolley, WA, United States | On Site | Dec 04 |
 | **[The Church of Jesus Christ of Latter-day Saints](https://www.lds.org)** | **[FamilySearch Channels Coordination Intern](https://jobright.ai/jobs/info/6b134f521d0a5ca530b42fbe?utm_campaign=1065&utm_source=git)** | Salt Lake City, UT, United States | Hybrid | Dec 04 |
-| **[USALLIANCE Financial](https://www.usalliance.org/)** | **[Social Media & Video Content Intern (Part-Time)](https://jobright.ai/jobs/info/6b132a711d0a5ca530b41692?utm_campaign=1065&utm_source=git)** | Rye, NY, United States | On Site | Dec 04 |
-| **[Groot Hospitality](https://groothospitality.com/)** | **[Marketing Intern](https://jobright.ai/jobs/info/6b130d2264a918e3999f7d4c?utm_campaign=1065&utm_source=git)** | Miami Beach, Florida, United States | On Site | Dec 04 |
-| **[iHeartMedia](http://iheartmedia.com)** | **[B2B Marketing Operations Intern](https://jobright.ai/jobs/info/6b134ae494d171c12f0e1037?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 04 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
