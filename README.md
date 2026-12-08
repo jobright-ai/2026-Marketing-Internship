@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[TikTok](https://www.tiktok.com)** | **[US Seller Content Campaign Intern (TikTok Shop - Operations) - 2026 Start](https://jobright.ai/jobs/info/6b17e940d3076a5cf9a9e6ef?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 08 |
+| ↳ | **[Creator Growth Project Intern (TikTok Shop - US Operations) - 2026 Start](https://jobright.ai/jobs/info/6b1787ad37079c74d558760e?utm_campaign=1065&utm_source=git)** | Los Angeles, United States | Hybrid | Dec 08 |
 | **[Zebra Technologies](https://www.zebra.com)** | **[2027 Summer Internship (US) - Industry Message Strategy](https://jobright.ai/jobs/info/6adfcba19a8c91d5c35895ad?utm_campaign=1065&utm_source=git)** | Lincolnshire, IL, United States | Hybrid | Dec 08 |
 | **[TikTok](https://www.tiktok.com)** | **[Platform Campaign Project Intern (TikTok Shop - Operation Center) - 2026 Start (BS/MS)](https://jobright.ai/jobs/info/6b17dd0db9f85466568f7ed7?utm_campaign=1065&utm_source=git)** | Seattle, Washington, United States | On Site | Dec 08 |
 | **[Tech World Networking](techworldnetworking.com)** | **[Technical Marketing Intern](https://jobright.ai/jobs/info/6b17db2af28a70c909493f43?utm_campaign=1065&utm_source=git)** | Irvine, CA, United States | Hybrid | Dec 08 |
@@ -82,7 +84,6 @@ For a complete list, click the following sortable link below:
 | **[Hawthorn Farm Athletic Club](https://hfac.com/)** | **[Marketing Intern](https://jobright.ai/jobs/info/6b17c020a9b2dca430aed718?utm_campaign=1065&utm_source=git)** | Hillsboro, OR, United States | On Site | Dec 07 |
 | **[TikTok](https://www.tiktok.com)** | **[Category Management Project Intern (TikTok Shop - US Operation) - 2026 Start](https://jobright.ai/jobs/info/6b1787ca846376c5e53cbbb6?utm_campaign=1065&utm_source=git)** | Los Angeles, United States | On Site | Dec 07 |
 | ↳ | **[Category Management Project Intern (TikTok Shop - US Operation) - 2026 Start (BS)](https://jobright.ai/jobs/info/6b1787c4752291562189e4ac?utm_campaign=1065&utm_source=git)** | Seattle, WA, United States | On Site | Dec 07 |
-| ↳ | **[Creator Growth Project Intern (TikTok Shop - US Operations) - 2026 Start](https://jobright.ai/jobs/info/6b1787ad37079c74d558760e?utm_campaign=1065&utm_source=git)** | Los Angeles, United States | Hybrid | Dec 07 |
 | **[The Azure Agency](https://www.theazureagency.com)** | **[Social Media Marketing Intern](https://jobright.ai/jobs/info/6b1787aa752291562189e4a6?utm_campaign=1065&utm_source=git)** | Jacksonville, FL, United States | Remote | Dec 07 |
 | **[TikTok](https://www.tiktok.com)** | **[Category Management Project Intern (TikTok Shop-US Operation-Beauty Fragrance) - 2026 Start](https://jobright.ai/jobs/info/6b1787a5752291562189e4a4?utm_campaign=1065&utm_source=git)** | New York | On Site | Dec 07 |
 | **[Mi-Jack Products](http://www.mi-jack.com/)** | **[Intern - Corporate Communications](https://jobright.ai/jobs/info/6afe3f680324c008a17e5c98?utm_campaign=1065&utm_source=git)** | Markham, Illinois, United States | On Site | Dec 07 |
@@ -114,8 +115,8 @@ For a complete list, click the following sortable link below:
 | **[Camp HBCYouth](https://camphbcyouth.com)** | **[Social Media & Content Intern (Texas Southern University)](https://jobright.ai/jobs/info/6b174b7337079c74d55861f8?utm_campaign=1065&utm_source=git)** | Houston, TX, United States | On Site | Dec 07 |
 | ↳ | **[Social Media & Content Intern (Clark Atlanta University)](https://jobright.ai/jobs/info/6b174b72b9f85466568f5482?utm_campaign=1065&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 07 |
 | **[Bain & Company](https://www.bain.com)** | **[Intern, Marketing (Content & Mailings)](https://jobright.ai/jobs/info/6b174b71b9f85466568f5481?utm_campaign=1065&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 07 |
-| **[Camp HBCYouth](https://camphbcyouth.com)** | **[Marketing Intern (Texas Southern University)](https://jobright.ai/jobs/info/6b174b69752291562189d153?utm_campaign=1065&utm_source=git)** | Houston, TX, United States | Remote | Dec 07 |
-| ↳ | **[Social Media & Content Intern (Morehouse College)](https://jobright.ai/jobs/info/6b174b6937079c74d55861ef?utm_campaign=1065&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 07 |
+| **[Camp HBCYouth](https://camphbcyouth.com)** | **[Social Media & Content Intern (Morehouse College)](https://jobright.ai/jobs/info/6b174b6937079c74d55861ef?utm_campaign=1065&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 07 |
+| ↳ | **[Marketing Intern (Texas Southern University)](https://jobright.ai/jobs/info/6b174b69752291562189d153?utm_campaign=1065&utm_source=git)** | Houston, TX, United States | Remote | Dec 07 |
 | ↳ | **[Marketing Intern (Clark Atlanta University)](https://jobright.ai/jobs/info/6b174b65b9f85466568f547c?utm_campaign=1065&utm_source=git)** | Atlanta, GA, United States | Remote | Dec 07 |
 | **[Neovia Logistics](http://www.neovialogistics.com)** | **[Marketing & Communications Intern, Summer 2027](https://jobright.ai/jobs/info/6b174b6037079c74d55861eb?utm_campaign=1065&utm_source=git)** | Coppell, TX, United States | On Site | Dec 07 |
 | **[Shurtape Industrial](http://www.shurtape.com)** | **[Public Relations and Content Summer 2027 Internship](https://jobright.ai/jobs/info/6b171a7ebacfefb9f725c6cb?utm_campaign=1065&utm_source=git)** | Avon, OH, United States | Hybrid | Dec 07 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[KnowBe4](http://www.KnowBe4.com)** | **[Brand Marketing Summer Internship (Hybrid)](https://jobright.ai/jobs/info/6b172411b9f85466568f397d?utm_campaign=1065&utm_source=git)** | Arlington, VA, United States | Hybrid | Dec 07 |
 | **[Chartwells Higher Education Dining Services](http://chartwellshighered.com/)** | **[Marketing Intern, Chartwells Higher Ed / Trinity College](https://jobright.ai/jobs/info/6b172c08b9f85466568f3e20?utm_campaign=1065&utm_source=git)** | Hartford, CT, United States | On Site | Dec 07 |
 | **[Headfirst Summer Camps](https://www.headfirst.com/join/summer-camps/)** | **[Intern, Marketing Operations – KI Concerts: 2026-3727](https://jobright.ai/jobs/info/6af2160762fb9f5fcd893256?utm_campaign=1065&utm_source=git)** | Washington, DC, United States | On Site | Dec 07 |
-| **[McLane Company, Inc.](https://www.mclaneco.com/)** | **[Merchandising Internship (Summer 2027)](https://jobright.ai/jobs/info/6b172652846376c5e53c8d88?utm_campaign=1065&utm_source=git)** | Temple, TX, United States | On Site | Dec 07 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
