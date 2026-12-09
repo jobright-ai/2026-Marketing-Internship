@@ -58,9 +58,7 @@ For a complete list, click the following sortable link below:
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
 | **[Anderson Group Public Relations](https://andersongrouppr.com/)** | **[Winter- Public Relations Internship](https://jobright.ai/jobs/info/6b18a1becba916cb1a6391ca?utm_campaign=1065&utm_source=git)** | Los Angeles metropolitan area, United States | On Site | Dec 08 |
-| **[B-Sides](https://www.b-sides.tv)** | **[Digital Marketing Intern](https://jobright.ai/jobs/info/6b18a1146e492f1d10aab276?utm_campaign=1065&utm_source=git)** | Los Angeles metropolitan area, United States | Remote | Dec 08 |
 | **[Ace Hardware Corporation](http://www.acehardware.com/)** | **[CRM Marketing 2027 Summer Internship (Full Time/Paid/12 weeks)](https://jobright.ai/jobs/info/6b18a1ae125a56f8b6ca50b0?utm_campaign=1065&utm_source=git)** | Oak Brook, IL, United States | On Site | Dec 08 |
-| **[Vent Now](https://www.ventnow.ai/)** | **[Intern, Influencer Marketing (Remote)](https://jobright.ai/jobs/info/6b18a06c9ba6f7c1231d6fc0?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 08 |
 | **[BOOTH](www.boothapp.co)** | **[Growth Intern - Social Media & Content](https://jobright.ai/jobs/info/6b189f74125a56f8b6ca4edf?utm_campaign=1065&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 08 |
 | **[Vetchy](http://vetchy.com)** | **[Social Media Marketing Intern](https://jobright.ai/jobs/info/6b189f59cba916cb1a638fb9?utm_campaign=1065&utm_source=git)** | Los Angeles metropolitan area, United States | Hybrid | Dec 08 |
 | **[Maker Mindz](https://makermindz.org)** | **[Marketing Intern (US ONLY)](https://jobright.ai/jobs/info/6b189ed12577beec1bc18aed?utm_campaign=1065&utm_source=git)** | United States | Hybrid | Dec 08 |
@@ -70,6 +68,7 @@ For a complete list, click the following sortable link below:
 | **[Bosch](http://www.bosch.com)** | **[Technical Marketing Intern - NPD - Summer 2027 - Diablo Tools](https://jobright.ai/jobs/info/6b185ead125a56f8b6ca29e1?utm_campaign=1065&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 08 |
 | **[Wave Sports & Entertainment](https://www.wavesportsandentertainment.com)** | **[Social Media Content, Intern (Wave Media Agency)](https://jobright.ai/jobs/info/6b189938cba916cb1a638c9b?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 08 |
 | **[Ambiq](https://ambiq.com/)** | **[Marketing Summer Intern](https://jobright.ai/jobs/info/6b1881c99ba6f7c1231d5eeb?utm_campaign=1065&utm_source=git)** | Austin, TX, United States | On Site | Dec 08 |
+| **[Baptist Health](http://careers.baptisthealth.net)** | **[Undergraduate Intern, Marketing PR - BHSF, Per Diem, 09A-5:30P](https://jobright.ai/jobs/info/6b183f056e492f1d10aa7418?utm_campaign=1065&utm_source=git)** | Coral Gables, FL, United States | On Site | Dec 08 |
 | **[T-Mobile](https://www.t-mobile.com)** | **[Summer 2027 Broadband Commercial Strategy Internship](https://jobright.ai/jobs/info/6b18a2a1125a56f8b6ca5161?utm_campaign=1065&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 08 |
 | **[Cretex Medical](https://www.cretexmedical.com)** | **[Marketing Communications Intern - Summer 2027](https://jobright.ai/jobs/info/6b187626cba916cb1a637bdd?utm_campaign=1065&utm_source=git)** | Brooklyn Park, MN, United States | On Site | Dec 08 |
 | **[Centene Corporation](http://centene.com)** | **[2027 Market Technology Intern (Undergraduate)](https://jobright.ai/jobs/info/6b185d62cba916cb1a636aa1?utm_campaign=1065&utm_source=git)** | Missouri, United States | Remote | Dec 08 |
@@ -157,4 +156,5 @@ For a complete list, click the following sortable link below:
 | **[Askari Defense](https://askaridefense.com)** | **[Branding/Marketing Intern](https://jobright.ai/jobs/info/6b18333da54f2b9c74e649f1?utm_campaign=1065&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 08 |
 | **[Dupont Creative](https://www.dupontcreative.com/)** | **[Spring Digital Marketing Intern](https://jobright.ai/jobs/info/6b1836549ba6f7c1231d2a69?utm_campaign=1065&utm_source=git)** | Washington, DC, United States | On Site | Dec 08 |
 | **[North Carolina Courage](http://www.NCCourage.com)** | **[2027 Communications Intern](https://jobright.ai/jobs/info/6b1831d0b018f2dbc216b986?utm_campaign=1065&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 08 |
+| **[Future London Academy](http://futurelondonacademy.co.uk/)** | **[Events & Community Intern](https://jobright.ai/jobs/info/6b1831c837079c74d558b011?utm_campaign=1065&utm_source=git)** | San Francisco Bay Area, United States | On Site | Dec 08 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
