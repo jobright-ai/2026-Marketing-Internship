@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[NVIDIA](https://www.nvidia.com)** | **[Product Marketing Manager for Local AI MBA Intern, Summer 2027](https://jobright.ai/jobs/info/6b17f3e2d3076a5cf9a9eaab?utm_campaign=1065&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 08 |
 | **[RHF (Retirement Housing Foundation)](http://www.rhf.org)** | **[Communications Intern](https://jobright.ai/jobs/info/6b1332b527e95e21ac718018?utm_campaign=1065&utm_source=git)** | Long Beach, CA, United States | On Site | Dec 08 |
 | **[Wasserman](https://the.team/)** | **[Spring 2027 Internship - Creator Partnerships, Next Gen](https://jobright.ai/jobs/info/6b1893a2cba916cb1a638b9a?utm_campaign=1065&utm_source=git)** | Boston, MA, United States | Remote | Dec 08 |
 | **[Anderson Group Public Relations](https://andersongrouppr.com/)** | **[Winter- Public Relations Internship](https://jobright.ai/jobs/info/6b18a1becba916cb1a6391ca?utm_campaign=1065&utm_source=git)** | Los Angeles metropolitan area, United States | On Site | Dec 08 |
@@ -127,8 +128,8 @@ For a complete list, click the following sortable link below:
 | **[Hughes](http://www.hughes.com)** | **[Marketing Intern](https://jobright.ai/jobs/info/6b1849cd2577beec1bc1557b?utm_campaign=1065&utm_source=git)** | Englewood, CO, United States | On Site | Dec 08 |
 | **[DISH TV](https://www.dish.com)** | **[Marketing Intern](https://jobright.ai/jobs/info/6b184978125a56f8b6ca17aa?utm_campaign=1065&utm_source=git)** | Englewood, CO, United States | On Site | Dec 08 |
 | **[NVIDIA](https://www.nvidia.com)** | **[Product Marketing Manager MBA Intern, Digital Health AI - Summer 2027](https://jobright.ai/jobs/info/6b073ae6fbcb892eea5e1a55?utm_campaign=1065&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 08 |
-| **[Optimum](https://www.optimum.com/)** | **[Sales Communications Manager](https://jobright.ai/jobs/info/6b1835969ba6f7c1231d2a0c?utm_campaign=1065&utm_source=git)** | Long Island City, NY, United States | On Site | Dec 08 |
-| ↳ | **[Sales Communications Manager](https://jobright.ai/jobs/info/6b182d39b018f2dbc216b62a?utm_campaign=1065&utm_source=git)** | Long Island City, NY, United States | On Site | Dec 08 |
+| **[Optimum](https://www.optimum.com/)** | **[Sales Communications Manager](https://jobright.ai/jobs/info/6b182d39b018f2dbc216b62a?utm_campaign=1065&utm_source=git)** | Long Island City, NY, United States | On Site | Dec 08 |
+| ↳ | **[Sales Communications Manager](https://jobright.ai/jobs/info/6b1835969ba6f7c1231d2a0c?utm_campaign=1065&utm_source=git)** | Long Island City, NY, United States | On Site | Dec 08 |
 | **[N.C. Department of Information Technology](https://it.nc.gov)** | **[N.C. State Fair Public Relations Intern](https://jobright.ai/jobs/info/6b16f36b0e5f00f17d06950c?utm_campaign=1065&utm_source=git)** | Wake County, United States | On Site | Dec 08 |
 | **[Rocket](https://www.rocketcompanies.com)** | **[Marketing Automation Specialist Intern - Summer 2027](https://jobright.ai/jobs/info/6b18345f9ba6f7c1231d2751?utm_campaign=1065&utm_source=git)** | Detroit, MI, United States | On Site | Dec 08 |
 | **[Tactile Medical](https://tactilemedical.com)** | **[Product Marketing Intern](https://jobright.ai/jobs/info/6b182765d3076a5cf9a9fe47?utm_campaign=1065&utm_source=git)** | Minneapolis, MN, United States | Hybrid | Dec 08 |
@@ -150,11 +151,10 @@ For a complete list, click the following sortable link below:
 | **[Dupont Creative](https://www.dupontcreative.com/)** | **[Spring Digital Marketing Intern](https://jobright.ai/jobs/info/6b1836549ba6f7c1231d2a69?utm_campaign=1065&utm_source=git)** | Washington, DC, United States | On Site | Dec 08 |
 | **[North Carolina Courage](http://www.NCCourage.com)** | **[2027 Communications Intern](https://jobright.ai/jobs/info/6b1831d0b018f2dbc216b986?utm_campaign=1065&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 08 |
 | **[Future London Academy](http://futurelondonacademy.co.uk/)** | **[Events & Community Intern](https://jobright.ai/jobs/info/6b1831c837079c74d558b011?utm_campaign=1065&utm_source=git)** | San Francisco Bay Area, United States | On Site | Dec 08 |
-| **[Guarantee Trust Life Insurance Company](https://www.gtlic.com/)** | **[Creative Marketing Intern](https://jobright.ai/jobs/info/6b0dc715621caf01dbd9e596?utm_campaign=1065&utm_source=git)** | Glenview, Illinois, United States | On Site | Dec 08 |
-| ↳ | **[Creative Marketing Intern](https://jobright.ai/jobs/info/6b0dc54af91499900ee59446?utm_campaign=1065&utm_source=git)** | Glenview, IL, United States | On Site | Dec 08 |
+| **[Guarantee Trust Life Insurance Company](https://www.gtlic.com/)** | **[Creative Marketing Intern](https://jobright.ai/jobs/info/6b0dc54af91499900ee59446?utm_campaign=1065&utm_source=git)** | Glenview, IL, United States | On Site | Dec 08 |
+| ↳ | **[Creative Marketing Intern](https://jobright.ai/jobs/info/6b0dc715621caf01dbd9e596?utm_campaign=1065&utm_source=git)** | Glenview, Illinois, United States | On Site | Dec 08 |
 | **[W. W. Norton & Company, Inc.](http://www.wwnorton.com)** | **[Norton Children’s Books Editorial & Marketing Internship, Spring 2027](https://jobright.ai/jobs/info/6b1830f9f28a70c90949612d?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 08 |
 | ↳ | **[Trade Marketing Internship, Spring 2027](https://jobright.ai/jobs/info/6b1830cba9b2dca430af007d?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 08 |
 | **[Bismarck Larks Baseball Club](https://linktr.ee/bismarcklarks)** | **[Summer 2027 - Sponsorship Entertainment Intern (Free Housing)](https://jobright.ai/jobs/info/6b18307d37079c74d558ae99?utm_campaign=1065&utm_source=git)** | Bismarck, ND, United States | On Site | Dec 08 |
 | **[Attain Sports](https://attainsports.com)** | **[Stadium Events Intern, Chesapeake Baysox](https://jobright.ai/jobs/info/6b182d14a9b2dca430aefde8?utm_campaign=1065&utm_source=git)** | Bowie, MD, United States | On Site | Dec 08 |
-| ↳ | **[Merchandise Intern, Chesapeake Baysox](https://jobright.ai/jobs/info/6b182d00a9b2dca430aefde0?utm_campaign=1065&utm_source=git)** | Bowie, MD, United States | On Site | Dec 08 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
