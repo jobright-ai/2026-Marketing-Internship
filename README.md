@@ -57,11 +57,12 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[QuinStreet](http://www.quinstreet.com)** | **[Performance Marketing & Analytics Internship Program (Undergraduate - Spring 2027 Graduates)](https://jobright.ai/jobs/info/6b19fe26fe061f2a055da419?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 09 |
 | **[Intuitive Machines](https://www.intuitivemachines.com)** | **[Marketing & Communications Operations Intern](https://jobright.ai/jobs/info/6af63b4380054650a5e7d456?utm_campaign=1065&utm_source=git)** | Houston, TX, United States | On Site | Dec 09 |
 | **[Bolton & Menk, Inc.](http://bolton-menk.com)** | **[Marketing & Communication Intern](https://jobright.ai/jobs/info/6b16f5eabacfefb9f725abb1?utm_campaign=1065&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 09 |
-| **[Simon Property Group](https://www.simon.com/)** | **[Intern, Marketing](https://jobright.ai/jobs/info/6afe5991758942b6422b951b?utm_campaign=1065&utm_source=git)** | Orlando, FL, United States | On Site | Dec 09 |
-| ↳ | **[Intern, Marketing](https://jobright.ai/jobs/info/6ad28d0383ada13a9da06780?utm_campaign=1065&utm_source=git)** | Wrentham, MA, United States | On Site | Dec 09 |
+| **[Simon Property Group](https://www.simon.com/)** | **[Intern, Marketing](https://jobright.ai/jobs/info/6ad28d0383ada13a9da06780?utm_campaign=1065&utm_source=git)** | Wrentham, MA, United States | On Site | Dec 09 |
 | ↳ | **[Intern, Marketing](https://jobright.ai/jobs/info/6afc720540b855eb290cadaa?utm_campaign=1065&utm_source=git)** | Indianapolis, IN, United States | On Site | Dec 09 |
+| ↳ | **[Intern, Marketing](https://jobright.ai/jobs/info/6afe5991758942b6422b951b?utm_campaign=1065&utm_source=git)** | Orlando, FL, United States | On Site | Dec 09 |
 | **[Interactive Brokers](https://www.interactivebrokers.com/en/home.php)** | **[Web Applications - 2027 Marketing Intern](https://jobright.ai/jobs/info/6b0eec01ee8438c63c0169ad?utm_campaign=1065&utm_source=git)** | Greenwich, CT, United States | On Site | Dec 09 |
 | **[International](https://www.international.com)** | **[Communications Intern](https://jobright.ai/jobs/info/6b0ef563ee8438c63c016ff3?utm_campaign=1065&utm_source=git)** | Lisle, IL, United States | On Site | Dec 09 |
 | ↳ | **[Social Impact Intern](https://jobright.ai/jobs/info/6b0ef545bfbd3c7230fb4ca3?utm_campaign=1065&utm_source=git)** | Lisle, IL, United States | On Site | Dec 09 |
@@ -69,7 +70,7 @@ For a complete list, click the following sortable link below:
 | **[CBRE](https://www.cbre.com)** | **[Intern](https://jobright.ai/jobs/info/6ae968ca32411b3e5a2e090d?utm_campaign=1065&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 09 |
 | **[Lunar Outpost](https://lunaroutpost.com)** | **[Marketing Intern - Summer 2027](https://jobright.ai/jobs/info/6b064c513e56157448ed4ac2?utm_campaign=1065&utm_source=git)** | Golden, CO, United States | On Site | Dec 09 |
 | **[The Bluebird Group](http://www.thebluebirdgrp.com)** | **[Retail Media Intern](https://jobright.ai/jobs/info/6af739ec41166cab75649198?utm_campaign=1065&utm_source=git)** | Rogers, AR, United States | On Site | Dec 09 |
-| **[Herzog](https://hrscl.ca)** | **[Proposal Intern](https://jobright.ai/jobs/info/6ad5c996b0d1ea25e9f79dea?utm_campaign=1065&utm_source=git)** | St. Joseph, MO, United States | On Site | Dec 09 |
+| **[Herzog](https://hrscl.ca)** | **[Proposal Intern](https://jobright.ai/jobs/info/6a99c9b290a313642c652c96?utm_campaign=1065&utm_source=git)** | St. Joseph, MO, United States | On Site | Dec 09 |
 | **[MS Transverse](https://transverseinsurance.com)** | **[Marketing & Partnerships Intern](https://jobright.ai/jobs/info/6ae82cfbbad9293a40a44423?utm_campaign=1065&utm_source=git)** | New York, NY, United States | Hybrid | Dec 09 |
 | **[The Buckle, Inc.](http://www.buckle.com)** | **[Creative Content & Styling Marketing Internship (Summer 2027)](https://jobright.ai/jobs/info/6b1195d31ea92104b5f8267d?utm_campaign=1065&utm_source=git)** | Kearney, NE, United States | On Site | Dec 09 |
 | **[Wealthspire](https://www.wealthspire.com/)** | **[2027 Wealthspire - Marketing Brand Intern](https://jobright.ai/jobs/info/6af36a23f6053e296fc7c671?utm_campaign=1065&utm_source=git)** | New York, NY, United States | Hybrid | Dec 09 |
@@ -79,6 +80,7 @@ For a complete list, click the following sortable link below:
 | **[Alexion Pharmaceuticals, Inc.](https://alexion.com)** | **[Summer 2027 US HCP Marketing Intern, NF1 PN](https://jobright.ai/jobs/info/6b184a9f2577beec1bc15649?utm_campaign=1065&utm_source=git)** | Boston, MA, United States | On Site | Dec 09 |
 | **[GTI Energy](https://www.gti.energy/)** | **[Intern - Marketing & Communications (Summer 2027)](https://jobright.ai/jobs/info/6ae16b8505a39c3e2c712aa7?utm_campaign=1065&utm_source=git)** | Des Plaines, IL, United States | Hybrid | Dec 09 |
 | **[Encore](https://www.encoreglobal.com/)** | **[Product Marketing Intern- Summer 2027](https://jobright.ai/jobs/info/6b1843936e492f1d10aa76f3?utm_campaign=1065&utm_source=git)** | Schiller Park, IL, United States | On Site | Dec 09 |
+| **[Emerson Collective](http://emersoncollective.com)** | **[Summer Intern, Communications: Communications](https://jobright.ai/jobs/info/6b19fd735365b0e8b5b43f41?utm_campaign=1065&utm_source=git)** | Washington, DC, United States | On Site | Dec 09 |
 | **[Kenworth Truck Co.](http://www.kenworth.com/)** | **[Summer Internship - Retail Marketing](https://jobright.ai/jobs/info/6af7e7f842ae65e2c8f39f53?utm_campaign=1065&utm_source=git)** | Renton, WA, United States | On Site | Dec 09 |
 | **[National Life Group](https://www.nationallife.com)** | **[Digital Marketing Intern – Summer 2027](https://jobright.ai/jobs/info/6aa8607e654b2a9424cfc7bd?utm_campaign=1065&utm_source=git)** | Addison, TX, United States | Hybrid | Dec 09 |
 | **[Arch Insurance Group Inc.](https://insurance.archgroup.com)** | **[Communications Intern](https://jobright.ai/jobs/info/6b0172dddf73191d2e6b1495?utm_campaign=1065&utm_source=git)** | Greensboro, NC, United States | Hybrid | Dec 09 |
@@ -91,15 +93,15 @@ For a complete list, click the following sortable link below:
 | **[Crusoe](https://crusoe.ai)** | **[Content and Social Media Marketing Intern](https://jobright.ai/jobs/info/6afcb60d94232f5ac42d0e76?utm_campaign=1065&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 09 |
 | **[Ephemeris Net](http://ephemeris.net)** | **[Spring/Summer Marketing Intern](https://jobright.ai/jobs/info/6afce3dad163750294927f26?utm_campaign=1065&utm_source=git)** | Oakland, CA, United States | Hybrid | Dec 09 |
 | **[United Wholesale Mortgage](http://uwm.com)** | **[2027 Marketing Summer Internship Program](https://jobright.ai/jobs/info/6aa802e4930bff471a2a49db?utm_campaign=1065&utm_source=git)** | Pontiac, MI, United States | On Site | Dec 09 |
-| **[UBS](https://www.ubs.com)** | **[Intern](https://jobright.ai/jobs/info/6af7e9fb34e2d29dcb7522d2?utm_campaign=1065&utm_source=git)** | Midland, TX, United States | On Site | Dec 09 |
-| ↳ | **[Intern](https://jobright.ai/jobs/info/6b05de1dd43f730eab596e4e?utm_campaign=1065&utm_source=git)** | Nashville, Tennessee, United States | On Site | Dec 09 |
-| ↳ | **[Intern](https://jobright.ai/jobs/info/6b0dc70ec5b0bc482623e725?utm_campaign=1065&utm_source=git)** | Austin, TX, United States | On Site | Dec 09 |
-| ↳ | **[Intern](https://jobright.ai/jobs/info/6b0efc3a8da39f9dd1b94bd4?utm_campaign=1065&utm_source=git)** | Nashville, Tennessee, United States | On Site | Dec 09 |
-| ↳ | **[Intern](https://jobright.ai/jobs/info/6afc6b2440b855eb290caacb?utm_campaign=1065&utm_source=git)** | Albuquerque, NM, United States | On Site | Dec 09 |
-| ↳ | **[Intern](https://jobright.ai/jobs/info/6b1836baa54f2b9c74e64e8e?utm_campaign=1065&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 09 |
-| ↳ | **[Intern](https://jobright.ai/jobs/info/6af7e9f84ddfc50167b94db6?utm_campaign=1065&utm_source=git)** | Newport Beach, CA, United States | On Site | Dec 09 |
+| **[UBS](https://www.ubs.com)** | **[Intern](https://jobright.ai/jobs/info/6b12f0d527e95e21ac71534f?utm_campaign=1065&utm_source=git)** | Nashville, Tennessee, United States | On Site | Dec 09 |
 | ↳ | **[Intern](https://jobright.ai/jobs/info/6b0043713a9a0230ab0261b0?utm_campaign=1065&utm_source=git)** | Asheville, NC, United States | On Site | Dec 09 |
+| ↳ | **[Intern](https://jobright.ai/jobs/info/6af7e9f84ddfc50167b94db6?utm_campaign=1065&utm_source=git)** | Newport Beach, CA, United States | On Site | Dec 09 |
+| ↳ | **[Intern](https://jobright.ai/jobs/info/6b0efc3a8da39f9dd1b94bd4?utm_campaign=1065&utm_source=git)** | Nashville, Tennessee, United States | On Site | Dec 09 |
+| ↳ | **[Intern](https://jobright.ai/jobs/info/6b0dc70ec5b0bc482623e725?utm_campaign=1065&utm_source=git)** | Austin, TX, United States | On Site | Dec 09 |
+| ↳ | **[Intern](https://jobright.ai/jobs/info/6b1836baa54f2b9c74e64e8e?utm_campaign=1065&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 09 |
 | ↳ | **[Intern](https://jobright.ai/jobs/info/6afb35b204af1c9f075c53f5?utm_campaign=1065&utm_source=git)** | New Albany, OH, United States | On Site | Dec 09 |
+| ↳ | **[Intern](https://jobright.ai/jobs/info/6af7e9fb34e2d29dcb7522d2?utm_campaign=1065&utm_source=git)** | Midland, TX, United States | On Site | Dec 09 |
+| ↳ | **[Intern](https://jobright.ai/jobs/info/6afc6b2440b855eb290caacb?utm_campaign=1065&utm_source=git)** | Albuquerque, NM, United States | On Site | Dec 09 |
 | **[Precision AQ](http://www.precisionaq.com)** | **[Medical Writing Intern, Medical Communications](https://jobright.ai/jobs/info/6ae0e526829a3bada15f84e3?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 09 |
 | **[Precision Medicine Group](http://www.precisionmedicinegrp.com)** | **[Medical Writing Intern, Medical Communications](https://jobright.ai/jobs/info/6ae0e5ac829a3bada15f852f?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 09 |
 | **[Rural King](https://www.ruralking.com)** | **[Internship - Merchandising](https://jobright.ai/jobs/info/6ac51315064da25272e1498a?utm_campaign=1065&utm_source=git)** | Mattoon, IL, United States | On Site | Dec 09 |
@@ -108,8 +110,8 @@ For a complete list, click the following sortable link below:
 | **[REV Robotics](http://www.revrobotics.com/)** | **[Social Media & Video Production Intern](https://jobright.ai/jobs/info/6b187292125a56f8b6ca386f?utm_campaign=1065&utm_source=git)** | Carrollton, TX, United States | On Site | Dec 09 |
 | **[Quicken Loans](http://www.quickenloans.com/)** | **[Internal Communications Intern - Summer 2027](https://jobright.ai/jobs/info/6b189f0a2577beec1bc18b22?utm_campaign=1065&utm_source=git)** | Detroit, MI, United States | On Site | Dec 09 |
 | **[Genmab](https://www.genmab.com)** | **[US Market Data & Technology Intern](https://jobright.ai/jobs/info/6b00cb790f536e0ba72775a3?utm_campaign=1065&utm_source=git)** | Princeton, NJ, United States | Hybrid | Dec 09 |
-| **[Toll Brothers](https://www.tollbrothers.com)** | **[2027 Internship Program: Marketing Management Intern](https://jobright.ai/jobs/info/6af60cec8cc703bba47af6de?utm_campaign=1065&utm_source=git)** | Fort Washington, PA, United States | On Site | Dec 09 |
-| ↳ | **[2027 Internship Program: Marketing Management Intern](https://jobright.ai/jobs/info/6b12f4298871bada0e27de15?utm_campaign=1065&utm_source=git)** | Irvine, CA, United States | On Site | Dec 09 |
+| **[Toll Brothers](https://www.tollbrothers.com)** | **[2027 Internship Program: Marketing Management Intern](https://jobright.ai/jobs/info/6b12f4298871bada0e27de15?utm_campaign=1065&utm_source=git)** | Irvine, CA, United States | On Site | Dec 09 |
+| ↳ | **[2027 Internship Program: Marketing Management Intern](https://jobright.ai/jobs/info/6af60cec8cc703bba47af6de?utm_campaign=1065&utm_source=git)** | Fort Washington, PA, United States | On Site | Dec 09 |
 | **[Stormont Vail Health](http://www.stormontvail.org)** | **[Administrative Intern Health Care Social Media Strategy & Content Creation](https://jobright.ai/jobs/info/6afcb524d86c15318a38d508?utm_campaign=1065&utm_source=git)** | Topeka, KS, United States | On Site | Dec 09 |
 | **[Travelpro Products, Inc.](http://www.travelpro.com)** | **[Social Media & Content Intern](https://jobright.ai/jobs/info/6acfc837fe7a9bd5a6b99f5b?utm_campaign=1065&utm_source=git)** | Boca Raton, FL, United States | Hybrid | Dec 09 |
 | **[Ardene](https://www.ardene.com)** | **[Corporate Event Intern](https://jobright.ai/jobs/info/6b12e2dc1d0a5ca530b3e4c7?utm_campaign=1065&utm_source=git)** | Laval, QC, Canada | On Site | Dec 09 |
@@ -141,8 +143,8 @@ For a complete list, click the following sortable link below:
 | **[Booz Allen Hamilton](http://www.boozallen.com)** | **[Corporate Growth AI & Data Intelligence Intern](https://jobright.ai/jobs/info/6b188cfb2577beec1bc183d8?utm_campaign=1065&utm_source=git)** | McLean, VA, United States | Hybrid | Dec 08 |
 | **[T-Mobile](https://www.t-mobile.com)** | **[Summer 2027 Broadband Commercial Strategy Internship](https://jobright.ai/jobs/info/6b18a2a1125a56f8b6ca5161?utm_campaign=1065&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 08 |
 | **[Cretex Medical](https://www.cretexmedical.com)** | **[Marketing Communications Intern - Summer 2027](https://jobright.ai/jobs/info/6b187626cba916cb1a637bdd?utm_campaign=1065&utm_source=git)** | Brooklyn Park, MN, United States | On Site | Dec 08 |
-| **[Guarantee Trust Life Insurance Company](https://www.gtlic.com/)** | **[Creative Marketing Intern](https://jobright.ai/jobs/info/6b0dc715621caf01dbd9e596?utm_campaign=1065&utm_source=git)** | Glenview, Illinois, United States | On Site | Dec 08 |
-| ↳ | **[Creative Marketing Intern](https://jobright.ai/jobs/info/6b0dc54af91499900ee59446?utm_campaign=1065&utm_source=git)** | Glenview, IL, United States | On Site | Dec 08 |
+| **[Guarantee Trust Life Insurance Company](https://www.gtlic.com/)** | **[Creative Marketing Intern](https://jobright.ai/jobs/info/6b0dc54af91499900ee59446?utm_campaign=1065&utm_source=git)** | Glenview, IL, United States | On Site | Dec 08 |
+| ↳ | **[Creative Marketing Intern](https://jobright.ai/jobs/info/6b0dc715621caf01dbd9e596?utm_campaign=1065&utm_source=git)** | Glenview, Illinois, United States | On Site | Dec 08 |
 | **[Wasserman](https://the.team/)** | **[Spring 2027 Internship - Media, Next Gen](https://jobright.ai/jobs/info/6b1893649ba6f7c1231d6a2c?utm_campaign=1065&utm_source=git)** | Boston, MA, United States | Remote | Dec 08 |
 | **[Baptist Health](http://careers.baptisthealth.net)** | **[Undergraduate Intern, Marketing PR - BHSF, Per Diem, 09A-5:30P](https://jobright.ai/jobs/info/6b183f03cba916cb1a63525a?utm_campaign=1065&utm_source=git)** | Coral Gables, FL, United States | On Site | Dec 08 |
 | **[Medtronic](https://www.medtronic.com)** | **[Marketing Intern – Integrated Marketing - Indigenous Stream](https://jobright.ai/jobs/info/6b074f0a20135524ca72bbb1?utm_campaign=1065&utm_source=git)** | Brampton, ON, Canada | On Site | Dec 08 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[MIRA Safety](https://www.mirasafety.com)** | **[Affiliate Marketing Intern](https://jobright.ai/jobs/info/6b184f5b125a56f8b6ca1e4a?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 08 |
 | **[PACCAR](http://www.paccar.com/)** | **[Summer Internship - Product & Market Intelligence](https://jobright.ai/jobs/info/6b184838cba916cb1a6356fa?utm_campaign=1065&utm_source=git)** | Renton, WA, United States | On Site | Dec 08 |
 | **[Ursa Major](https://www.ursamajor.com)** | **[2027 Summer Marketing & Communications Intern](https://jobright.ai/jobs/info/6ad65477e4b94611ab83d6b2?utm_campaign=1065&utm_source=git)** | Berthoud, CO, United States | Hybrid | Dec 08 |
-| **[LexisNexis Risk Solutions](https://risk.lexisnexis.com)** | **[Vehicle Intelligence Marketing Intern](https://jobright.ai/jobs/info/6b1888abcba916cb1a6384b5?utm_campaign=1065&utm_source=git)** | Alpharetta, GA, United States | On Site | Dec 08 |
-| **[BerlinRosen, an Orchestra company](https://berlinrosen.com)** | **[Communications Fellowship - Sports Business (Spring 2027)](https://jobright.ai/jobs/info/6b187eca2577beec1bc17a9a?utm_campaign=1065&utm_source=git)** | New York, NY, United States | Hybrid | Dec 08 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
