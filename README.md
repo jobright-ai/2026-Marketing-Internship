@@ -57,6 +57,9 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Marlow Marketing & Design](katiemarlow.com)** | **[Social Media Intern](https://jobright.ai/jobs/info/6b1b352e62673928271bcdf8?utm_campaign=1065&utm_source=git)** | Templeton, CA, United States | Hybrid | Dec 10 |
+| **[Holland America Line](http://www.hollandamerica.com/)** | **[Casino Marketing Analytics & AI Automation Intern](https://jobright.ai/jobs/info/6b1b30a0b24cbc6d6832ccd4?utm_campaign=1065&utm_source=git)** | Miami, FL, United States | On Site | Dec 10 |
+| **[Princess Cruises](http://www.princess.com)** | **[Casino Marketing Analytics & AI Automation Intern](https://jobright.ai/jobs/info/6b1b2ebdcff1146cbfb4a6cb?utm_campaign=1065&utm_source=git)** | Miami, FL, United States | On Site | Dec 10 |
 | **[GHA](http://gha-engineers.com)** | **[Marketing Intern - Administration Division](https://jobright.ai/jobs/info/6b1b2dca4bab701e690cc710?utm_campaign=1065&utm_source=git)** | Vernon Hills, IL, United States | On Site | Dec 10 |
 | **[DNAM Brands](https://dnambrands.com)** | **[Tiktok Affiliate (Intern)](https://jobright.ai/jobs/info/6b1b2c6ee958dcd034888189?utm_campaign=1065&utm_source=git)** | Beverly Hills, United States | On Site | Dec 10 |
 | **[Cornerstone Agency](http://www.cornerstoneagency.com)** | **[FADER Intern – Brand Partnerships (Spring 2027)](https://jobright.ai/jobs/info/6b1b2a235eb9f35750a9a305?utm_campaign=1065&utm_source=git)** | Brooklyn, NY, United States | On Site | Dec 10 |
@@ -110,8 +113,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Hospitality Marketing Intern](https://jobright.ai/jobs/info/6b1b0f8d8a4d453428aff56d?utm_campaign=1065&utm_source=git)** | Quarryville, PA, United States | On Site | Dec 10 |
 | ↳ | **[Hospitality Marketing Intern](https://jobright.ai/jobs/info/6b1b0f891cfd1407e7fe01e8?utm_campaign=1065&utm_source=git)** | Harrisville, PA, United States | On Site | Dec 10 |
 | ↳ | **[Hospitality Marketing Intern](https://jobright.ai/jobs/info/6b1b0f865eb9f35750a995e1?utm_campaign=1065&utm_source=git)** | Kerrville, TX, United States | On Site | Dec 10 |
-| ↳ | **[Hospitality Marketing Intern](https://jobright.ai/jobs/info/6b1b0f828a4d453428aff562?utm_campaign=1065&utm_source=git)** | Milton, NH, United States | On Site | Dec 10 |
 | ↳ | **[Hospitality Marketing Intern](https://jobright.ai/jobs/info/6b1b0f828a4d453428aff563?utm_campaign=1065&utm_source=git)** | Lodi, CA, United States | On Site | Dec 10 |
+| ↳ | **[Hospitality Marketing Intern](https://jobright.ai/jobs/info/6b1b0f828a4d453428aff562?utm_campaign=1065&utm_source=git)** | Milton, NH, United States | On Site | Dec 10 |
 | ↳ | **[Hospitality Marketing Intern](https://jobright.ai/jobs/info/6b1b0f8033da2cbc90ec53b0?utm_campaign=1065&utm_source=git)** | Williamsport, Maryland, United States | On Site | Dec 10 |
 | ↳ | **[Hospitality Marketing Intern](https://jobright.ai/jobs/info/6b1b0f80c4310730532540b5?utm_campaign=1065&utm_source=git)** | Bostic, NC, United States | On Site | Dec 10 |
 | **[GHA](http://gha-engineers.com)** | **[Marketing Intern - Administration Division](https://jobright.ai/jobs/info/6b1b0f804bab701e690cb2ff?utm_campaign=1065&utm_source=git)** | Vernon Hills, IL, United States | On Site | Dec 10 |
@@ -154,7 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Kitchens To Go by Mobile Modular](https://www.kitchenstogo.com)** | **[Summer 2027 Social Media Marketing Intern](https://jobright.ai/jobs/info/6b126c57ceef8eadd2d749b1?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 10 |
 | **[SC Johnson Lifestyle Brands](https://jobs.scjohnson.com/lifestyle)** | **[Intern, Marketing Commercialization](https://jobright.ai/jobs/info/6b1ade5e62673928271ba822?utm_campaign=1065&utm_source=git)** | Ontario, Canada | Remote | Dec 10 |
 | **[Alliance for American Leadership](https://www.linkedin.com/company/106629819)** | **[Development & Fundraising Intern (Volunteer)](https://jobright.ai/jobs/info/6b1ad10ec431073053251efc?utm_campaign=1065&utm_source=git)** | Washington, DC, United States | Remote | Dec 10 |
-| **[Church & Dwight Co., Inc.](http://churchdwight.com)** | **[Summer 2027 Brand Management Internship (1Y MBA)](https://jobright.ai/jobs/info/6b1adedbcff1146cbfb47f04?utm_campaign=1065&utm_source=git)** | Ewing, NJ, United States | Hybrid | Dec 10 |
-| **[Attain Sports](https://attainsports.com)** | **[Stadium Events Intern, Chesapeake Baysox](https://jobright.ai/jobs/info/6b182d14a9b2dca430aefde8?utm_campaign=1065&utm_source=git)** | Bowie, MD, United States | On Site | Dec 10 |
-| **[Whitney Museum of American Art](http://whitney.org)** | **[[Summer 2027] Event Marketing](https://jobright.ai/jobs/info/6b1ac48e5eb9f35750a97233?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 10 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
