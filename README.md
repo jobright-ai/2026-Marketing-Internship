@@ -57,8 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[TikTok](https://www.tiktok.com)** | **[Category Management Project Intern (TikTok Shop - US Operation) - 2026 Start](https://jobright.ai/jobs/info/6b1bcc91959ce4f699bf8c6b?utm_campaign=1065&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 11 |
+| **[Tri Delta](https://www.tridelta.org)** | **[Merchandising Intern](https://jobright.ai/jobs/info/6b1bd3f8959ce4f699bf8d88?utm_campaign=1065&utm_source=git)** | Dallas, TX, United States | Remote | Dec 11 |
+| **[Quad](https://www.quad.com)** | **[Corporate Trainee Agency - Media Internship](https://jobright.ai/jobs/info/6ae0c2e905a39c3e2c70c080?utm_campaign=1065&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 11 |
 | **[Aptiv](http://www.aptiv.com)** | **[Social Media Intern](https://jobright.ai/jobs/info/6ac741024ac55253f5d7d7d5?utm_campaign=1065&utm_source=git)** | Troy, MI, United States | On Site | Dec 11 |
+| **[QIAGEN](http://www.qiagen.com)** | **[Internship Program – Marketing & Events Operations (Germantown)](https://jobright.ai/jobs/info/6a8c7c88d34f700f87fd0dc6?utm_campaign=1065&utm_source=git)** | Germantown, MD, United States | Hybrid | Dec 11 |
 | **[Southern Poverty Law Center](http://www.splcenter.org)** | **[Intern, Public & Media Relations (Summer 2027)](https://jobright.ai/jobs/info/6aff7b7db47661ae4a62d3be?utm_campaign=1065&utm_source=git)** | Atlanta, GA, United States | Remote | Dec 11 |
 | **[Canyon Entertainment Group](https://canyonentertainmentgroup.com)** | **[Social Media Internship](https://jobright.ai/jobs/info/6b1bad288531d3a833eb4093?utm_campaign=1065&utm_source=git)** | Greater Toronto Area, Canada | Remote | Dec 10 |
 | **[S&P Global](https://www.spglobal.com)** | **[Summer intern, Marketing](https://jobright.ai/jobs/info/6b1ba4f651e49f5c74bc927d?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 10 |
@@ -91,7 +93,6 @@ For a complete list, click the following sortable link below:
 | **[Alliance Highway Safety](https://alliancehighwaysafety.com)** | **[Marketing and Events Coordinator Summer 2027](https://jobright.ai/jobs/info/6b1b39844bab701e690ccc88?utm_campaign=1065&utm_source=git)** | Anchorage, AK, United States | On Site | Dec 10 |
 | **[North Carolina Courage](http://www.NCCourage.com)** | **[2027 Social Media Intern](https://jobright.ai/jobs/info/6b1b386c8bc4b81ca059ff37?utm_campaign=1065&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 10 |
 | **[T-Mobile](https://www.t-mobile.com)** | **[Summer 2027 Broadband Commercial Strategy Internship](https://jobright.ai/jobs/info/6b18a2a1125a56f8b6ca5161?utm_campaign=1065&utm_source=git)** | Bellevue, WA, United States | On Site | Dec 10 |
-| **[E11EVEN VODKA](https://11vodka.com)** | **[Intern](https://jobright.ai/jobs/info/6b1b37c84bab701e690ccbda?utm_campaign=1065&utm_source=git)** | Miami, FL, United States | On Site | Dec 10 |
 | **[Kroger](https://www.thekrogerco.com/)** | **[Summer 2027 Merchandising Intern - King Soopers](https://jobright.ai/jobs/info/6b1b4486c431073053255a53?utm_campaign=1065&utm_source=git)** | Denver, CO, United States | On Site | Dec 10 |
 | **[Giorgio Armani](http://www.armani.com)** | **[Intern, Showroom - Public Relations](https://jobright.ai/jobs/info/6b1aecfac431073053252d93?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 10 |
 | **[Marlow Marketing & Design](katiemarlow.com)** | **[Social Media Intern](https://jobright.ai/jobs/info/6b1b352e62673928271bcdf8?utm_campaign=1065&utm_source=git)** | Templeton, CA, United States | Hybrid | Dec 10 |
@@ -108,8 +109,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Digital Marketing Intern](https://jobright.ai/jobs/info/6b1b297b33da2cbc90ec627e?utm_campaign=1065&utm_source=git)** | Woodland Hills, CA, United States | On Site | Dec 10 |
 | ↳ | **[Social Media Marketing Intern](https://jobright.ai/jobs/info/6b1b297a4bab701e690cc43b?utm_campaign=1065&utm_source=git)** | Woodland Hills, CA, United States | On Site | Dec 10 |
 | ↳ | **[Marketing Intern](https://jobright.ai/jobs/info/6b1b297649662caa721b064d?utm_campaign=1065&utm_source=git)** | Woodland Hills, CA, United States | On Site | Dec 10 |
-| ↳ | **[Digital Marketing Intern (Unpaid)](https://jobright.ai/jobs/info/6b1b296a49662caa721b0638?utm_campaign=1065&utm_source=git)** | Woodland Hills, CA, United States | On Site | Dec 10 |
 | ↳ | **[Internship](https://jobright.ai/jobs/info/6b1b296a8a4d453428b003d5?utm_campaign=1065&utm_source=git)** | Woodland Hills, CA, United States | On Site | Dec 10 |
+| ↳ | **[Digital Marketing Intern (Unpaid)](https://jobright.ai/jobs/info/6b1b296a49662caa721b0638?utm_campaign=1065&utm_source=git)** | Woodland Hills, CA, United States | On Site | Dec 10 |
 | ↳ | **[SEO Intern](https://jobright.ai/jobs/info/6b1b296149662caa721b062d?utm_campaign=1065&utm_source=git)** | Woodland Hills, CA, United States | On Site | Dec 10 |
 | **[Delta Air Lines](https://www.delta.com)** | **[Intern, Global Communications (Summer 2027)](https://jobright.ai/jobs/info/6b1b28e433da2cbc90ec61ca?utm_campaign=1065&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 10 |
 | **[Goodie AI](https://www.higoodie.com)** | **[Growth Marketing Intern](https://jobright.ai/jobs/info/6b1afd35c43107305325373c?utm_campaign=1065&utm_source=git)** | New York, NY, United States | Hybrid | Dec 10 |
@@ -149,12 +150,11 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Hospitality Marketing Intern](https://jobright.ai/jobs/info/6b1b0f865eb9f35750a995e1?utm_campaign=1065&utm_source=git)** | Kerrville, TX, United States | On Site | Dec 10 |
 | ↳ | **[Hospitality Marketing Intern](https://jobright.ai/jobs/info/6b1b0f828a4d453428aff563?utm_campaign=1065&utm_source=git)** | Lodi, CA, United States | On Site | Dec 10 |
 | ↳ | **[Hospitality Marketing Intern](https://jobright.ai/jobs/info/6b1b0f828a4d453428aff562?utm_campaign=1065&utm_source=git)** | Milton, NH, United States | On Site | Dec 10 |
-| ↳ | **[Hospitality Marketing Intern](https://jobright.ai/jobs/info/6b1b0f8033da2cbc90ec53b0?utm_campaign=1065&utm_source=git)** | Williamsport, Maryland, United States | On Site | Dec 10 |
 | ↳ | **[Hospitality Marketing Intern](https://jobright.ai/jobs/info/6b1b0f80c4310730532540b5?utm_campaign=1065&utm_source=git)** | Bostic, NC, United States | On Site | Dec 10 |
+| ↳ | **[Hospitality Marketing Intern](https://jobright.ai/jobs/info/6b1b0f8033da2cbc90ec53b0?utm_campaign=1065&utm_source=git)** | Williamsport, Maryland, United States | On Site | Dec 10 |
 | **[GHA](http://gha-engineers.com)** | **[Marketing Intern - Administration Division](https://jobright.ai/jobs/info/6b1b0f804bab701e690cb2ff?utm_campaign=1065&utm_source=git)** | Vernon Hills, IL, United States | On Site | Dec 10 |
 | **[ECOSTRATA SERVICES INC](http://ecostratas.com)** | **[Communications, Podcast & Social Media Intern](https://jobright.ai/jobs/info/6b1b0dda4bab701e690cb133?utm_campaign=1065&utm_source=git)** | South Miami, FL, United States | Hybrid | Dec 10 |
 | **[SC Capital, LLC | SC Capital Holdings, LLC (SCC)](https://www.sccapitalllc.com)** | **[(Internship Program) Marketing Associate](https://jobright.ai/jobs/info/6b1b2403c431073053254af9?utm_campaign=1065&utm_source=git)** | St. Petersburg, FL, United States | Remote | Dec 10 |
 | **[Millstone Weber, LLC](https://www.millstoneweber.com/)** | **[Marketing Intern - Summer 2027](https://jobright.ai/jobs/info/6b1b4734cff1146cbfb4b1a1?utm_campaign=1065&utm_source=git)** | St. Charles, MO, United States | On Site | Dec 10 |
 | **[Trout Unlimited](https://www.tu.org)** | **[Communications & Event Intern](https://jobright.ai/jobs/info/6b1afba61cfd1407e7fdf92c?utm_campaign=1065&utm_source=git)** | State College-DuBois Area | Remote | Dec 10 |
-| **[Lactalis Group](http://www.lactalis.fr)** | **[Marketing Intern, Deli Cheese- Summer 2027 (8 Months)](https://jobright.ai/jobs/info/6b1b10965eb9f35750a99692?utm_campaign=1065&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 10 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
