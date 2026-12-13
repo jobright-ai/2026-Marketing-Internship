@@ -57,6 +57,11 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[dataing](https://www.dataing.io/)** | **[Marketing Intern TikTok 💘💘💘](https://jobright.ai/jobs/info/6b1ed40c49b4975ff6be20b4?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 13 |
+| **[Ecolab](http://www.ecolab.com)** | **[MBA Marketing Intern](https://jobright.ai/jobs/info/6ae04b280a4cc7090f9869df?utm_campaign=1065&utm_source=git)** | St. Paul, MN, United States | Hybrid | Dec 13 |
+| ↳ | **[MBA Marketing Intern](https://jobright.ai/jobs/info/6a8f5352d7c91d0cf446ec5f?utm_campaign=1065&utm_source=git)** | Saint Paul, MN, United States | Hybrid | Dec 13 |
+| **[SharkNinja](http://www.sharkninja.com)** | **[Marketing, Creative & eCommerce Co-op Spring Opportunities (Jan-Jun 2027)](https://jobright.ai/jobs/info/6afa0dbfa68705504bebaf0c?utm_campaign=1065&utm_source=git)** | Needham, MA, United States | Hybrid | Dec 13 |
+| **[Tractor Supply Company](http://www.tractorsupply.com/)** | **[Merchandising Intern / Summer 2027 Job Details / Tractor Supply Company](https://jobright.ai/jobs/info/6b163f01762b442799610b82?utm_campaign=1065&utm_source=git)** | Brentwood, TN, United States | Hybrid | Dec 13 |
 | **[Electro](https://electrogum.com)** | **[Social Media & NIL Athlete Relations Intern](https://jobright.ai/jobs/info/6b1ebd855ce7b69084da10c6?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 13 |
 | **[Elevare Consulting](joinelevareconsulting.com)** | **[Communications Intern](https://jobright.ai/jobs/info/6b1ebb3190b92e4d0cd5ab8a?utm_campaign=1065&utm_source=git)** | Houston, TX, United States | On Site | Dec 13 |
 | **[NVIDIA](https://www.nvidia.com)** | **[Technical Marketing Engineering Intern, Digital Biology and Scientific Computing - Summer 2027](https://jobright.ai/jobs/info/6b07709f2c2b1d2eebe15044?utm_campaign=1065&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 13 |
@@ -97,9 +102,6 @@ For a complete list, click the following sortable link below:
 | **[HEYDUDE](https://www.heydude.com/)** | **[Integrated Marketing Intern](https://jobright.ai/jobs/info/6b1d8d64c556152b40924342?utm_campaign=1065&utm_source=git)** | Westwood, MA, United States | On Site | Dec 12 |
 | ↳ | **[Category Management & Merchandising Footwear Intern](https://jobright.ai/jobs/info/6b1d8d5e5ce7b69084d9ffdd?utm_campaign=1065&utm_source=git)** | Westwood, MA, United States | On Site | Dec 12 |
 | **[Tidewater Consulting](https://www.tidewaterconsultinginc.com/)** | **[Paid Internship / Marketing and Communications](https://jobright.ai/jobs/info/6b1d860d2e69ff207dfbdb66?utm_campaign=1065&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 12 |
-| **[Ecolab](http://www.ecolab.com)** | **[MBA Marketing Intern](https://jobright.ai/jobs/info/6a8f5352d7c91d0cf446ec5f?utm_campaign=1065&utm_source=git)** | Saint Paul, MN, United States | Hybrid | Dec 12 |
-| ↳ | **[MBA Marketing Intern](https://jobright.ai/jobs/info/6ae04b280a4cc7090f9869df?utm_campaign=1065&utm_source=git)** | St. Paul, MN, United States | Hybrid | Dec 12 |
-| **[C • L • E Cotton Candy](http://www.clecottoncandy.com)** | **[Event Planning, Social Media and Public Relations Intern](https://jobright.ai/jobs/info/6b1d826df37a0e9d31bf999f?utm_campaign=1065&utm_source=git)** | Cleveland, OH, United States | Hybrid | Dec 12 |
 | **[AstraZeneca](https://www.astrazeneca.com)** | **[Customer Engagement Intern](https://jobright.ai/jobs/info/6b1c42a72e69ff207dfbad2e?utm_campaign=1065&utm_source=git)** | Wilmington, DE, United States | On Site | Dec 12 |
 | **[Kenworth Truck Co.](http://www.kenworth.com/)** | **[Marketing and Events Intern](https://jobright.ai/jobs/info/6b00b1053a9a0230ab029b2e?utm_campaign=1065&utm_source=git)** | Kirkland, WA, United States | On Site | Dec 12 |
 | **[Signet Jewelers](http://www.signetjewelers.com)** | **[Communications Digital Workplace Intern](https://jobright.ai/jobs/info/6b00bf9f89d8ca1e8495939f?utm_campaign=1065&utm_source=git)** | Akron, OH, United States | On Site | Dec 12 |
@@ -125,7 +127,7 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Marketing Intern Summer 2027](https://jobright.ai/jobs/info/6aaac952f6bd9d2d17c19831?utm_campaign=1065&utm_source=git)** | Springfield, MO, United States | On Site | Dec 12 |
 | **[WebFX](https://www.webfx.com)** | **[Digital Marketing Strategy & Analytics Internship](https://jobright.ai/jobs/info/6aa5309c82e82a31997bca89?utm_campaign=1065&utm_source=git)** | Harrisburg, PA, United States | On Site | Dec 12 |
 | **[KFC](https://global.kfc.com/)** | **[Intern, Marketing, Social and Influencer](https://jobright.ai/jobs/info/6b1d1e69f37a0e9d31bf9247?utm_campaign=1065&utm_source=git)** | Plano, TX, United States | Hybrid | Dec 12 |
-| **[Gallagher](https://www.gallagher.com/)** | **[Marketing Intern](https://jobright.ai/jobs/info/6adadc9a5dc7953215a2f629?utm_campaign=1065&utm_source=git)** | Canton, GA, United States | Hybrid | Dec 12 |
+| **[Gallagher](https://www.gallagher.com/)** | **[Marketing Intern](https://jobright.ai/jobs/info/6ac6cb328ff3fb9b3bc8f3b8?utm_campaign=1065&utm_source=git)** | Canton, GA, United States | Hybrid | Dec 12 |
 | **[Tiffany & Co.](http://www.tiffany.com)** | **[Internship - Product Marketing](https://jobright.ai/jobs/info/6b1ceb4cc556152b409237e3?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 12 |
 | **[StoneX Group Inc.](https://www.stonex.com)** | **[Intern - Commodity Market Intelligence](https://jobright.ai/jobs/info/6b00c1e6dfa58e4c244de3e4?utm_campaign=1065&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 12 |
 | **[Together AI](https://www.together.ai)** | **[Growth Marketing Intern (Summer 2027)](https://jobright.ai/jobs/info/6b1d203975a7562d0085e9c8?utm_campaign=1065&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 12 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Amica Insurance](http://www.amica.com)** | **[Digital Experience Intern](https://jobright.ai/jobs/info/6b104edc6aaa284d4e200aba?utm_campaign=1065&utm_source=git)** | Lincoln, RI, United States | On Site | Dec 11 |
 | **[Barry-Wehmiller](http://www.barrywehmiller.com/)** | **[Marketing Analytics Intern](https://jobright.ai/jobs/info/6b1c408e5ce7b69084d9d058?utm_campaign=1065&utm_source=git)** | Green Bay, WI, United States | On Site | Dec 11 |
 | **[BWXT](http://www.bwxt.com)** | **[Intern - Communications (Summer 2027)](https://jobright.ai/jobs/info/6b1b4e2349662caa721b1327?utm_campaign=1065&utm_source=git)** | Lynchburg, VA, United States | On Site | Dec 11 |
-| **[Hershey Entertainment & Resorts Company](http://www.HersheyEntertainmentandResorts.com)** | **[Communications Intern](https://jobright.ai/jobs/info/6b1c92d249b4975ff6bdf600?utm_campaign=1065&utm_source=git)** | Hershey, PA, United States | On Site | Dec 11 |
-| **[Zeno Group](http://www.zenogroup.com)** | **[Intern, Brand](https://jobright.ai/jobs/info/6b1a0ddb75b6738bbb62d1cc?utm_campaign=1065&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 11 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
