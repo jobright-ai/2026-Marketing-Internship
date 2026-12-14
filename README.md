@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Vent Now](https://www.ventnow.ai/)** | **[Intern, Startup Marketing](https://jobright.ai/jobs/info/6b1f43c675a7562d00860b69?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 13 |
 | **[ai.moms™](https://aimoms.ai/)** | **[Brand Partnerships Intern](https://jobright.ai/jobs/info/6b1f3a208765b02ed79bb0c6?utm_campaign=1065&utm_source=git)** | NY, United States | Remote | Dec 13 |
 | **[Cornell Fitness Centers](https://scl.cornell.edu/recreation/cornell-fitness-centers)** | **[Digital Marketing & Content Creation Intern](https://jobright.ai/jobs/info/6b1f2be42e69ff207dfbf407?utm_campaign=1065&utm_source=git)** | Williams, SC, United States | Hybrid | Dec 13 |
 | **[Electro](https://electrogum.com)** | **[Social Media & NIL Athlete Communications Intern](https://jobright.ai/jobs/info/6b1f2baec556152b40925a7f?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 13 |
@@ -77,8 +78,8 @@ For a complete list, click the following sortable link below:
 | **[Bombardier](https://www.bombardier.com/en/aerospace.html)** | **[Intern, Communications Operational Excellence (Winter 2027)](https://jobright.ai/jobs/info/6ae638db77c09cb3bd4b55ae?utm_campaign=1065&utm_source=git)** | Dorval, QC, Canada | Hybrid | Dec 13 |
 | **[NVIDIA](https://www.nvidia.com)** | **[Product Marketing Intern, DGX Products - Summer 2027](https://jobright.ai/jobs/info/6b0771162c2b1d2eebe15080?utm_campaign=1065&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 13 |
 | **[The Clorox Company](https://www.thecloroxcompany.com)** | **[Brand Management Intern (MBA - Summer 2027)](https://jobright.ai/jobs/info/6ae752c0a2a252e2194234b2?utm_campaign=1065&utm_source=git)** | Oakland, CA, United States | On Site | Dec 13 |
-| **[Ecolab](http://www.ecolab.com)** | **[MBA Marketing Intern](https://jobright.ai/jobs/info/6ae04b280a4cc7090f9869df?utm_campaign=1065&utm_source=git)** | St. Paul, MN, United States | Hybrid | Dec 13 |
-| ↳ | **[MBA Marketing Intern](https://jobright.ai/jobs/info/6a8f5352d7c91d0cf446ec5f?utm_campaign=1065&utm_source=git)** | Saint Paul, MN, United States | Hybrid | Dec 13 |
+| **[Ecolab](http://www.ecolab.com)** | **[MBA Marketing Intern](https://jobright.ai/jobs/info/6a8f5352d7c91d0cf446ec5f?utm_campaign=1065&utm_source=git)** | Saint Paul, MN, United States | Hybrid | Dec 13 |
+| ↳ | **[MBA Marketing Intern](https://jobright.ai/jobs/info/6ae04b280a4cc7090f9869df?utm_campaign=1065&utm_source=git)** | St. Paul, MN, United States | Hybrid | Dec 13 |
 | **[SharkNinja](http://www.sharkninja.com)** | **[Marketing, Creative & eCommerce Co-op Spring Opportunities (Jan-Jun 2027)](https://jobright.ai/jobs/info/6afa0dbfa68705504bebaf0c?utm_campaign=1065&utm_source=git)** | Needham, MA, United States | Hybrid | Dec 13 |
 | **[Tractor Supply Company](http://www.tractorsupply.com/)** | **[Merchandising Intern / Summer 2027 Job Details / Tractor Supply Company](https://jobright.ai/jobs/info/6b163f01762b442799610b82?utm_campaign=1065&utm_source=git)** | Brentwood, TN, United States | Hybrid | Dec 13 |
 | **[Electro](https://electrogum.com)** | **[Social Media & NIL Athlete Relations Intern](https://jobright.ai/jobs/info/6b1ebd855ce7b69084da10c6?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 13 |
@@ -128,7 +129,7 @@ For a complete list, click the following sortable link below:
 | ↳ | **[MBA Marketing Intern](https://jobright.ai/jobs/info/6aabfaf1636cddf7396f1878?utm_campaign=1065&utm_source=git)** | Rogers, MN, United States | On Site | Dec 12 |
 | **[Trilogy Health Services](http://www.trilogyhs.com)** | **[Growth Strategy Intern](https://jobright.ai/jobs/info/6ae4ea6477c09cb3bd4b0284?utm_campaign=1065&utm_source=git)** | Louisville, KY, United States | On Site | Dec 12 |
 | **[7-Eleven](http://www.7-eleven.com)** | **[Merchandising Intern](https://jobright.ai/jobs/info/6b1d3dfd4818b9566e31bba7?utm_campaign=1065&utm_source=git)** | Irving, TX, United States | On Site | Dec 12 |
-| **[Regeneron](http://www.regeneron.com)** | **[2027 Summer Intern Portfolio Strategy & Intelligence](https://jobright.ai/jobs/info/6b00eda52ad6cde5ef250332?utm_campaign=1065&utm_source=git)** | Tarrytown, NY, United States | On Site | Dec 12 |
+| **[Regeneron](http://www.regeneron.com)** | **[2027 Summer Intern Portfolio Strategy & Intelligence](https://jobright.ai/jobs/info/6b00ca603a9a0230ab02aaad?utm_campaign=1065&utm_source=git)** | Tarrytown, NY, United States | On Site | Dec 12 |
 | **[Saputo Inc.](http://www.saputo.com/)** | **[Intern, Marketing](https://jobright.ai/jobs/info/6b00bafad1fe3bc162e3e6af?utm_campaign=1065&utm_source=git)** | Montreal, QC, Canada | On Site | Dec 12 |
 | **[Insomniac Events](http://insomniac.com)** | **[Insomniac - Paid Spring Street Marketing Internship](https://jobright.ai/jobs/info/6ac9828a6355f8776ff19437?utm_campaign=1065&utm_source=git)** | Calabasas, CA, United States | On Site | Dec 12 |
 | **[Nissan Motor Corporation](https://www.nissan-global.com/EN/)** | **[Market Intelligence - Summer 2027 - Franklin, TN](https://jobright.ai/jobs/info/6ac7bd7451a1b3e4219ee2a0?utm_campaign=1065&utm_source=git)** | Franklin, TN, United States | On Site | Dec 12 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Strategic Student Program: Content Marketing Intern (Summer 2027, EDA)](https://jobright.ai/jobs/info/6b1ce8f8ca2a1f46a594627b?utm_campaign=1065&utm_source=git)** | Maryland Heights, MO, United States | Remote | Dec 11 |
 | **[Americans for the Arts](http://www.americansforthearts.org/)** | **[2027 Marketing Internship](https://jobright.ai/jobs/info/6b1cde83959ce4f699bfcb12?utm_campaign=1065&utm_source=git)** | Washington, DC, United States | On Site | Dec 11 |
 | **[PGA Tour](http://www.pgatour.com)** | **[Client Services Intern](https://jobright.ai/jobs/info/6b11b8f1a7230599b17dbbb0?utm_campaign=1065&utm_source=git)** | Richmond, VA, United States | On Site | Dec 11 |
-| **[AAF International (American Air Filter)](http://www.aafintl.com/)** | **[Marketing Intern - Fall 2026 - Louisville Corporate](https://jobright.ai/jobs/info/6a7cce1b77d5f033c4b90b0e?utm_campaign=1065&utm_source=git)** | Louisville, KY, United States | On Site | Dec 11 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
