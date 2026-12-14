@@ -57,9 +57,15 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[Social View Agency](https://socialviewagency.com)** | **[Social Media Marketing Intern](https://jobright.ai/jobs/info/6b1f1ca58765b02ed79bae61?utm_campaign=1065&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 13 |
-| **[AVANTÉ](www.avantehq.com)** | **[Social Media Manager (Intern)](https://jobright.ai/jobs/info/6b1f1c17f37a0e9d31bfaf44?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 13 |
+| **[Cornell Fitness Centers](https://scl.cornell.edu/recreation/cornell-fitness-centers)** | **[Digital Marketing & Content Creation Intern](https://jobright.ai/jobs/info/6b1f2be42e69ff207dfbf407?utm_campaign=1065&utm_source=git)** | Williams, SC, United States | Hybrid | Dec 13 |
+| **[Electro](https://electrogum.com)** | **[Social Media & NIL Athlete Communications Intern](https://jobright.ai/jobs/info/6b1f2baec556152b40925a7f?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 13 |
 | **[Kroll](http://www.kroll.com)** | **[Intern, Go To Market](https://jobright.ai/jobs/info/6b1f19d18765b02ed79bae16?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 13 |
+| **[GRADIENT](gradientworld.com)** | **[Enter Social Media Marketing Intern](https://jobright.ai/jobs/info/6b1f296ff37a0e9d31bfb0aa?utm_campaign=1065&utm_source=git)** | Montreal, QC, Canada | On Site | Dec 13 |
+| **[Electro](https://electrogum.com)** | **[Social Media & College Athlete Outreach Intern](https://jobright.ai/jobs/info/6b1f2748f37a0e9d31bfb06a?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 13 |
+| ↳ | **[Social Media & Athlete Influencer Relations Intern](https://jobright.ai/jobs/info/6b1f27474818b9566e31d93d?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 13 |
+| **[AVI Foodsystems](http://www.AVIFoodsystems.com)** | **[Marketing Intern (PennWest Edinboro)](https://jobright.ai/jobs/info/6af0fc068022f8ddd31a300d?utm_campaign=1065&utm_source=git)** | Edinboro, PA, United States | On Site | Dec 13 |
+| **[dataing](https://www.dataing.io/)** | **[Marketing Intern  TikTok](https://jobright.ai/jobs/info/6b1f2330959ce4f699bfefc3?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 13 |
+| **[Social View Agency](https://socialviewagency.com)** | **[Social Media Marketing Intern](https://jobright.ai/jobs/info/6b1f1ca58765b02ed79bae61?utm_campaign=1065&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 13 |
 | **[Bass Pro Shops](https://www.basspro.com)** | **[Merchandising Intern-Fishing](https://jobright.ai/jobs/info/6b1f1a26c556152b409258a9?utm_campaign=1065&utm_source=git)** | Springfield, MO, United States | On Site | Dec 13 |
 | **[The Wonderful Company](http://www.wonderful.com/)** | **[Wonderful Scholar Summer Internship, Market Development](https://jobright.ai/jobs/info/6a60365a193c4d692385d78b?utm_campaign=1065&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 13 |
 | **[Connelly Partners](http://www.connellypartners.com)** | **[New Business Intern](https://jobright.ai/jobs/info/6b1f039275a7562d008606eb?utm_campaign=1065&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 13 |
@@ -151,10 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Americans for the Arts](http://www.americansforthearts.org/)** | **[2027 Marketing Internship](https://jobright.ai/jobs/info/6b1cde83959ce4f699bfcb12?utm_campaign=1065&utm_source=git)** | Washington, DC, United States | On Site | Dec 11 |
 | **[PGA Tour](http://www.pgatour.com)** | **[Client Services Intern](https://jobright.ai/jobs/info/6b11b8f1a7230599b17dbbb0?utm_campaign=1065&utm_source=git)** | Richmond, VA, United States | On Site | Dec 11 |
 | **[AAF International (American Air Filter)](http://www.aafintl.com/)** | **[Marketing Intern - Fall 2026 - Louisville Corporate](https://jobright.ai/jobs/info/6a7cce1b77d5f033c4b90b0e?utm_campaign=1065&utm_source=git)** | Louisville, KY, United States | On Site | Dec 11 |
-| **[Pelazzio](https://pelazzio.com/)** | **[Social Media Content Intern (Onsite)](https://jobright.ai/jobs/info/6b1e119f90b92e4d0cd5a241?utm_campaign=1065&utm_source=git)** | Houston, TX, United States | On Site | Dec 11 |
-| **[Kendra Scott](http://www.kendrascott.com)** | **[Performance Marketing Intern](https://jobright.ai/jobs/info/6b1cb1ed5ce7b69084d9ec66?utm_campaign=1065&utm_source=git)** | Austin, TX, United States | On Site | Dec 11 |
-| ↳ | **[Social Media Intern](https://jobright.ai/jobs/info/6b1cb85af37a0e9d31bf8780?utm_campaign=1065&utm_source=git)** | Austin, TX, United States | On Site | Dec 11 |
-| ↳ | **[Merchandising Intern](https://jobright.ai/jobs/info/6b1cb1eaca2a1f46a5945abf?utm_campaign=1065&utm_source=git)** | Austin, TX, United States | On Site | Dec 11 |
-| **[SharkNinja](http://www.sharkninja.com)** | **[Spring 2027: Social Sharks Community & Content Manager (January to June)](https://jobright.ai/jobs/info/6b1c377d959ce4f699bfa667?utm_campaign=1065&utm_source=git)** | Needham, MA, United States | Hybrid | Dec 11 |
-| **[Dairy Farmers of America](https://www.dfamilk.com/)** | **[Summer 2027 Farm Services Marketing Intern](https://jobright.ai/jobs/info/6b1a1a2b47779124769ad816?utm_campaign=1065&utm_source=git)** | Kansas City, KS, United States | On Site | Dec 11 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
