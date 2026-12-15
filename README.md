@@ -57,6 +57,13 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Torentify](https://torentify.com/)** | **[Online Marketing & SEO Analyst Intern](https://jobright.ai/jobs/info/6b20e6838c0267a494465ce0?utm_campaign=1065&utm_source=git)** | Fort Lauderdale, FL, United States | Remote | Dec 14 |
+| **[Future Mode](https://www.linkedin.com/company/80148032)** | **[Marketing & Communications Intern](https://jobright.ai/jobs/info/6b20e438e336e7f922a2e7c6?utm_campaign=1065&utm_source=git)** | El Segundo, CA, United States | On Site | Dec 14 |
+| **[Red Bull](https://redbull.com)** | **[2027 Internship, Summer - Youth Programs Marketing](https://jobright.ai/jobs/info/6b20dd93e8907145b65b835e?utm_campaign=1065&utm_source=git)** | Harrison, NJ, United States | On Site | Dec 14 |
+| **[Michaels Stores](https://www.michaels.com/)** | **[Merchandising Intern - Sourcing](https://jobright.ai/jobs/info/6b2095aee8907145b65b7958?utm_campaign=1065&utm_source=git)** | Irving, TX, United States | On Site | Dec 14 |
+| **[The Bancorp](http://www.thebancorp.com)** | **[Marketing Intern](https://jobright.ai/jobs/info/6b20dcb2999440b862fddce6?utm_campaign=1065&utm_source=git)** | Wilmington, DE, United States | On Site | Dec 14 |
+| ↳ | **[Strategic Communications Intern](https://jobright.ai/jobs/info/6b20dcb1e8907145b65b8357?utm_campaign=1065&utm_source=git)** | Sioux Falls, SD, United States | On Site | Dec 14 |
+| **[Moxell](https://www.linkedin.com/company/31184082)** | **[Product Marketing Intern](https://jobright.ai/jobs/info/6b20db355db7d5b78193db42?utm_campaign=1065&utm_source=git)** | Irvine, CA, United States | On Site | Dec 14 |
 | **[Kensington](https://www.kensingtontours.com/)** | **[Intern - Social Impact](https://jobright.ai/jobs/info/6b20d121a3e8a71b2c7e1bed?utm_campaign=1065&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 14 |
 | **[Jenni Kayne](http://jennikayne.com)** | **[Winter/Spring Social Media Intern - Oak Essentials](https://jobright.ai/jobs/info/6b20cea522255db1d5b2ccc4?utm_campaign=1065&utm_source=git)** | Los Angeles, CA, United States | Remote | Dec 14 |
 | **[Kensington](https://www.kensingtontours.com/)** | **[Event Intern](https://jobright.ai/jobs/info/6b20c9fd5db7d5b78193d832?utm_campaign=1065&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 14 |
@@ -150,11 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Pella Windows & Doors, Pella Northland](http://www.pellanorthland.com/)** | **[Marketing Intern](https://jobright.ai/jobs/info/6b203a71b60c288f0739bdff?utm_campaign=1065&utm_source=git)** | Brooklyn Park, Minnesota, United States | On Site | Dec 14 |
 | **[St. Louis CITY SC](https://www.stlcitysc.com)** | **[2027 Summer Internship: Community Relations Intern](https://jobright.ai/jobs/info/6b203a370f54700d3388e034?utm_campaign=1065&utm_source=git)** | St. Louis, MO, United States | On Site | Dec 14 |
 | **[Drive](thisisdrive.com)** | **[Spring Intern Wanted-Marketing Department](https://jobright.ai/jobs/info/6b2039bfa3e8a71b2c7df3e6?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 14 |
-| **[Global Partners LP](http://www.globalp.com/)** | **[Car Wash Club Operations & Marketing Intern](https://jobright.ai/jobs/info/6b200e595db7d5b78193a399?utm_campaign=1065&utm_source=git)** | Newton, United States | On Site | Dec 14 |
-| **[Tampa Counseling Place, LLC](https://tampacounselingplace.com)** | **[Social Media, PR & Non-Profit Intern - Spring 2027](https://jobright.ai/jobs/info/6b2036850f54700d3388de9c?utm_campaign=1065&utm_source=git)** | Tampa, FL, United States | Remote | Dec 14 |
-| **[Alliance for American Leadership (A4AL)](https://a4al.org)** | **[Communications Intern (volunteer)](https://jobright.ai/jobs/info/6b203662e336e7f922a2bd9e?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 14 |
-| **[WPP Media](http://www.wppmedia.com)** | **[2027 Summer Associate Program - Corporate Functions](https://jobright.ai/jobs/info/6b0dbdf32899ca3847389b25?utm_campaign=1065&utm_source=git)** | New York, NY, United States | Hybrid | Dec 14 |
-| **[McGraw Hill](http://www.mheducation.com)** | **[Digital Marketing Intern](https://jobright.ai/jobs/info/6b2032dfb60c288f0739bb02?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 14 |
-| **[WME](https://www.wmeagency.com)** | **[Intern, Communications](https://jobright.ai/jobs/info/6b202a385db7d5b78193ad89?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 14 |
-| **[CohnReznick](http://www.cohnreznick.com/)** | **[Marketing Automations & Data Summer 2027 Internship – Holmdel, NJ](https://jobright.ai/jobs/info/6b1c1e1f5ce7b69084d9c3b7?utm_campaign=1065&utm_source=git)** | Holmdel, NJ, United States | Hybrid | Dec 14 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
