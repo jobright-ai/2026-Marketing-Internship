@@ -57,11 +57,15 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[PIM Brands](https://pimbrands.com)** | **[Brand Management & Innovation Intern](https://jobright.ai/jobs/info/6b21d7507f1a1669054d3bd8?utm_campaign=1065&utm_source=git)** | Park Ridge, NJ, United States | On Site | Dec 15 |
+| **[LoomLogic Inc](https://www.loomlogic.xyz/)** | **[Marketing Scientist Intern](https://jobright.ai/jobs/info/6b21e1db3e9ec7da8310f316?utm_campaign=1065&utm_source=git)** | New York City, NY, United States | On Site | Dec 15 |
+| **[7 Flags Car Wash](https://www.7flagscarwash.com)** | **[Social Media Marketing Intern](https://jobright.ai/jobs/info/6b21e09e232bf49fe2e766c8?utm_campaign=1065&utm_source=git)** | Vallejo, CA, United States | On Site | Dec 15 |
 | **[Foodini](https://getfoodini.com)** | **[AI Forward Marketing Intern](https://jobright.ai/jobs/info/6b21df533313803f20581dd8?utm_campaign=1065&utm_source=git)** | Santa Monica, CA, United States | Hybrid | Dec 15 |
 | **[RDO Equipment Co.](http://www.rdoequipment.com/)** | **[Marketing Intern](https://jobright.ai/jobs/info/6b21bec4232bf49fe2e75243?utm_campaign=1065&utm_source=git)** | Fargo, ND, United States | On Site | Dec 15 |
+| **[SERC Reliability Corporation](http://www.serc1.org)** | **[Communications Intern](https://jobright.ai/jobs/info/6b11b7061ea92104b5f84f1c?utm_campaign=1065&utm_source=git)** | Charlotte, NC, United States | On Site | Dec 15 |
 | **[Vent Now](https://www.ventnow.ai/)** | **[Sales & Marketing Intern](https://jobright.ai/jobs/info/6b21dd1d3313803f20581afd?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 15 |
+| **[YETI](https://www.yeti.com)** | **[eCommerce Intern](https://jobright.ai/jobs/info/6b21a39b232bf49fe2e7407b?utm_campaign=1065&utm_source=git)** | Austin, TX, United States | On Site | Dec 15 |
 | **[The Church of Jesus Christ of Latter-day Saints](https://www.lds.org)** | **[Communications Specialist - BYU-Pathway Worldwide (Part-time, Student Employee)](https://jobright.ai/jobs/info/6b21d77b7f1a1669054d3bf5?utm_campaign=1065&utm_source=git)** | Salt Lake City, UT, United States | Remote | Dec 15 |
-| **[PIM Brands](https://pimbrands.com)** | **[Brand Management & Innovation Intern](https://jobright.ai/jobs/info/6b21d7507f1a1669054d3bd8?utm_campaign=1065&utm_source=git)** | Park Ridge, NJ, United States | On Site | Dec 15 |
 | **[News Corp](https://newscorp.com/)** | **[Advertising Operations Intern, Spring 2027 (10 Weeks, 24 Hours a Week)](https://jobright.ai/jobs/info/6b21d744f16ddea9fb4c32ef?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 15 |
 | **[New York Post](http://nypost.com/)** | **[Advertising Operations Intern, Spring 2027 (10 Weeks, 24 Hours a Week)](https://jobright.ai/jobs/info/6b21d711f16ddea9fb4c32de?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 15 |
 | **[Electro](https://electrogum.com)** | **[Social Media & NIL Outreach Intern](https://jobright.ai/jobs/info/6b21d64af16ddea9fb4c326b?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 15 |
@@ -111,7 +115,6 @@ For a complete list, click the following sortable link below:
 | **[Pennrose](https://www.pennrose.com/)** | **[Marketing Internship](https://jobright.ai/jobs/info/6b2196af3313803f2057efe0?utm_campaign=1065&utm_source=git)** | Philadelphia, PA, United States | On Site | Dec 15 |
 | **[Joele Frank](http://www.joelefrank.com/)** | **[2027 Summer Internship (San Francisco)](https://jobright.ai/jobs/info/6b21948ff16ddea9fb4c093d?utm_campaign=1065&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 15 |
 | ↳ | **[2027 Summer Internship (New York)](https://jobright.ai/jobs/info/6b21943f7f1a1669054d11a7?utm_campaign=1065&utm_source=git)** | New York | On Site | Dec 15 |
-| **[LV Collective](https://lvcollective.com)** | **[Social Media Intern / Rambler Northgate](https://jobright.ai/jobs/info/6aaa0d8b3387a3d9b67d8dc9?utm_campaign=1065&utm_source=git)** | College Station, TX, United States | On Site | Dec 15 |
 | **[Mann Publications](http://mannpublications.com)** | **[Intern Assistant for Winter-Spring](https://jobright.ai/jobs/info/6b2192863313803f2057ed38?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 15 |
 | **[Style On The Spot](http://www.StyleOnTheSpot.com)** | **[Public Relations Intern](https://jobright.ai/jobs/info/6b2191233313803f2057ec4b?utm_campaign=1065&utm_source=git)** | El Segundo, CA, United States | Hybrid | Dec 15 |
 | **[Meridian](usemeridian.io)** | **[GTM Intern](https://jobright.ai/jobs/info/6b2190df3313803f2057ec03?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 15 |
@@ -119,6 +122,7 @@ For a complete list, click the following sortable link below:
 | **[The Alfond Inn at Rollins](http://www.thealfondinn.com)** | **[Marketing Coordinator Intern](https://jobright.ai/jobs/info/6b218b73232bf49fe2e731a5?utm_campaign=1065&utm_source=git)** | Winter Park, FL, United States | On Site | Dec 15 |
 | **[DPR Construction](http://www.dpr.com)** | **[Marketing Intern](https://jobright.ai/jobs/info/6b218aff232bf49fe2e7311c?utm_campaign=1065&utm_source=git)** | Pasadena, CA, United States | On Site | Dec 15 |
 | **[Gainey's](https://www.gaineysconcrete.com)** | **[Events and Communications Intern](https://jobright.ai/jobs/info/6b21895d7f1a1669054d0911?utm_campaign=1065&utm_source=git)** | Holden, LA, United States | On Site | Dec 15 |
+| **[ONX Wines](https://www.onxwine.com)** | **[Seasonal Intern](https://jobright.ai/jobs/info/6b21e8863e9ec7da8310f4bc?utm_campaign=1065&utm_source=git)** | Paso Robles, CA, United States | On Site | Dec 15 |
 | **[Vertis Wealth](http://vertiswealth.com)** | **[Client Experience & Marketing Intern](https://jobright.ai/jobs/info/6ae5003877c09cb3bd4b0eda?utm_campaign=1065&utm_source=git)** | Chicago, IL, United States | On Site | Dec 15 |
 | **[PACCAR](http://www.paccar.com/)** | **[2027 Internship: Dealer Development Marketing](https://jobright.ai/jobs/info/6b0497927bec27df08f924d0?utm_campaign=1065&utm_source=git)** | Denton, TX, United States | On Site | Dec 15 |
 | **[Hollywood Branded](https://hollywoodbranded.com/)** | **[Creative Pop Culture Marketing Agency Spring Internship](https://jobright.ai/jobs/info/6b218bee7f1a1669054d0c6f?utm_campaign=1065&utm_source=git)** | Redondo Beach, CA, United States | On Site | Dec 15 |
@@ -153,8 +157,4 @@ For a complete list, click the following sortable link below:
 | **[SharkNinja](http://www.sharkninja.com)** | **[Spring 2027: Social Sharks Community & Content Manager (January to June)](https://jobright.ai/jobs/info/6b21620c7f1a1669054ce823?utm_campaign=1065&utm_source=git)** | New York, NY, United States | Hybrid | Dec 15 |
 | **[Unisys](http://www.unisys.com)** | **[Digital & AI Marketing Intern / US](https://jobright.ai/jobs/info/6ae998c3a291a1db4de24ade?utm_campaign=1065&utm_source=git)** | Blue Bell, PA, United States | On Site | Dec 15 |
 | **[Art and Wellness Enterprises](https://aweoffice.org)** | **[2027 Retail Merchandising Summer Intern](https://jobright.ai/jobs/info/6b04cb8f2d88b678f1179d51?utm_campaign=1065&utm_source=git)** | Bentonville, AR, United States | On Site | Dec 15 |
-| **[Public Health Solutions](https://www.healthsolutions.org)** | **[Communications & Development Marketing Intern](https://jobright.ai/jobs/info/6b2158f67f1a1669054ce453?utm_campaign=1065&utm_source=git)** | New York, NY, United States | Hybrid | Dec 15 |
-| **[Trace3](http://trace3.com)** | **[Social Media Intern](https://jobright.ai/jobs/info/6b008fef89d8ca1e84957482?utm_campaign=1065&utm_source=git)** | Irvine, CA, United States | Hybrid | Dec 15 |
-| **[Yardi](https://www.yardi.com)** | **[Intern](https://jobright.ai/jobs/info/6b05978a63d280053ef83422?utm_campaign=1065&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 15 |
-| **[INFAMOUS PR](https://www.infamouspr.com)** | **[Winter/Spring 2027 Events Team Intern](https://jobright.ai/jobs/info/6b2155a3f16ddea9fb4bda6f?utm_campaign=1065&utm_source=git)** | Los Angeles, CA, United States | Hybrid | Dec 15 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
