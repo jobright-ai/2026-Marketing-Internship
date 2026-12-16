@@ -57,7 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
-| **[AZIONE](https://azionepr.com)** | **[Public Relations Intern](https://jobright.ai/jobs/info/6b228983665b591caac3a511?utm_campaign=1065&utm_source=git)** | New York City metropolitan area, United States | On Site | Dec 16 |
+| **[Insomniac Events](http://insomniac.com)** | **[Insomniac - Paid Spring Public Relations Intern](https://jobright.ai/jobs/info/6acd60f1002e496d4bef20f8?utm_campaign=1065&utm_source=git)** | Calabasas, CA, United States | On Site | Dec 16 |
+| **[Studentsay](https://www.studentsay.org/)** | **[Social Media Marketing & Operations Intern (Mandarin Chinese Required)](https://jobright.ai/jobs/info/6b22987b714c4b0694cec70e?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 16 |
+| **[Live Nation Entertainment](https://www.livenationentertainment.com)** | **[Insomniac - Paid Spring Public Relations Intern](https://jobright.ai/jobs/info/6acd5fb2a56e5406e57c1192?utm_campaign=1065&utm_source=git)** | Calabasas, CA, United States | On Site | Dec 16 |
+| **[Celebree School](https://www.celebree.com/)** | **[Marketing intern](https://jobright.ai/jobs/info/6b22307019685f257d0ad0f3?utm_campaign=1065&utm_source=git)** | Cypress, TX, United States | Hybrid | Dec 16 |
 | **[Electro](https://electrogum.com)** | **[Social Media & Athlete Engagement Intern](https://jobright.ai/jobs/info/6b22883dd650a1260a424d8f?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 16 |
 | ↳ | **[Social Media Partnerships Intern](https://jobright.ai/jobs/info/6b228834d650a1260a424d8d?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 16 |
 | **[Trinity Property Consultants](https://www.trinity-pm.com)** | **[Social Media Marketing Intern - Chico, CA](https://jobright.ai/jobs/info/6acd929a3c831dc4086c2b56?utm_campaign=1065&utm_source=git)** | Chico, CA, United States | On Site | Dec 16 |
@@ -86,7 +89,6 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Intern, Marketing Strategy - Summer 2027](https://jobright.ai/jobs/info/6b2251258d6292601a784f08?utm_campaign=1065&utm_source=git)** | Cary, NC, United States | Hybrid | Dec 15 |
 | **[NVIDIA](https://www.nvidia.com)** | **[Global Marketing Intern- Summer 2027](https://jobright.ai/jobs/info/6b21b8a63313803f205805b2?utm_campaign=1065&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 15 |
 | ↳ | **[Global Communications Intern- Summer 2027](https://jobright.ai/jobs/info/6b21cb5b1622c669628fe7ed?utm_campaign=1065&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 15 |
-| **[Celebree School](https://www.celebree.com/)** | **[Marketing intern](https://jobright.ai/jobs/info/6b22307019685f257d0ad0f3?utm_campaign=1065&utm_source=git)** | Cypress, TX, United States | Hybrid | Dec 15 |
 | **[McGraw Hill](http://www.mheducation.com)** | **[Integrated Campaign Management Intern](https://jobright.ai/jobs/info/6b222f8c8d6292601a78477c?utm_campaign=1065&utm_source=git)** | Columbus, OH, United States | Remote | Dec 15 |
 | **[Brooks Running](http://www.brooksrunning.com)** | **[Sports Marketing Intern (Undergraduate)](https://jobright.ai/jobs/info/6b222566665b591caac38e91?utm_campaign=1065&utm_source=git)** | Seattle, WA, United States | On Site | Dec 15 |
 | **[Idea Peddler](https://ideapeddler.com)** | **[Spring 2027 Media Intern](https://jobright.ai/jobs/info/6b2212cd229dc368d4afb22c?utm_campaign=1065&utm_source=git)** | Austin, TX, United States | Hybrid | Dec 15 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Revere Health](https://reverehealth.com/)** | **[Marketing Intern - Part-Time - Provo](https://jobright.ai/jobs/info/6b218bd0232bf49fe2e731fb?utm_campaign=1065&utm_source=git)** | Provo, UT, United States | On Site | Dec 15 |
 | **[The Alfond Inn at Rollins](http://www.thealfondinn.com)** | **[Marketing Coordinator Intern](https://jobright.ai/jobs/info/6b218b73232bf49fe2e731a5?utm_campaign=1065&utm_source=git)** | Winter Park, FL, United States | On Site | Dec 15 |
 | **[DPR Construction](http://www.dpr.com)** | **[Marketing Intern](https://jobright.ai/jobs/info/6b218aff232bf49fe2e7311c?utm_campaign=1065&utm_source=git)** | Pasadena, CA, United States | On Site | Dec 15 |
-| **[Gainey's](https://www.gaineysconcrete.com)** | **[Events and Communications Intern](https://jobright.ai/jobs/info/6b21895d7f1a1669054d0911?utm_campaign=1065&utm_source=git)** | Holden, LA, United States | On Site | Dec 15 |
-| **[Vertis Wealth](http://vertiswealth.com)** | **[Client Experience & Marketing Intern](https://jobright.ai/jobs/info/6ae5003877c09cb3bd4b0eda?utm_campaign=1065&utm_source=git)** | Chicago, IL, United States | On Site | Dec 15 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
