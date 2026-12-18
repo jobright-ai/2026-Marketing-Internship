@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Electro](https://electrogum.com)** | **[Social Media & NIL Athlete Partner Outreach Intern](https://jobright.ai/jobs/info/6b24b15a21509f88a37db9a6?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 17 |
+| **[Ferrovial](http://www.ferrovial.com/en)** | **[US Communications Intern](https://jobright.ai/jobs/info/6b248a7de1324869aea009bb?utm_campaign=1065&utm_source=git)** | Austin, Texas, United States | Hybrid | Dec 17 |
 | **[Kin Euphorics](https://www.kineuphorics.com)** | **[Social Media & Content Creation Intern](https://jobright.ai/jobs/info/6b249f8d865930248073630c?utm_campaign=1065&utm_source=git)** | Austin, TX, United States | Hybrid | Dec 17 |
 | **[Global Electronics Association](https://www.electronics.org)** | **[Communications Intern](https://jobright.ai/jobs/info/6b249f53e1324869aea00e13?utm_campaign=1065&utm_source=git)** | Deerfield, IL, United States | Hybrid | Dec 17 |
 | **[Samantha Siu New York](https://www.samanthasiu.com)** | **[Social Media Management Intern](https://jobright.ai/jobs/info/6b2491e5155d4348d2e2fb96?utm_campaign=1065&utm_source=git)** | New York City metropolitan area, United States | Hybrid | Dec 17 |
@@ -66,11 +68,11 @@ For a complete list, click the following sortable link below:
 | **[Discovery Land Company](http://discoverylandco.com)** | **[Marketing Intern](https://jobright.ai/jobs/info/6b2483bf155d4348d2e2f7a4?utm_campaign=1065&utm_source=git)** | Amenia, NY, United States | On Site | Dec 17 |
 | **[Barracuda](http://www.barracuda.com/netcontinuum)** | **[Corporate Marketing Intern](https://jobright.ai/jobs/info/6b230b8ed650a1260a42a0e8?utm_campaign=1065&utm_source=git)** | Campbell, CA, United States | Hybrid | Dec 17 |
 | ↳ | **[Partner Marketing Intern](https://jobright.ai/jobs/info/6b230b6693b485be54343f41?utm_campaign=1065&utm_source=git)** | Chelmsford, MA, United States | Hybrid | Dec 17 |
-| **[Steelcase](https://www.steelcase.com/)** | **[2027 Year-Round Marketing Intern](https://jobright.ai/jobs/info/6b24648ad32cd76f641e8671?utm_campaign=1065&utm_source=git)** | Grand Rapids, MI, United States | On Site | Dec 17 |
 | **[Kustom Signals, Inc.](http://kustomsignals.com)** | **[Marketing and Digital Communications Intern](https://jobright.ai/jobs/info/6b24822ae1324869aea00604?utm_campaign=1065&utm_source=git)** | Lenexa, KS, United States | On Site | Dec 17 |
 | **[MPD, Inc.](http://mpdinc.com)** | **[Marketing and Digital Communications Intern](https://jobright.ai/jobs/info/6b2481a7e1324869aea0058b?utm_campaign=1065&utm_source=git)** | Lenexa, KS, United States | On Site | Dec 17 |
 | **[Forterra](https://www.forterra.com)** | **[2027 Intern - Growth](https://jobright.ai/jobs/info/6b2456f079cb96bfd8bf26a4?utm_campaign=1065&utm_source=git)** | Arlington, VA, United States | On Site | Dec 17 |
 | **[Unison](http://www.unison.com)** | **[Marketing Operations Intern](https://jobright.ai/jobs/info/6b11fa3aceef8eadd2d721f1?utm_campaign=1065&utm_source=git)** | Omaha, NE, United States | On Site | Dec 17 |
+| **[SharkNinja France](http://www.sharkninja.com)** | **[SPRING 2027: SOCIAL MEDIA & CONTENT INTERN (JANUARY TO JUNE)](https://jobright.ai/jobs/info/6b24a994e9b6ffdcf7686d26?utm_campaign=1065&utm_source=git)** | Mississauga, Ontario, Canada | Hybrid | Dec 17 |
 | **[BayCare Health System](https://baycare.org/bmg)** | **[College Intern](https://jobright.ai/jobs/info/6b044df921f0a1e0c8499c6d?utm_campaign=1065&utm_source=git)** | Clearwater, Florida, United States | Hybrid | Dec 17 |
 | ↳ | **[College Intern](https://jobright.ai/jobs/info/6b243f6f155d4348d2e2d4f2?utm_campaign=1065&utm_source=git)** | Clearwater, Florida, United States | On Site | Dec 17 |
 | **[Wattpad](https://www.wattpad.com)** | **[[WEBTOON] Social Media Intern](https://jobright.ai/jobs/info/6b2476fa155d4348d2e2f127?utm_campaign=1065&utm_source=git)** | El Segundo, CA, United States | Hybrid | Dec 17 |
@@ -83,7 +85,6 @@ For a complete list, click the following sortable link below:
 | **[GE Vernova](https://www.gevernova.com)** | **[Enterprise Strategy Intern Spring 2027 Jan - April](https://jobright.ai/jobs/info/6b24319fe1324869ae9fde99?utm_campaign=1065&utm_source=git)** | Cambridge, MA, United States | On Site | Dec 17 |
 | **[Fours (formerly Suger)](https://www.fours.com)** | **[Social Media Marketing Intern](https://jobright.ai/jobs/info/6b243fde155d4348d2e2d520?utm_campaign=1065&utm_source=git)** | Vancouver, BC, Canada | Hybrid | Dec 17 |
 | **[The Scotts Miracle-Gro Company](http://scottsmiraclegro.com/)** | **[Website Operations & Merchandising Intern](https://jobright.ai/jobs/info/6b22c515d650a1260a426cc7?utm_campaign=1065&utm_source=git)** | Marysville, OH, United States | On Site | Dec 17 |
-| **[Electro](https://electrogum.com)** | **[Social Media & NIL Partnerships Communications Intern](https://jobright.ai/jobs/info/6b246cc4155d4348d2e2ed96?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 17 |
 | **[Whisker](https://www.litter-robot.com/)** | **[Consumer Insights Summer Intern](https://jobright.ai/jobs/info/6b244d7fd32cd76f641e7c3e?utm_campaign=1065&utm_source=git)** | Auburn Hills, MI, United States | On Site | Dec 17 |
 | **[Infrastructure Consulting & Engineering](http://www.ice-eng.com)** | **[Social Media / Communications Intern](https://jobright.ai/jobs/info/6b244c3579cb96bfd8bf222d?utm_campaign=1065&utm_source=git)** | Daniel Island, SC, United States | On Site | Dec 17 |
 | **[Arcesium](http://www.arcesium.com)** | **[Corporate Marketing Intern](https://jobright.ai/jobs/info/6b2446b679cb96bfd8bf1c5e?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 17 |
@@ -130,7 +131,6 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Conversion Rate Optimization Intern](https://jobright.ai/jobs/info/6b00a524dfa58e4c244dd198?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 17 |
 | ↳ | **[Copywriter Intern - Spring 2027](https://jobright.ai/jobs/info/6b0f6523f9455b0083ac1b0f?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 17 |
 | **[NVIDIA](https://www.nvidia.com)** | **[Technical Product Marketing MBA Intern, AI Infrastructure - Summer 2027](https://jobright.ai/jobs/info/6b076337b624dcc57de79c02?utm_campaign=1065&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 17 |
-| **[HIP Video Promo](http://www.hipvideopromo.com/)** | **[Music PR & Social Media Marketing Internship](https://jobright.ai/jobs/info/6b242582426e365208324465?utm_campaign=1065&utm_source=git)** | South River, NJ, United States | On Site | Dec 17 |
 | **[Fifth & Cor](https://www.fifthandcor.com)** | **[Public Relations Intern](https://jobright.ai/jobs/info/6b2424d1d32cd76f641e6482?utm_campaign=1065&utm_source=git)** | Miami–Fort Lauderdale Area, United States | Hybrid | Dec 17 |
 | **[CRH](http://crh.com)** | **[Communications Intern (Atlanta, Georgia, Spring 2027)](https://jobright.ai/jobs/info/6b24239b79cb96bfd8bf0a13?utm_campaign=1065&utm_source=git)** | Atlanta, GA, United States | Remote | Dec 17 |
 | ↳ | **[Communications Intern (Atlanta, Georgia, Spring 2027)](https://jobright.ai/jobs/info/6b24239379cb96bfd8bf0a03?utm_campaign=1065&utm_source=git)** | Atlanta, GA, United States | Hybrid | Dec 17 |
