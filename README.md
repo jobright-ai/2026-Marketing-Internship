@@ -57,6 +57,14 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Mount Carmel Health System](https://www.mountcarmelhealth.com/)** | **[Intern - Student Ambassador](https://jobright.ai/jobs/info/6b24f47214df4cb6e63c1f91?utm_campaign=1065&utm_source=git)** | Columbus, OH, United States | On Site | Dec 18 |
+| **[Corsair](http://www.corsair.com)** | **[Technical Marketing Intern](https://jobright.ai/jobs/info/6b24ef789fd720ee2277af9c?utm_campaign=1065&utm_source=git)** | Milpitas, CA, United States | On Site | Dec 18 |
+| ↳ | **[DIY Campaign Coordinator Intern](https://jobright.ai/jobs/info/6b24ef7d9fd720ee2277afa3?utm_campaign=1065&utm_source=git)** | Milpitas, CA, United States | On Site | Dec 18 |
+| ↳ | **[Social Media Content Creator Intern](https://jobright.ai/jobs/info/6b24ef76e8ca036cd78ea067?utm_campaign=1065&utm_source=git)** | Milpitas, CA, United States | On Site | Dec 18 |
+| ↳ | **[Elgato Social Media Intern](https://jobright.ai/jobs/info/6b24ef79e8ca036cd78ea068?utm_campaign=1065&utm_source=git)** | Milpitas, CA, United States | On Site | Dec 18 |
+| ↳ | **[Gaming Social Media Content Intern](https://jobright.ai/jobs/info/6b24ef8de7d9e251c4d7d027?utm_campaign=1065&utm_source=git)** | Milpitas, CA, United States | On Site | Dec 18 |
+| ↳ | **[Website and Ecommerce Intern](https://jobright.ai/jobs/info/6b24ef7be8ca036cd78ea06b?utm_campaign=1065&utm_source=git)** | Duluth, GA, United States | On Site | Dec 18 |
+| ↳ | **[Corporate Marketing Campaigns Intern](https://jobright.ai/jobs/info/6b24f0ae9fd720ee2277afe3?utm_campaign=1065&utm_source=git)** | Milpitas, CA, United States | On Site | Dec 18 |
 | **[Wolf Trap Foundation for the Performing Arts](https://www.wolftrap.org/)** | **[Intern, Fundraising (Summer 2027) (33068)](https://jobright.ai/jobs/info/6b1247f816fb26a9adf3031a?utm_campaign=1065&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 17 |
 | **[LAX FC Soccer](lax-global.com/laxfc)** | **[Social Media Marketing Intern](https://jobright.ai/jobs/info/6b24cb88dd3113ef3f1a89b7?utm_campaign=1065&utm_source=git)** | Callaway, FL, United States | On Site | Dec 17 |
 | **[Diamond Baseball Holdings](http://diamondbaseballholdings.com/)** | **[Intern, Marketing (58815)](https://jobright.ai/jobs/info/6b24baeb223dfd79e6a2c371?utm_campaign=1065&utm_source=git)** | Sugar Land, TX, United States | On Site | Dec 17 |
@@ -137,8 +145,8 @@ For a complete list, click the following sortable link below:
 | **[Dairy Farmers of Wisconsin](https://www.wisconsindairy.org)** | **[Farmer Communication Intern](https://jobright.ai/jobs/info/6b242a8f426e3652083246da?utm_campaign=1065&utm_source=git)** | Madison, WI, United States | Hybrid | Dec 17 |
 | **[ARCO a Family of Construction Companies](https://thearcoway.com)** | **[Regional Events Intern (Summer 2027)](https://jobright.ai/jobs/info/6b11a4f51ea92104b5f83a7f?utm_campaign=1065&utm_source=git)** | Raleigh, NC, United States | On Site | Dec 17 |
 | **[Golden Hippo®](http://goldenhippomedia.com)** | **[Influencer Intern - Spring 2027](https://jobright.ai/jobs/info/6ad8fda2e4b94611ab851599?utm_campaign=1065&utm_source=git)** | Woodland Hills, CA, United States | Hybrid | Dec 17 |
-| ↳ | **[eCommerce Amazon Intern - Spring 2027](https://jobright.ai/jobs/info/6b05e66b0e7eacd1ea6443a6?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 17 |
 | ↳ | **[Conversion Rate Optimization Intern](https://jobright.ai/jobs/info/6b00a524dfa58e4c244dd198?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 17 |
+| ↳ | **[eCommerce Amazon Intern - Spring 2027](https://jobright.ai/jobs/info/6b05e66b0e7eacd1ea6443a6?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 17 |
 | ↳ | **[Copywriter Intern - Spring 2027](https://jobright.ai/jobs/info/6b0f6523f9455b0083ac1b0f?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 17 |
 | **[NVIDIA](https://www.nvidia.com)** | **[Technical Product Marketing MBA Intern, AI Infrastructure - Summer 2027](https://jobright.ai/jobs/info/6b076337b624dcc57de79c02?utm_campaign=1065&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 17 |
 | **[Fifth & Cor](https://www.fifthandcor.com)** | **[Public Relations Intern](https://jobright.ai/jobs/info/6b2424d1d32cd76f641e6482?utm_campaign=1065&utm_source=git)** | Miami–Fort Lauderdale Area, United States | Hybrid | Dec 17 |
@@ -148,13 +156,5 @@ For a complete list, click the following sortable link below:
 | **[SharkNinja](http://www.sharkninja.com)** | **[Spring 2027: Social Media & Content Intern (January to June)](https://jobright.ai/jobs/info/6b241c22155d4348d2e2c35e?utm_campaign=1065&utm_source=git)** | Mississauga, Ontario, Canada | Hybrid | Dec 17 |
 | **[Hyatt Vacation Ownership](https://www.hyattresidenceclub.com/)** | **[Hybrid Marketing Administrative Intern (January 2027 - July 2027 Full-Time)](https://jobright.ai/jobs/info/6b24163a155d4348d2e2c114?utm_campaign=1065&utm_source=git)** | United States | Hybrid | Dec 17 |
 | **[Alliance for American Leadership (A4AL)](https://a4al.org)** | **[Public Relations Intern (Volunteer)](https://jobright.ai/jobs/info/6b2416eb4f423626a864c538?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 17 |
-| **[Guarantee Trust Life Insurance Company](https://www.gtlic.com/)** | **[Creative Marketing Intern](https://jobright.ai/jobs/info/6b0dc54af91499900ee59446?utm_campaign=1065&utm_source=git)** | Glenview, IL, United States | On Site | Dec 17 |
-| ↳ | **[Creative Marketing Intern](https://jobright.ai/jobs/info/6b0dc715621caf01dbd9e596?utm_campaign=1065&utm_source=git)** | Glenview, Illinois, United States | On Site | Dec 17 |
-| **[Rosenblum Law](https://rosenblumlawfirm.com/)** | **[Social Media Intern](https://jobright.ai/jobs/info/6b241670155d4348d2e2c12e?utm_campaign=1065&utm_source=git)** | Clifton, NJ, United States | On Site | Dec 17 |
-| **[Chicago Fire FC](https://www.chicagofirefc.com/)** | **[Events Intern](https://jobright.ai/jobs/info/6b241652426e365208323dd1?utm_campaign=1065&utm_source=git)** | Chicago, IL, United States | On Site | Dec 17 |
-| **[Cambridge Office for Tourism](https://www.cambridgeusa.org/)** | **[Intern](https://jobright.ai/jobs/info/6b241644e1324869ae9fcfce?utm_campaign=1065&utm_source=git)** | Cambridge, MA, United States | On Site | Dec 17 |
-| **[Foodbuy USA](http://www.foodbuy.com)** | **[Marketing Intern, Chartwells Higher Ed / University of Central Oklahoma](https://jobright.ai/jobs/info/6b24157979cb96bfd8bf0416?utm_campaign=1065&utm_source=git)** | Edmond, OK, United States | On Site | Dec 17 |
-| **[Franklin County Data Center (FCDC)](https://datacenter.franklincountyohio.gov)** | **[2027 Summer Communications Fellow](https://jobright.ai/jobs/info/6b241550155d4348d2e2c04d?utm_campaign=1065&utm_source=git)** | Columbus, OH, United States | On Site | Dec 17 |
-| **[Wolf Trap Foundation for the Performing Arts](https://www.wolftrap.org/)** | **[Intern, Social Media (Summer 2027) (33330)](https://jobright.ai/jobs/info/6b241291155d4348d2e2bddc?utm_campaign=1065&utm_source=git)** | Vienna, VA, United States | Hybrid | Dec 17 |
-| **[Augeo](http://www.augeomarketing.com)** | **[Summer Internship](https://jobright.ai/jobs/info/6b24676d79cb96bfd8bf2f8e?utm_campaign=1065&utm_source=git)** | Saint Paul, MN, United States | Hybrid | Dec 17 |
+| **[Guarantee Trust Life Insurance Company](https://www.gtlic.com/)** | **[Creative Marketing Intern](https://jobright.ai/jobs/info/6b0dc715621caf01dbd9e596?utm_campaign=1065&utm_source=git)** | Glenview, Illinois, United States | On Site | Dec 17 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
