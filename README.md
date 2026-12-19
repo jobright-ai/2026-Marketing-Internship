@@ -57,8 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Dairy Farmers of Wisconsin](https://www.wisconsindairy.org)** | **[Farmer Communication Intern](https://jobright.ai/jobs/info/6b242a8f426e3652083246da?utm_campaign=1065&utm_source=git)** | Madison, WI, United States | Hybrid | Dec 18 |
 | **[TDK InvenSense](http://www.invensense.com)** | **[Marketing Intern](https://jobright.ai/jobs/info/6b25f0238adab3bec560ce5e?utm_campaign=1065&utm_source=git)** | San Jose, CA, United States | Hybrid | Dec 18 |
-| **[Kiwi](https://www.linkedin.com/company/106862183)** | **[Content Intern](https://jobright.ai/jobs/info/6b25edf48c05d77f412688a6?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 18 |
 | **[Electro](https://electrogum.com)** | **[Social Media & Influencer Outreach Intern](https://jobright.ai/jobs/info/6b25ebc2b389ac6326ac44e0?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 18 |
 | **[Blueme](https://www.bluemefragrance.com)** | **[Marketing and Operations Intern](https://jobright.ai/jobs/info/6b25eb8c8adab3bec560ccab?utm_campaign=1065&utm_source=git)** | Bethesda, MD, United States | On Site | Dec 18 |
 | **[The Global Institute for Health and Human Rights](http://www.albany.edu/gihhr/)** | **[Marketing & Communications Intern](https://jobright.ai/jobs/info/6b25e1ef8adab3bec560cabe?utm_campaign=1065&utm_source=git)** | Center, Indiana, United States | On Site | Dec 18 |
@@ -71,8 +71,8 @@ For a complete list, click the following sortable link below:
 | **[HYBE AMERICAS](https://hybecorp.com)** | **[Publicity/ Communications Intern](https://jobright.ai/jobs/info/6b25cda68c05d77f41267ef8?utm_campaign=1065&utm_source=git)** | Nashville, TN, United States | On Site | Dec 18 |
 | **[Blue Ocean Tea Company](https://blueoceantea.com/thank-you)** | **[Marketing Intern](https://jobright.ai/jobs/info/6b25cd7f8adab3bec560c443?utm_campaign=1065&utm_source=git)** | Vancouver, BC, Canada | Hybrid | Dec 18 |
 | **[The Lede Company](https://ledecompany.com)** | **[Brand NYFW Freelance Publicist](https://jobright.ai/jobs/info/6b133b708871bada0e280c56?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 18 |
-| **[The Hoffman Agency](http://www.hoffman.com/)** | **[Public Relations Intern - Winter/Spring](https://jobright.ai/jobs/info/6b25bcb414df4cb6e63c70aa?utm_campaign=1065&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 18 |
-| ↳ | **[Public Relations Intern - Winter/Spring Program](https://jobright.ai/jobs/info/6b25bc8e8adab3bec560be76?utm_campaign=1065&utm_source=git)** | Portland, OR, United States | Hybrid | Dec 18 |
+| **[The Hoffman Agency](http://www.hoffman.com/)** | **[Public Relations Intern - Winter/Spring Program](https://jobright.ai/jobs/info/6b25bc8e8adab3bec560be76?utm_campaign=1065&utm_source=git)** | Portland, OR, United States | Hybrid | Dec 18 |
+| ↳ | **[Public Relations Intern - Winter/Spring](https://jobright.ai/jobs/info/6b25bcb414df4cb6e63c70aa?utm_campaign=1065&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 18 |
 | **[Music@Menlo](https://musicatmenlo.org)** | **[Development and Events Intern](https://jobright.ai/jobs/info/6b25ca568c05d77f41267e38?utm_campaign=1065&utm_source=git)** | Atherton, CA, United States | On Site | Dec 18 |
 | ↳ | **[Marketing and Communications Intern](https://jobright.ai/jobs/info/6b25ca418c05d77f41267e34?utm_campaign=1065&utm_source=git)** | Atherton, California, United States | On Site | Dec 18 |
 | **[The Moth](http://themoth.org)** | **[Social Media Marketing Intern](https://jobright.ai/jobs/info/6b25c97eb389ac6326ac3adb?utm_campaign=1065&utm_source=git)** | New York, NY, United States | Hybrid | Dec 18 |
@@ -88,8 +88,8 @@ For a complete list, click the following sortable link below:
 | **[Parkland Corporation](https://www.parkland.ca/)** | **[Intern - Marketing](https://jobright.ai/jobs/info/6b25c66f8adab3bec560c218?utm_campaign=1065&utm_source=git)** | Dallas, TX, United States | On Site | Dec 18 |
 | ↳ | **[Intern - BD & Marketing](https://jobright.ai/jobs/info/6b25c6696b78cb6383707f58?utm_campaign=1065&utm_source=git)** | Dallas, TX, United States | On Site | Dec 18 |
 | **[Milwaukee Bucks Inc.](http://bucks.com)** | **[Integrated Marketing Intern](https://jobright.ai/jobs/info/6b25c5ff095adb9185287e07?utm_campaign=1065&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 18 |
-| **[Galderma](http://www.galderma.com)** | **[Galderma Summer 2027 Intern: Therapeutic Dermatology - Market Access & Patient Services](https://jobright.ai/jobs/info/6b25a7498c05d77f41266cde?utm_campaign=1065&utm_source=git)** | Boston, MA, United States | On Site | Dec 18 |
-| ↳ | **[Galderma Summer 2027 Intern: Therapeutic Dermatology - Brand Marketing](https://jobright.ai/jobs/info/6b25a74b14df4cb6e63c635a?utm_campaign=1065&utm_source=git)** | Boston, MA, United States | On Site | Dec 18 |
+| **[Galderma](http://www.galderma.com)** | **[Galderma Summer 2027 Intern: Therapeutic Dermatology - Brand Marketing](https://jobright.ai/jobs/info/6b25a74b14df4cb6e63c635a?utm_campaign=1065&utm_source=git)** | Boston, MA, United States | On Site | Dec 18 |
+| ↳ | **[Galderma Summer 2027 Intern: Therapeutic Dermatology - Market Access & Patient Services](https://jobright.ai/jobs/info/6b25a7498c05d77f41266cde?utm_campaign=1065&utm_source=git)** | Boston, MA, United States | On Site | Dec 18 |
 | ↳ | **[Galderma Summer 2027 Intern: Alastin Marketing ](https://jobright.ai/jobs/info/6b25a77214df4cb6e63c6374?utm_campaign=1065&utm_source=git)** | Miami, FL, United States | On Site | Dec 18 |
 | **[Bridge Specialty Group](https://bridgespecialtygroup.com/)** | **[Wholesale Risk Management & Insurance Intern](https://jobright.ai/jobs/info/6b258fe6b389ac6326ac1d35?utm_campaign=1065&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 18 |
 | **[Hamilton Tiger-Cats Football Club](https://ticats.ca)** | **[Intern, Communications & Media Relations](https://jobright.ai/jobs/info/6b25c4d58c05d77f41267c5e?utm_campaign=1065&utm_source=git)** | Hamilton, ON, Canada | On Site | Dec 18 |
