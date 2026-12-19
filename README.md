@@ -57,6 +57,8 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Atlas Copco Group](https://www.atlascopcogroup.com)** | **[Digital Marketing Intern - Rock Hill, SC](https://jobright.ai/jobs/info/6aee1c5ec7498922fe0c80a4?utm_campaign=1065&utm_source=git)** | Rock Hill, SC, United States | On Site | Dec 19 |
+| **[Simon Property Group](https://www.simon.com/)** | **[Intern, Social Media](https://jobright.ai/jobs/info/6ab42a24ef911c35dffa3b41?utm_campaign=1065&utm_source=git)** | Ann Arbor, MI, United States | On Site | Dec 19 |
 | **[Electro](https://electrogum.com)** | **[Social Media & Athlete Outreach Intern](https://jobright.ai/jobs/info/6b269b4f14df4cb6e63c9768?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 19 |
 | **[Mars](https://www.mars.com)** | **[Summer 2027 Mars Snacking MBA Marketing and Brand Management Internship](https://jobright.ai/jobs/info/6b17431b846376c5e53ca3c0?utm_campaign=1065&utm_source=git)** | Chicago, IL, United States | On Site | Dec 19 |
 | **[Electro](https://electrogum.com)** | **[Social Media & NIL Athlete Outreach Intern](https://jobright.ai/jobs/info/6b268c46b389ac6326ac59f8?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 19 |
@@ -72,8 +74,8 @@ For a complete list, click the following sortable link below:
 | **[Amcor](http://www.amcor.com/)** | **[Intern - Corporate Communications](https://jobright.ai/jobs/info/6aed0e34a9ea762a0409499b?utm_campaign=1065&utm_source=git)** | Manchester, MI, United States | Hybrid | Dec 19 |
 | **[DeafandHoH.com, LLC](https://deafandhoh.com)** | **[Social Media Marketing Intern](https://jobright.ai/jobs/info/6b266a486b78cb6383709c77?utm_campaign=1065&utm_source=git)** | Waukesha County, WI, United States | On Site | Dec 19 |
 | **[Q2](https://www.q2.com)** | **[2027 Summer Internship - Marketing](https://jobright.ai/jobs/info/6ad13fc0a4f99fef819430d4?utm_campaign=1065&utm_source=git)** | Austin, TX, United States | On Site | Dec 19 |
-| **[WME Group](https://www.wmeagency.com)** | **[Intern, Digital Marketing](https://jobright.ai/jobs/info/6b265f218c05d77f412698a9?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
-| ↳ | **[Intern, The Wall Group](https://jobright.ai/jobs/info/6b265f20095adb9185289a83?utm_campaign=1065&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 19 |
+| **[WME Group](https://www.wmeagency.com)** | **[Intern, The Wall Group](https://jobright.ai/jobs/info/6b265f20095adb9185289a83?utm_campaign=1065&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 19 |
+| ↳ | **[Intern, Digital Marketing](https://jobright.ai/jobs/info/6b265f218c05d77f412698a9?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | **[Omnicom](https://www.omc.com)** | **[Intern, Corporate & Public Affairs](https://jobright.ai/jobs/info/6aee1764bd2f33eea72d70e0?utm_campaign=1065&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 19 |
 | ↳ | **[Intern, Social & Influencer](https://jobright.ai/jobs/info/6aee171bc7498922fe0c7a66?utm_campaign=1065&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 19 |
 | **[MedPro Group](https://www.medpro.com/)** | **[Intern - Marketing - Project Management](https://jobright.ai/jobs/info/6ae4fa2beab1f9673097ea40?utm_campaign=1065&utm_source=git)** | Fort Wayne, IN, United States | Hybrid | Dec 19 |
@@ -87,7 +89,6 @@ For a complete list, click the following sortable link below:
 | **[Dairy Farmers of Wisconsin](https://www.wisconsindairy.org)** | **[Farmer Communication Intern](https://jobright.ai/jobs/info/6b242a8f426e3652083246da?utm_campaign=1065&utm_source=git)** | Madison, WI, United States | Hybrid | Dec 18 |
 | **[TDK InvenSense](http://www.invensense.com)** | **[Marketing Intern](https://jobright.ai/jobs/info/6b25f0238adab3bec560ce5e?utm_campaign=1065&utm_source=git)** | San Jose, CA, United States | Hybrid | Dec 18 |
 | **[The Global Institute for Health and Human Rights](http://www.albany.edu/gihhr/)** | **[Marketing & Communications Intern](https://jobright.ai/jobs/info/6b25e1ef8adab3bec560cabe?utm_campaign=1065&utm_source=git)** | Center, Indiana, United States | On Site | Dec 18 |
-| **[Electro](https://electrogum.com)** | **[Social Media & NIL Athlete Communications Intern](https://jobright.ai/jobs/info/6b25daf0095adb918528861f?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 18 |
 | **[Resilience](https://www.ourresilience.org)** | **[Marketing & Communications Intern](https://jobright.ai/jobs/info/6b25d2298c05d77f412680b8?utm_campaign=1065&utm_source=git)** | Chicago, IL, United States | Hybrid | Dec 18 |
 | **[Hudson Pacific Properties](http://hudsonpacificproperties.com)** | **[2027 NextGen Summer Internship - Marketing and Communications](https://jobright.ai/jobs/info/6b258dcb095adb9185285f5c?utm_campaign=1065&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 18 |
 | **[The Hoffman Agency](http://www.hoffman.com/)** | **[Public Relations Intern - Winter/Spring 2027  Program](https://jobright.ai/jobs/info/6b25d01714df4cb6e63c76fe?utm_campaign=1065&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 18 |
@@ -114,9 +115,8 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Intern - BD & Marketing](https://jobright.ai/jobs/info/6b25c6696b78cb6383707f58?utm_campaign=1065&utm_source=git)** | Dallas, TX, United States | On Site | Dec 18 |
 | **[Milwaukee Bucks Inc.](http://bucks.com)** | **[Integrated Marketing Intern](https://jobright.ai/jobs/info/6b25c5ff095adb9185287e07?utm_campaign=1065&utm_source=git)** | Milwaukee, WI, United States | On Site | Dec 18 |
 | **[Galderma](http://www.galderma.com)** | **[Galderma Summer 2027 Intern: Therapeutic Dermatology - Brand Marketing](https://jobright.ai/jobs/info/6b25a74b14df4cb6e63c635a?utm_campaign=1065&utm_source=git)** | Boston, MA, United States | On Site | Dec 18 |
-| ↳ | **[Galderma Summer 2027 Intern: Alastin Marketing ](https://jobright.ai/jobs/info/6b25a77214df4cb6e63c6374?utm_campaign=1065&utm_source=git)** | Miami, FL, United States | On Site | Dec 18 |
 | ↳ | **[Galderma Summer 2027 Intern: Therapeutic Dermatology - Market Access & Patient Services](https://jobright.ai/jobs/info/6b25a7498c05d77f41266cde?utm_campaign=1065&utm_source=git)** | Boston, MA, United States | On Site | Dec 18 |
-| **[Bridge Specialty Group](https://bridgespecialtygroup.com/)** | **[Wholesale Risk Management & Insurance Intern](https://jobright.ai/jobs/info/6b258fe6b389ac6326ac1d35?utm_campaign=1065&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 18 |
+| ↳ | **[Galderma Summer 2027 Intern: Alastin Marketing ](https://jobright.ai/jobs/info/6b25a77214df4cb6e63c6374?utm_campaign=1065&utm_source=git)** | Miami, FL, United States | On Site | Dec 18 |
 | **[Hamilton Tiger-Cats Football Club](https://ticats.ca)** | **[Intern, Communications & Media Relations](https://jobright.ai/jobs/info/6b25c4d58c05d77f41267c5e?utm_campaign=1065&utm_source=git)** | Hamilton, ON, Canada | On Site | Dec 18 |
 | ↳ | **[Intern, Social Media](https://jobright.ai/jobs/info/6b25c4d38adab3bec560c19c?utm_campaign=1065&utm_source=git)** | Hamilton, ON, Canada | On Site | Dec 18 |
 | **[New York Post](http://nypost.com/)** | **[Decider Social Intern, Spring 2027 (10 Weeks, 24 Hours a Week)](https://jobright.ai/jobs/info/6b12fbf8593d8542eff52ebe?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 18 |
@@ -151,10 +151,10 @@ For a complete list, click the following sortable link below:
 | **[Common Cause](http://www.commoncause.org/)** | **[Social Media Intern](https://jobright.ai/jobs/info/6b25a6f96b78cb6383706efb?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 18 |
 | **[Franklin Electric](http://www.franklin-electric.com/corporate/default.aspx)** | **[Marketing Intern](https://jobright.ai/jobs/info/6b1306f21d0a5ca530b3fe98?utm_campaign=1065&utm_source=git)** | Madison, WI, United States | On Site | Dec 18 |
 | **[Formlabs](http://www.formlabs.com)** | **[Marketing Events Logistics Intern (Summer 2027)](https://jobright.ai/jobs/info/6b006f8046419e65476b3e85?utm_campaign=1065&utm_source=git)** | Somerville, MA, United States | On Site | Dec 18 |
-| **[Samantha Siu New York](https://www.samanthasiu.com)** | **[Social Media Management Intern](https://jobright.ai/jobs/info/6b259c1d8adab3bec560ac19?utm_campaign=1065&utm_source=git)** | Brooklyn, NY, United States | Hybrid | Dec 18 |
 | **[Tigerless Health](https://tigerless.com)** | **[Content & Growth Marketing Internship (Bilingual English & Mandarin)](https://jobright.ai/jobs/info/6b259a0a14df4cb6e63c5c13?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 18 |
 | **[RTS Consulting Automation](http://www.rtsperfectplant.com/)** | **[Marketing Intern](https://jobright.ai/jobs/info/6b25981114df4cb6e63c5a82?utm_campaign=1065&utm_source=git)** | Etobicoke, Ontario, Canada | On Site | Dec 18 |
 | **[Social View Agency](https://socialviewagency.com)** | **[Social Media Content Intern](https://jobright.ai/jobs/info/6b2593ac6b78cb6383706494?utm_campaign=1065&utm_source=git)** | Columbus, OH, United States | Hybrid | Dec 18 |
 | **[American Liver Foundation](http://www.liverfoundation.org/)** | **[Intern - Liver Life Walk, Columbia, SC](https://jobright.ai/jobs/info/6b25846214df4cb6e63c5219?utm_campaign=1065&utm_source=git)** | Columbia, SC, United States | Remote | Dec 18 |
 | **[H&H Group | B Corp™](https://www.hh.global)** | **[Marketing Intern](https://jobright.ai/jobs/info/6b2582438c05d77f41265ae4?utm_campaign=1065&utm_source=git)** | Orlando, FL, United States | Hybrid | Dec 18 |
+| ↳ | **[Marketing Intern](https://jobright.ai/jobs/info/6b2580348adab3bec5609d79?utm_campaign=1065&utm_source=git)** | Orlando, FL, United States | On Site | Dec 18 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
