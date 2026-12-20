@@ -57,6 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[NVIDIA](https://www.nvidia.com)** | **[Product Marketing Management MBA Intern - Summer 2027](https://jobright.ai/jobs/info/6b0770d1fbcb892eea5e33b9?utm_campaign=1065&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 20 |
+| **[dataing](https://www.dataing.io/)** | **[Marketing Intern Tik Tok  💘💘 💘](https://jobright.ai/jobs/info/6b280ccc8c05d77f4126d16b?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 20 |
+| **[1AM Talent Group](https://www.1amtalentgroup.com)** | **[Influencer Marketing Internship - Winter/Spring](https://jobright.ai/jobs/info/6b2805bab389ac6326ac8bda?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 20 |
+| **[Momentive](https://www.momentive.com/)** | **[Summer 2027 Intern - Coatings Marketing](https://jobright.ai/jobs/info/6a9931218974952dfc949c39?utm_campaign=1065&utm_source=git)** | Niskayuna, NY, United States | On Site | Dec 20 |
 | **[LogRocket](https://logrocket.com)** | **[Relationship Marketing Intern](https://jobright.ai/jobs/info/6ab6b0ff9d4843569fe4edca?utm_campaign=1065&utm_source=git)** | Boston, MA, United States | Hybrid | Dec 20 |
 | **[Diversified Energy Company](https://www.div.energy/)** | **[2027 Summer Intern- Marketing/ Trading](https://jobright.ai/jobs/info/6ad2db2f810010ec72f5a6ee?utm_campaign=1065&utm_source=git)** | Lexington, KY, United States | On Site | Dec 20 |
 | **[Tencent](https://www.tencent.com/)** | **[Marketing Intern（Palo Alto）](https://jobright.ai/jobs/info/6b1120b3a82eed946e877009?utm_campaign=1065&utm_source=git)** | Palo Alto, CA, United States | On Site | Dec 20 |
@@ -101,8 +105,8 @@ For a complete list, click the following sortable link below:
 | **[WME](https://www.wmeagency.com)** | **[Intern, The Wall Group](https://jobright.ai/jobs/info/6b2648f68adab3bec560daee?utm_campaign=1065&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 19 |
 | **[Intuitive](https://www.intuitive.com/)** | **[Brand and Content Strategy Intern](https://jobright.ai/jobs/info/6b27291214df4cb6e63caad5?utm_campaign=1065&utm_source=git)** | Sunnyvale, CA, United States | On Site | Dec 19 |
 | **[Electro](https://electrogum.com)** | **[NIL Athlete Outreach & Social Media Intern](https://jobright.ai/jobs/info/6b272702b389ac6326ac6e33?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 19 |
-| **[WME](https://www.wmeagency.com)** | **[Intern, Brand Partnerships](https://jobright.ai/jobs/info/6b270b948adab3bec560f19e?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
-| ↳ | **[Intern, Brand Partnerships](https://jobright.ai/jobs/info/6b270b8614df4cb6e63ca590?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
+| **[WME](https://www.wmeagency.com)** | **[Intern, Brand Partnerships](https://jobright.ai/jobs/info/6b270b8614df4cb6e63ca590?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
+| ↳ | **[Intern, Brand Partnerships](https://jobright.ai/jobs/info/6b270b948adab3bec560f19e?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | ↳ | **[Intern, Marketing/Events](https://jobright.ai/jobs/info/6b270b8314df4cb6e63ca58d?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | ↳ | **[Intern, Brand Strategy](https://jobright.ai/jobs/info/6b270b838adab3bec560f196?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | ↳ | **[Intern, Brand Strategy](https://jobright.ai/jobs/info/6b270b82095adb918528ae26?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
@@ -115,7 +119,7 @@ For a complete list, click the following sortable link below:
 | **[Parkland Corporation](https://www.parkland.ca/)** | **[Intern - Retail Merchandising – January 2027 (4, 8, or 12-Month Term)](https://jobright.ai/jobs/info/6b2575cd095adb918528519d?utm_campaign=1065&utm_source=git)** | Calgary, AB, Canada | On Site | Dec 19 |
 | **[Wheelhouse Advisory Group, LLC](https://www.wheelhouseretirement.com)** | **[Marketing Assistant/Intern](https://jobright.ai/jobs/info/6b27065114df4cb6e63ca36c?utm_campaign=1065&utm_source=git)** | State Line City, IN, United States | On Site | Dec 19 |
 | **[WME Group](https://www.wmeagency.com)** | **[Intern, Brand Partnerships](https://jobright.ai/jobs/info/6b26e720095adb918528a97b?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
-| ↳ | **[Intern, Brand Partnerships](https://jobright.ai/jobs/info/6b270b7c8adab3bec560f194?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
+| ↳ | **[Intern, Brand Partnerships](https://jobright.ai/jobs/info/6b26e7218adab3bec560ecdd?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | ↳ | **[Intern, Brand Strategy](https://jobright.ai/jobs/info/6b26e7228c05d77f4126a888?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | ↳ | **[Intern, The Wall Group](https://jobright.ai/jobs/info/6b267ca66b78cb6383709f0c?utm_campaign=1065&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 19 |
 | **[15Wins](https://www.15wins.com)** | **[Sales & Marketing Intern](https://jobright.ai/jobs/info/6b26f2d7095adb918528ab3b?utm_campaign=1065&utm_source=git)** | New York, NY, United States | Hybrid | Dec 19 |
@@ -153,8 +157,4 @@ For a complete list, click the following sortable link below:
 | **[AG Consulting Partners, Inc.](https://agconsultingpartners.com/)** | **[Marketing & Social Media Intern](https://jobright.ai/jobs/info/6b262c52095adb91852894e4?utm_campaign=1065&utm_source=git)** | Redmond, WA, United States | Remote | Dec 18 |
 | **[Intuitive](https://www.intuitive.com/)** | **[Brand and Content Strategy Intern](https://jobright.ai/jobs/info/6b2738f16b78cb638370b52e?utm_campaign=1065&utm_source=git)** | Sunnyvale, CA, United States | On Site | Dec 18 |
 | **[Lucas Public Affairs](https://lucaspublicaffairs.com)** | **[Strategic Communications and Public Affairs Apprentice](https://jobright.ai/jobs/info/6b261ebd6b78cb6383709391?utm_campaign=1065&utm_source=git)** | Sacramento, CA, United States | Hybrid | Dec 18 |
-| **[Hackensack Meridian Health](https://www.hackensackmeridianhealth.org)** | **[Intern, Marketing (multiple Hackensack Meridian locations)](https://jobright.ai/jobs/info/6b2613f36b78cb638370925f?utm_campaign=1065&utm_source=git)** | Edison, NJ, United States | Hybrid | Dec 18 |
-| **[Donaldson](http://donaldson.com)** | **[Marketing Intern - Mobile Solutions Aftermarket](https://jobright.ai/jobs/info/6b25e9f114df4cb6e63c7e70?utm_campaign=1065&utm_source=git)** | Bloomington, MN, United States | On Site | Dec 18 |
-| **[Galderma](http://www.galderma.com)** | **[Galderma Summer 2027 Intern: Therapeutic Dermatology - Brand Marketing](https://jobright.ai/jobs/info/6b25a74b14df4cb6e63c635a?utm_campaign=1065&utm_source=git)** | Boston, MA, United States | On Site | Dec 18 |
-| **[Dairy Farmers of Wisconsin](https://www.wisconsindairy.org)** | **[Farmer Communication Intern](https://jobright.ai/jobs/info/6b242a8f426e3652083246da?utm_campaign=1065&utm_source=git)** | Madison, WI, United States | Hybrid | Dec 18 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
