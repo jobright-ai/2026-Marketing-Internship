@@ -109,8 +109,8 @@ For a complete list, click the following sortable link below:
 | **[WME](https://www.wmeagency.com)** | **[Intern, Brand Partnerships](https://jobright.ai/jobs/info/6b270b8614df4cb6e63ca590?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
 | ↳ | **[Intern, Brand Partnerships](https://jobright.ai/jobs/info/6b270b948adab3bec560f19e?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | ↳ | **[Intern, Marketing/Events](https://jobright.ai/jobs/info/6b270b8314df4cb6e63ca58d?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
-| ↳ | **[Intern, Brand Strategy](https://jobright.ai/jobs/info/6b270b82095adb918528ae26?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
 | ↳ | **[Intern, Brand Strategy](https://jobright.ai/jobs/info/6b270b838adab3bec560f196?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
+| ↳ | **[Intern, Brand Strategy](https://jobright.ai/jobs/info/6b270b82095adb918528ae26?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
 | **[Alliance for American Leadership](https://www.linkedin.com/company/106629819)** | **[Communications Intern (Volunteer)](https://jobright.ai/jobs/info/6b2711c514df4cb6e63ca836?utm_campaign=1065&utm_source=git)** | Washington, District of Columbia, United States | Remote | Dec 19 |
 | **[Energy Transfer](http://www.energytransfer.com)** | **[Intern – Crude Marketing / BD](https://jobright.ai/jobs/info/6b0e2e264029c9324c3de184?utm_campaign=1065&utm_source=git)** | Houston, TX, United States | On Site | Dec 19 |
 | **[WME Group](https://www.wmeagency.com)** | **[Intern, Marketing/Events](https://jobright.ai/jobs/info/6b2714df8adab3bec560f49f?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
@@ -122,7 +122,6 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Intern, Brand Partnerships](https://jobright.ai/jobs/info/6b26e720095adb918528a97b?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
 | ↳ | **[Intern, Brand Strategy](https://jobright.ai/jobs/info/6b26e7228c05d77f4126a888?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | ↳ | **[Intern, The Wall Group](https://jobright.ai/jobs/info/6b267ca66b78cb6383709f0c?utm_campaign=1065&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 19 |
-| **[15Wins](https://www.15wins.com)** | **[Sales & Marketing Intern](https://jobright.ai/jobs/info/6b26f2d7095adb918528ab3b?utm_campaign=1065&utm_source=git)** | New York, NY, United States | Hybrid | Dec 19 |
 | **[HMH](https://hmhw.com/)** | **[Marketing & Communications Intern](https://jobright.ai/jobs/info/6b2411e9155d4348d2e2bcb6?utm_campaign=1065&utm_source=git)** | Houston, TX, United States | On Site | Dec 19 |
 | **[AARP](http://www.aarp.org)** | **[Communications and Outreach Intern](https://jobright.ai/jobs/info/6b09e80162c6023db3022ffe?utm_campaign=1065&utm_source=git)** | Hawaii, United States | Hybrid | Dec 19 |
 | **[Oakwood PMS](https://oakwoodpms.com)** | **[AI Marketing Internship](https://jobright.ai/jobs/info/6b26cb8714df4cb6e63c9d6d?utm_campaign=1065&utm_source=git)** | Pennsylvania, United States | Remote | Dec 19 |
@@ -157,4 +156,5 @@ For a complete list, click the following sortable link below:
 | **[Intuitive](https://www.intuitive.com/)** | **[Marketing Events Intern](https://jobright.ai/jobs/info/6af27cf3d622b1b754519d49?utm_campaign=1065&utm_source=git)** | Sunnyvale, CA, United States | On Site | Dec 19 |
 | **[AG Consulting Partners, Inc.](https://agconsultingpartners.com/)** | **[Marketing & Social Media Intern](https://jobright.ai/jobs/info/6b262c52095adb91852894e4?utm_campaign=1065&utm_source=git)** | Redmond, WA, United States | Remote | Dec 18 |
 | **[Intuitive](https://www.intuitive.com/)** | **[Brand and Content Strategy Intern](https://jobright.ai/jobs/info/6b2738f16b78cb638370b52e?utm_campaign=1065&utm_source=git)** | Sunnyvale, CA, United States | On Site | Dec 18 |
+| **[Lucas Public Affairs](https://lucaspublicaffairs.com)** | **[Strategic Communications and Public Affairs Apprentice](https://jobright.ai/jobs/info/6b261ebd6b78cb6383709391?utm_campaign=1065&utm_source=git)** | Sacramento, CA, United States | Hybrid | Dec 18 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
