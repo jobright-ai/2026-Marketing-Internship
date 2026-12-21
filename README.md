@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[A Igreja de Jesus Cristo dos Santos dos Últimos Dias](https://www.churchofjesuschrist.org/)** | **[Communications Specialist - BYU-Pathway Worldwide (Part-time, Student Employee)](https://jobright.ai/jobs/info/6b289bbdb389ac6326ac9d60?utm_campaign=1065&utm_source=git)** | Salt Lake City, UT, United States | Hybrid | Dec 20 |
 | **[The Perlant](https://www.theperlant.com/)** | **[Club Marketing Intern](https://jobright.ai/jobs/info/6b288abe14df4cb6e63cd77a?utm_campaign=1065&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 20 |
 | ↳ | **[Social Media Intern](https://jobright.ai/jobs/info/6b288ab78c05d77f4126dea4?utm_campaign=1065&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 20 |
 | ↳ | **[Growth Marketing Intern](https://jobright.ai/jobs/info/6b288aabb389ac6326ac9add?utm_campaign=1065&utm_source=git)** | Atlanta, GA, United States | On Site | Dec 20 |
@@ -112,8 +113,8 @@ For a complete list, click the following sortable link below:
 | **[Alliance for American Leadership (A4AL)](https://a4al.org)** | **[Development & Fundraising Intern (Volunteer)](https://jobright.ai/jobs/info/6b2735016b78cb638370b4da?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 19 |
 | **[WME](https://www.wmeagency.com)** | **[Intern, The Wall Group](https://jobright.ai/jobs/info/6b2648f68adab3bec560daee?utm_campaign=1065&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 19 |
 | **[Intuitive](https://www.intuitive.com/)** | **[Brand and Content Strategy Intern](https://jobright.ai/jobs/info/6b27291214df4cb6e63caad5?utm_campaign=1065&utm_source=git)** | Sunnyvale, CA, United States | On Site | Dec 19 |
-| **[WME](https://www.wmeagency.com)** | **[Intern, Brand Partnerships](https://jobright.ai/jobs/info/6b270b948adab3bec560f19e?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
-| ↳ | **[Intern, Brand Partnerships](https://jobright.ai/jobs/info/6b270b8614df4cb6e63ca590?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
+| **[WME](https://www.wmeagency.com)** | **[Intern, Brand Partnerships](https://jobright.ai/jobs/info/6b270b8614df4cb6e63ca590?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
+| ↳ | **[Intern, Brand Partnerships](https://jobright.ai/jobs/info/6b270b948adab3bec560f19e?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | ↳ | **[Intern, Marketing/Events](https://jobright.ai/jobs/info/6b270b8314df4cb6e63ca58d?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | ↳ | **[Intern, Brand Strategy](https://jobright.ai/jobs/info/6b270b82095adb918528ae26?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
 | ↳ | **[Intern, Brand Strategy](https://jobright.ai/jobs/info/6b270b838adab3bec560f196?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
@@ -123,7 +124,7 @@ For a complete list, click the following sortable link below:
 | **[WME Group](https://www.wmeagency.com)** | **[Intern, Marketing/Events](https://jobright.ai/jobs/info/6b2714df8adab3bec560f49f?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | **[AMOREPACIFIC](https://www.apgroup.com)** | **[Innisfree Social Media Intern](https://jobright.ai/jobs/info/6a542693c8eb0843027aeee8?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
 | **[Wheelhouse Advisory Group, LLC](https://www.wheelhouseretirement.com)** | **[Marketing Assistant/Intern](https://jobright.ai/jobs/info/6b27065114df4cb6e63ca36c?utm_campaign=1065&utm_source=git)** | State Line City, IN, United States | On Site | Dec 19 |
-| **[WME Group](https://www.wmeagency.com)** | **[Intern, Brand Partnerships](https://jobright.ai/jobs/info/6b270b7c8adab3bec560f194?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
+| **[WME Group](https://www.wmeagency.com)** | **[Intern, Brand Partnerships](https://jobright.ai/jobs/info/6b26e7218adab3bec560ecdd?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | ↳ | **[Intern, Brand Partnerships](https://jobright.ai/jobs/info/6b26e720095adb918528a97b?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
 | ↳ | **[Intern, Brand Strategy](https://jobright.ai/jobs/info/6b26e7228c05d77f4126a888?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | ↳ | **[Intern, The Wall Group](https://jobright.ai/jobs/info/6b267ca66b78cb6383709f0c?utm_campaign=1065&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 19 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Q2](https://www.q2.com)** | **[2027 Summer Internship - Marketing](https://jobright.ai/jobs/info/6ad13fc0a4f99fef819430d4?utm_campaign=1065&utm_source=git)** | Austin, TX, United States | On Site | Dec 19 |
 | **[WME Group](https://www.wmeagency.com)** | **[Intern, Digital Marketing](https://jobright.ai/jobs/info/6b265f218c05d77f412698a9?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | **[Omnicom](https://www.omc.com)** | **[Intern, Corporate & Public Affairs](https://jobright.ai/jobs/info/6aee1764bd2f33eea72d70e0?utm_campaign=1065&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 19 |
-| ↳ | **[Intern, Social & Influencer](https://jobright.ai/jobs/info/6aee171bc7498922fe0c7a66?utm_campaign=1065&utm_source=git)** | Washington, DC, United States | Hybrid | Dec 19 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
