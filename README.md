@@ -57,10 +57,12 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Visit Detroit](https://visitdetroit.com/)** | **[Detroit Sports Commission Internship](https://jobright.ai/jobs/info/6b28e6d914df4cb6e63ce3a0?utm_campaign=1065&utm_source=git)** | Detroit, MI, United States | On Site | Dec 21 |
+| **[TikTok](https://www.tiktok.com)** | **[Category Management Project Intern (TikTok Shop - US Operation) - 2026 Start](https://jobright.ai/jobs/info/6b1652916bbb371406ba8be3?utm_campaign=1065&utm_source=git)** | Seattle, WA, United States | On Site | Dec 21 |
+| **[Take-Two Interactive](http://www.take2games.com)** | **[Digital Strategy Intern](https://jobright.ai/jobs/info/6b28c5228adab3bec5612a14?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 20 |
 | **[Community Choice Credit Union](https://www.comchoicecu.org)** | **[Event Marketing Intern (Summer 2027)](https://jobright.ai/jobs/info/6b28ce2fb389ac6326aca486?utm_campaign=1065&utm_source=git)** | Des Moines, IA, United States | On Site | Dec 20 |
 | ↳ | **[Communications & Copywriting Intern (Summer 2027)](https://jobright.ai/jobs/info/6b28ce2e095adb918528e894?utm_campaign=1065&utm_source=git)** | Johnston, IA, United States | On Site | Dec 20 |
 | **[Take-Two Interactive](http://www.take2games.com)** | **[Employment Brand Intern](https://jobright.ai/jobs/info/6b28c523b389ac6326aca2e4?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 20 |
-| ↳ | **[Digital Strategy Intern](https://jobright.ai/jobs/info/6b28c5228adab3bec5612a14?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 20 |
 | **[Elite Sports Clubs](http://eliteclubs.com)** | **[Marketing Internship](https://jobright.ai/jobs/info/6b28b72ab389ac6326aca0df?utm_campaign=1065&utm_source=git)** | Glendale, WI, United States | On Site | Dec 20 |
 | **[Spawn Ideas](https://spawnideas.com/)** | **[Social Media/Content Intern](https://jobright.ai/jobs/info/6b25a77b8c05d77f41266d03?utm_campaign=1065&utm_source=git)** | Anchorage, AK, United States | On Site | Dec 20 |
 | **[TikTok](https://www.tiktok.com)** | **[Category Manager Intern (TikTok Shop - Operations-Health & Elevated Home) - 2027 Summer (MBA)](https://jobright.ai/jobs/info/6a7284cd02d93145bf89506f?utm_campaign=1065&utm_source=git)** | Los Angeles, United States | On Site | Dec 20 |
@@ -131,7 +133,7 @@ For a complete list, click the following sortable link below:
 | **[WME Group](https://www.wmeagency.com)** | **[Intern, Marketing/Events](https://jobright.ai/jobs/info/6b2714df8adab3bec560f49f?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | **[AMOREPACIFIC](https://www.apgroup.com)** | **[Innisfree Social Media Intern](https://jobright.ai/jobs/info/6a542693c8eb0843027aeee8?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
 | **[Wheelhouse Advisory Group, LLC](https://www.wheelhouseretirement.com)** | **[Marketing Assistant/Intern](https://jobright.ai/jobs/info/6b27065114df4cb6e63ca36c?utm_campaign=1065&utm_source=git)** | State Line City, IN, United States | On Site | Dec 19 |
-| **[WME Group](https://www.wmeagency.com)** | **[Intern, Brand Partnerships](https://jobright.ai/jobs/info/6b26e7218adab3bec560ecdd?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
+| **[WME Group](https://www.wmeagency.com)** | **[Intern, Brand Partnerships](https://jobright.ai/jobs/info/6b270b7c8adab3bec560f194?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | ↳ | **[Intern, Brand Partnerships](https://jobright.ai/jobs/info/6b26e720095adb918528a97b?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 19 |
 | ↳ | **[Intern, Brand Strategy](https://jobright.ai/jobs/info/6b26e7228c05d77f4126a888?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 | ↳ | **[Intern, The Wall Group](https://jobright.ai/jobs/info/6b267ca66b78cb6383709f0c?utm_campaign=1065&utm_source=git)** | Los Angeles, CA, United States | On Site | Dec 19 |
@@ -155,6 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Voya Financial](https://www.voya.com/)** | **[Summer Student - Marketing](https://jobright.ai/jobs/info/6b0dde47621caf01dbd9f443?utm_campaign=1065&utm_source=git)** | New York, NY, United States | Hybrid | Dec 19 |
 | **[BetaNXT](https://betanxt.com)** | **[Intern, Product Marketing](https://jobright.ai/jobs/info/6b126c6bd9699dd7c0d938bf?utm_campaign=1065&utm_source=git)** | New York, NY, United States | Hybrid | Dec 19 |
 | **[Concept Reply US](https://www.reply.com/concept-reply/en/)** | **[Marketing Intern – Lead Generation](https://jobright.ai/jobs/info/6aecdb97a2661405dc2c6f6f?utm_campaign=1065&utm_source=git)** | Detroit metropolitan area, United States | On Site | Dec 19 |
-| **[PepsiCo](http://www.pepsico.com)** | **[2027 Summer Intern: Marketing - MBA](https://jobright.ai/jobs/info/6a98152a83fc63335762f799?utm_campaign=1065&utm_source=git)** | Purchase, NY, United States | On Site | Dec 19 |
-| **[WME](https://www.wmeagency.com)** | **[Intern, Digital Marketing](https://jobright.ai/jobs/info/6b2648f38c05d77f412695fe?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 19 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
