@@ -57,7 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Americo Financial Life and Annuity](http://americo.com)** | **[2027 Marketing Internship](https://jobright.ai/jobs/info/6b2b9f588933287d37334f59?utm_campaign=1065&utm_source=git)** | Kansas City, MO, United States | On Site | Dec 23 |
+| **[Minitab](http://www.minitab.com/en-us/)** | **[Marketing Intern- EMEA](https://jobright.ai/jobs/info/6b180cdca9b2dca430aeedf0?utm_campaign=1065&utm_source=git)** | Chicago, IL, United States | On Site | Dec 23 |
 | **[GoFundMe](http://www.gofundme.com)** | **[Social & Community Intern, Summer 2027](https://jobright.ai/jobs/info/6b05dc9b2835ccc63ff55888?utm_campaign=1065&utm_source=git)** | San Francisco, CA, United States | Hybrid | Dec 23 |
+| **[MedPro Group](https://www.medpro.com/)** | **[Intern - Marketing - Video Content Production](https://jobright.ai/jobs/info/6b0ed4d97e6652edfa94c108?utm_campaign=1065&utm_source=git)** | Fort Wayne, IN, United States | Hybrid | Dec 23 |
 | **[Tencent](https://www.tencent.com/)** | **[AI Content Creator & Growth Intern](https://jobright.ai/jobs/info/6b2b8a4c3e6a59afa76c8828?utm_campaign=1065&utm_source=git)** | Palo Alto, CA, United States | On Site | Dec 23 |
 | **[MSG Knicks](https://www.msgknicks.com/)** | **[Knicks Marketing Strategy - Summer 2027 Student Associate](https://jobright.ai/jobs/info/6b0ede6a8da39f9dd1b939f9?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
 | **[MSG Rangers](https://www.msgrangers.com/)** | **[Rangers Marketing Strategy - Summer 2027 Student Associate](https://jobright.ai/jobs/info/6b0ede997e6652edfa94c591?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 23 |
@@ -72,15 +75,15 @@ For a complete list, click the following sortable link below:
 | **[Alliance for American Leadership (A4AL)](https://a4al.org)** | **[Social Media Intern (Volunteer)](https://jobright.ai/jobs/info/6b2b4aa5fa9450e2fd07ed5d?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 22 |
 | **[Travel + Leisure Co.](https://www.travelandleisureco.com)** | **[Brand Management Intern](https://jobright.ai/jobs/info/6b2af7dbfa9450e2fd07d80f?utm_campaign=1065&utm_source=git)** | Orlando, Florida, United States | Hybrid | Dec 22 |
 | **[Alexion Pharmaceuticals, Inc.](https://alexion.com)** | **[Summer 2027 Patient Marketing Intern, Hypophosphatasia, HCP](https://jobright.ai/jobs/info/6b2b302882ee6486b0b55f5f?utm_campaign=1065&utm_source=git)** | Boston, MA, United States | On Site | Dec 22 |
-| **[State Farm Agent](https://www.statefarm.com/)** | **[Future Opening:  Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a5d32eb856af468ab0106af?utm_campaign=1065&utm_source=git)** | Jackson, GA, United States | On Site | Dec 22 |
-| ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a5c1953686b4755d1e1af17?utm_campaign=1065&utm_source=git)** | Clarkston, MI, United States | On Site | Dec 22 |
-| ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a53174f8576ec69c014e979?utm_campaign=1065&utm_source=git)** | Columbus, GA, United States | On Site | Dec 22 |
-| ↳ | **[Future Opening:  Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a5646b953b3962b910af106?utm_campaign=1065&utm_source=git)** | Vestal, NY, United States | On Site | Dec 22 |
-| ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a59ca4e686b4755d1e11d45?utm_campaign=1065&utm_source=git)** | Riverside, CA, United States | On Site | Dec 22 |
-| ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a551262377f983ce8a97987?utm_campaign=1065&utm_source=git)** | San Lorenzo, CA, United States | On Site | Dec 22 |
+| **[State Farm Agent](https://www.statefarm.com/)** | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6b04c3247fd2e33bde09741b?utm_campaign=1065&utm_source=git)** | Miami, FL, United States | On Site | Dec 22 |
 | ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a5ddcdbf3674a0545d256ff?utm_campaign=1065&utm_source=git)** | Raytown, MO, United States | On Site | Dec 22 |
-| ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6b04c3247fd2e33bde09741b?utm_campaign=1065&utm_source=git)** | Miami, FL, United States | On Site | Dec 22 |
 | ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a51af718d7d3e6cf1cc1071?utm_campaign=1065&utm_source=git)** | Garner, NC, United States | On Site | Dec 22 |
+| ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a53174f8576ec69c014e979?utm_campaign=1065&utm_source=git)** | Columbus, GA, United States | On Site | Dec 22 |
+| ↳ | **[Future Opening:  Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a5d32eb856af468ab0106af?utm_campaign=1065&utm_source=git)** | Jackson, GA, United States | On Site | Dec 22 |
+| ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a551262377f983ce8a97987?utm_campaign=1065&utm_source=git)** | San Lorenzo, CA, United States | On Site | Dec 22 |
+| ↳ | **[Future Opening:  Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a5646b953b3962b910af106?utm_campaign=1065&utm_source=git)** | Vestal, NY, United States | On Site | Dec 22 |
+| ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a5c1953686b4755d1e1af17?utm_campaign=1065&utm_source=git)** | Clarkston, MI, United States | On Site | Dec 22 |
+| ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a59ca4e686b4755d1e11d45?utm_campaign=1065&utm_source=git)** | Riverside, CA, United States | On Site | Dec 22 |
 | **[San Francisco 49ers](http://www.49ers.com)** | **[Intern, International Marketing](https://jobright.ai/jobs/info/6b2b270efa9450e2fd07e7de?utm_campaign=1065&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 22 |
 | **[City of Orlando Careers](https://www.governmentjobs.com/careers/orlando)** | **[Social Media & Communications Intern](https://jobright.ai/jobs/info/6b2ae510fa9450e2fd07ce48?utm_campaign=1065&utm_source=git)** | Orlando, FL, United States | On Site | Dec 22 |
 | **[MacrosFirst](https://www.macrosfirst.com)** | **[Growth Intern, Creators & Social](https://jobright.ai/jobs/info/6b2b15a3fa9450e2fd07e34f?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 22 |
@@ -154,7 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Arkansas Blue Cross and Blue Shield](http://www.arkansasbluecross.com)** | **[Well-Being and Engagement Strategy Intern](https://jobright.ai/jobs/info/6b0df12c621caf01dbda00b8?utm_campaign=1065&utm_source=git)** | Northwest Arkansas, United States | On Site | Dec 22 |
 | **[Acadium](http://www.acadium.com)** | **[Marketing Intern](https://jobright.ai/jobs/info/6b2a9a7c0ca95bbbff87bd26?utm_campaign=1065&utm_source=git)** | Denver, CO, United States | Remote | Dec 22 |
 | **[A Igreja de Jesus Cristo dos Santos dos Últimos Dias](https://www.churchofjesuschrist.org/)** | **[Communications Specialist - BYU-Pathway Worldwide (Part-time, Student Employee)](https://jobright.ai/jobs/info/6b2a9a55fa9450e2fd07a6df?utm_campaign=1065&utm_source=git)** | Salt Lake City, UT, United States | Hybrid | Dec 22 |
-| **[Interact Health PRO](https://interacthealthpro.com)** | **[AI-POWERED DIGITAL MARKETING & GROWTH INTERN](https://jobright.ai/jobs/info/6b2a96e40ca95bbbff87ba96?utm_campaign=1065&utm_source=git)** | Ontario, Canada | Remote | Dec 22 |
-| **[IBM](http://www.ibm.com)** | **[Software and Go-To-Market Strategy Summer Intern](https://jobright.ai/jobs/info/6b071568b624dcc57de774ed?utm_campaign=1065&utm_source=git)** | Cambridge, MA, United States | Hybrid | Dec 22 |
-| **[Publicis Sapient](http://publicissapient.com/)** | **[Intern (4-month internship)](https://jobright.ai/jobs/info/6b0da1f54ecd54c2a7ec941b?utm_campaign=1065&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 22 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
