@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[San Francisco 49ers](http://www.49ers.com)** | **[Intern, International Marketing](https://jobright.ai/jobs/info/6b2b270efa9450e2fd07e7de?utm_campaign=1065&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 22 |
 | **[MannKind Corporation](http://mannkindcorp.com)** | **[AFREZZA Marketing Internship](https://jobright.ai/jobs/info/6b2aff2f0ca95bbbff87f3cc?utm_campaign=1065&utm_source=git)** | Westlake Village, CA, United States | Hybrid | Dec 22 |
 | **[City of Orlando Careers](https://www.governmentjobs.com/careers/orlando)** | **[Social Media & Communications Intern](https://jobright.ai/jobs/info/6b2ae510fa9450e2fd07ce48?utm_campaign=1065&utm_source=git)** | Orlando, FL, United States | On Site | Dec 22 |
 | **[MacrosFirst](https://www.macrosfirst.com)** | **[Growth Intern, Creators & Social](https://jobright.ai/jobs/info/6b2b15a3fa9450e2fd07e34f?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 22 |
@@ -72,8 +73,8 @@ For a complete list, click the following sortable link below:
 | **[L'OCCITANE Group (B Corp)](https://group.loccitane.com/)** | **[Erborian Sales & Marketing Intern Spring 2027](https://jobright.ai/jobs/info/6af391ca4ac248020e8d2723?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 22 |
 | **[EssilorLuxottica](https://www.essilorluxottica.com)** | **[New York Frames Brand Management Summer 2027 Intern](https://jobright.ai/jobs/info/6b2aaef3fa9450e2fd07b123?utm_campaign=1065&utm_source=git)** | New York, New York, United States | On Site | Dec 22 |
 | **[OhioHealth](https://www.ohiohealth.com/)** | **[Brand Journalism & Social Media Intern - Starting May 2027](https://jobright.ai/jobs/info/6b2ac8f5fa9450e2fd07be02?utm_campaign=1065&utm_source=git)** | BLOM Administrative Campus, United States | On Site | Dec 22 |
-| **[MaRS Discovery District](http://marsdd.com)** | **[Intern, Growth Services - Summer 2027](https://jobright.ai/jobs/info/6b2aff1b2c400b47be4a4e7b?utm_campaign=1065&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 22 |
-| ↳ | **[Intern, Event Programming & Content Partnerships - Summer 2027](https://jobright.ai/jobs/info/6b2aff400f76006e96e0e7c5?utm_campaign=1065&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 22 |
+| **[MaRS Discovery District](http://marsdd.com)** | **[Intern, Event Programming & Content Partnerships - Summer 2027](https://jobright.ai/jobs/info/6b2aff400f76006e96e0e7c5?utm_campaign=1065&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 22 |
+| ↳ | **[Intern, Growth Services - Summer 2027](https://jobright.ai/jobs/info/6b2aff1b2c400b47be4a4e7b?utm_campaign=1065&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 22 |
 | **[Chicago Union](https://watchufa.com/union)** | **[Social Media & Content Creation Intern (Elmhurst & West Suburbs)](https://jobright.ai/jobs/info/6b2afb570ca95bbbff87f1d2?utm_campaign=1065&utm_source=git)** | Elmhurst, IL, United States | Hybrid | Dec 22 |
 | ↳ | **[Marketing & Operations Intern (Elmhurst & West Suburbs)](https://jobright.ai/jobs/info/6b2afb35fa9450e2fd07da9b?utm_campaign=1065&utm_source=git)** | Elmhurst, IL, United States | Hybrid | Dec 22 |
 | ↳ | **[Journalism & Media Relations Intern (Elmhurst & West Suburbs)](https://jobright.ai/jobs/info/6b2afb310ca95bbbff87f1b2?utm_campaign=1065&utm_source=git)** | Elmhurst, IL, United States | Hybrid | Dec 22 |
@@ -124,7 +125,6 @@ For a complete list, click the following sortable link below:
 | **[Samsung Semiconductor](https://www.samsung.com/us/samsungsemiconductor)** | **[Summer Intern - VD eCommerce (Direct Value Proposition & Partnerships)](https://jobright.ai/jobs/info/6af171062a5aac445563fc39?utm_campaign=1065&utm_source=git)** | Plano, TX, United States | On Site | Dec 22 |
 | ↳ | **[Summer Intern - DA eCommerce (B2B & Parts Strategy)](https://jobright.ai/jobs/info/6af15f72260114b1b45ec723?utm_campaign=1065&utm_source=git)** | Plano, TX, United States | On Site | Dec 22 |
 | **[Scent Beauty, Inc.](https://scentbeauty.com/)** | **[Marketing Intern- Winter/Spring Rotation](https://jobright.ai/jobs/info/6b2aa4bf2c400b47be4a1c90?utm_campaign=1065&utm_source=git)** | New York, NY, United States | Hybrid | Dec 22 |
-| **[HireMe](www.officialhireme.com)** | **[Growth Intern](https://jobright.ai/jobs/info/6b2ac02e2c400b47be4a2b58?utm_campaign=1065&utm_source=git)** | Washington, District of Columbia, United States | Remote | Dec 22 |
 | **[Sofvie Inc.](https://sofvie.com)** | **[Technical Advertising and Design Intern](https://jobright.ai/jobs/info/6b2aa2a6fa9450e2fd07a9e3?utm_campaign=1065&utm_source=git)** | Greater Toronto Area, Canada | Remote | Dec 22 |
 | **[Phoenix Contact USA](https://www.phoenixcontact.com/en-us/)** | **[MarCom Intern - Summer 2027](https://jobright.ai/jobs/info/6b2a9fca0ca95bbbff87be4c?utm_campaign=1065&utm_source=git)** | Harrisburg, PA, United States | On Site | Dec 22 |
 | **[EQT Corporation](https://www.eqt.com)** | **[Community Relations Intern](https://jobright.ai/jobs/info/6ac8fae86355f8776ff16b9a?utm_campaign=1065&utm_source=git)** | Canonsburg, PA, United States | Remote | Dec 22 |
@@ -155,6 +155,6 @@ For a complete list, click the following sortable link below:
 | **[Live Nation Entertainment](https://www.livenationentertainment.com)** | **[Tour Marketing Intern](https://jobright.ai/jobs/info/6b0de3fa2899ca384738b5a1?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 22 |
 | **[International Justice Mission](http://www.ijm.org)** | **[Events Intern - Summer 2027](https://jobright.ai/jobs/info/6b0e16c239539c788e6debf9?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 22 |
 | ↳ | **[Philanthropy Intern - Summer 2027](https://jobright.ai/jobs/info/6b0df8424ecd54c2a7ecca25?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 22 |
-| **[Live Nation Entertainment](https://www.livenationentertainment.com)** | **[Marketing Intern](https://jobright.ai/jobs/info/6b0dbcf1f91499900ee58f37?utm_campaign=1065&utm_source=git)** | Phoenix, AZ, United States | Hybrid | Dec 22 |
-| ↳ | **[Regional Marketing Intern](https://jobright.ai/jobs/info/6b0dbd0a4ecd54c2a7eca56e?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 22 |
+| **[Live Nation Entertainment](https://www.livenationentertainment.com)** | **[Regional Marketing Intern](https://jobright.ai/jobs/info/6b0dbd0a4ecd54c2a7eca56e?utm_campaign=1065&utm_source=git)** | Beverly Hills, CA, United States | On Site | Dec 22 |
+| ↳ | **[Marketing Intern](https://jobright.ai/jobs/info/6b0dbcf1f91499900ee58f37?utm_campaign=1065&utm_source=git)** | Phoenix, AZ, United States | Hybrid | Dec 22 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
