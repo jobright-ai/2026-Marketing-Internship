@@ -57,7 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Mentally United](https://mentallyunited.com)** | **[Marketing & Partnerships Intern/Volunteer / Spring 2027](https://jobright.ai/jobs/info/6b2b80a0c59bb841665f8575?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 23 |
+| **[D2excel](www.d2excel.com)** | **[Marketing Intern](https://jobright.ai/jobs/info/6b2b7fe93e6a59afa76c86b0?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 23 |
 | **[AI495.com](http://www.ai-495.com)** | **[Sales Marketing Intern ($16.00/HR DC AREA)](https://jobright.ai/jobs/info/6b2b7d6a321a72e70ffb464e?utm_campaign=1065&utm_source=git)** | Washington, District of Columbia, United States | Hybrid | Dec 22 |
+| **[NVIDIA](https://www.nvidia.com)** | **[Technical Marketing Engineering Intern, DGX - Summer 2027](https://jobright.ai/jobs/info/6b2b1d6382ee6486b0b55c0c?utm_campaign=1065&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 22 |
 | **[Nowadays](https://www.getnowadays.com)** | **[Winter Marketing & Growth Intern](https://jobright.ai/jobs/info/6b2b605382ee6486b0b568c8?utm_campaign=1065&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 22 |
 | **[MannKind Corporation](http://mannkindcorp.com)** | **[AFREZZA Marketing Internship](https://jobright.ai/jobs/info/6b2aff2f0ca95bbbff87f3cc?utm_campaign=1065&utm_source=git)** | Westlake Village, CA, United States | Hybrid | Dec 22 |
 | **[Masonic Medical Research Institute - MMRI](https://www.mmri.edu)** | **[Marketing and Communications Paid Internship](https://jobright.ai/jobs/info/6b2acf7782ee6486b0b53623?utm_campaign=1065&utm_source=git)** | Utica, NY, United States | On Site | Dec 22 |
@@ -65,15 +68,15 @@ For a complete list, click the following sortable link below:
 | **[Alliance for American Leadership (A4AL)](https://a4al.org)** | **[Social Media Intern (Volunteer)](https://jobright.ai/jobs/info/6b2b4aa5fa9450e2fd07ed5d?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 22 |
 | **[Travel + Leisure Co.](https://www.travelandleisureco.com)** | **[Brand Management Intern](https://jobright.ai/jobs/info/6b2af7dbfa9450e2fd07d80f?utm_campaign=1065&utm_source=git)** | Orlando, Florida, United States | Hybrid | Dec 22 |
 | **[Alexion Pharmaceuticals, Inc.](https://alexion.com)** | **[Summer 2027 Patient Marketing Intern, Hypophosphatasia, HCP](https://jobright.ai/jobs/info/6b2b302882ee6486b0b55f5f?utm_campaign=1065&utm_source=git)** | Boston, MA, United States | On Site | Dec 22 |
-| **[State Farm Agent](https://www.statefarm.com/)** | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6b04c3247fd2e33bde09741b?utm_campaign=1065&utm_source=git)** | Miami, FL, United States | On Site | Dec 22 |
+| **[State Farm Agent](https://www.statefarm.com/)** | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a51af718d7d3e6cf1cc1071?utm_campaign=1065&utm_source=git)** | Garner, NC, United States | On Site | Dec 22 |
 | ↳ | **[Future Opening:  Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a5646b953b3962b910af106?utm_campaign=1065&utm_source=git)** | Vestal, NY, United States | On Site | Dec 22 |
-| ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a53174f8576ec69c014e979?utm_campaign=1065&utm_source=git)** | Columbus, GA, United States | On Site | Dec 22 |
-| ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a59ca4e686b4755d1e11d45?utm_campaign=1065&utm_source=git)** | Riverside, CA, United States | On Site | Dec 22 |
-| ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a5ddcdbf3674a0545d256ff?utm_campaign=1065&utm_source=git)** | Raytown, MO, United States | On Site | Dec 22 |
-| ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a51af718d7d3e6cf1cc1071?utm_campaign=1065&utm_source=git)** | Garner, NC, United States | On Site | Dec 22 |
 | ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a5c1953686b4755d1e1af17?utm_campaign=1065&utm_source=git)** | Clarkston, MI, United States | On Site | Dec 22 |
+| ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a59ca4e686b4755d1e11d45?utm_campaign=1065&utm_source=git)** | Riverside, CA, United States | On Site | Dec 22 |
 | ↳ | **[Future Opening:  Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a5d32eb856af468ab0106af?utm_campaign=1065&utm_source=git)** | Jackson, GA, United States | On Site | Dec 22 |
 | ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a551262377f983ce8a97987?utm_campaign=1065&utm_source=git)** | San Lorenzo, CA, United States | On Site | Dec 22 |
+| ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a5ddcdbf3674a0545d256ff?utm_campaign=1065&utm_source=git)** | Raytown, MO, United States | On Site | Dec 22 |
+| ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6a53174f8576ec69c014e979?utm_campaign=1065&utm_source=git)** | Columbus, GA, United States | On Site | Dec 22 |
+| ↳ | **[Intern - State Farm Agent Team Member](https://jobright.ai/jobs/info/6b04c3247fd2e33bde09741b?utm_campaign=1065&utm_source=git)** | Miami, FL, United States | On Site | Dec 22 |
 | **[San Francisco 49ers](http://www.49ers.com)** | **[Intern, International Marketing](https://jobright.ai/jobs/info/6b2b270efa9450e2fd07e7de?utm_campaign=1065&utm_source=git)** | Santa Clara, CA, United States | On Site | Dec 22 |
 | **[City of Orlando Careers](https://www.governmentjobs.com/careers/orlando)** | **[Social Media & Communications Intern](https://jobright.ai/jobs/info/6b2ae510fa9450e2fd07ce48?utm_campaign=1065&utm_source=git)** | Orlando, FL, United States | On Site | Dec 22 |
 | **[MacrosFirst](https://www.macrosfirst.com)** | **[Growth Intern, Creators & Social](https://jobright.ai/jobs/info/6b2b15a3fa9450e2fd07e34f?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 22 |
@@ -154,7 +157,4 @@ For a complete list, click the following sortable link below:
 | **[Case Western Reserve University](https://case.edu)** | **[Enrollment Management Marketing Intern](https://jobright.ai/jobs/info/6b2a8a1282ee6486b0b51517?utm_campaign=1065&utm_source=git)** | Wolstein Hall | On Site | Dec 22 |
 | **[Minitab](http://www.minitab.com/en-us/)** | **[Digital Marketing Intern](https://jobright.ai/jobs/info/6b0de10b621caf01dbd9f6dd?utm_campaign=1065&utm_source=git)** | Chicago, IL, United States | On Site | Dec 22 |
 | **[International Justice Mission](http://www.ijm.org)** | **[Marketing Intern - Summer 2027](https://jobright.ai/jobs/info/6b0e167739539c788e6debba?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 22 |
-| **[Minitab](http://www.minitab.com/en-us/)** | **[Content Marketing Intern](https://jobright.ai/jobs/info/6b0de3fd4ecd54c2a7ecbf84?utm_campaign=1065&utm_source=git)** | Chicago, IL, United States | On Site | Dec 22 |
-| ↳ | **[PR & Communications Intern](https://jobright.ai/jobs/info/6b0deba8621caf01dbd9fdf7?utm_campaign=1065&utm_source=git)** | State College, PA, United States | On Site | Dec 22 |
-| **[UBS](https://www.ubs.com)** | **[Intern](https://jobright.ai/jobs/info/6b2a80980f76006e96e0a935?utm_campaign=1065&utm_source=git)** | Austin, CO, United States | On Site | Dec 22 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
