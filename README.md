@@ -57,11 +57,10 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[tween](jointween.com)** | **[Community Marketing Intern](https://jobright.ai/jobs/info/6b3026d9253dbcd7bb023b09?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 26 |
 | **[Brixenta](brixenta.net)** | **[Media Intern](https://jobright.ai/jobs/info/6b3023b02b2cc6cccfe764de?utm_campaign=1065&utm_source=git)** | Los Angeles, CA, United States | Hybrid | Dec 26 |
 | **[Growvix](https://www.linkedin.com/company/104166605)** | **[Marketing Communications Intern](https://jobright.ai/jobs/info/6b30216b253dbcd7bb023a7e?utm_campaign=1065&utm_source=git)** | El Segundo, CA, United States | On Site | Dec 26 |
 | **[Chanhassen Dinner Theatres](http://chanhassendt.com)** | **[Social Media and Marketing Intern](https://jobright.ai/jobs/info/6b301f22241a73c892d45448?utm_campaign=1065&utm_source=git)** | Chanhassen, MN, United States | On Site | Dec 26 |
-| **[Samantha Siu New York](https://www.samanthasiu.com)** | **[Social Media Communications Intern](https://jobright.ai/jobs/info/6b301c6576ff64cd1eb4a104?utm_campaign=1065&utm_source=git)** | Manhattan, NY, United States | Hybrid | Dec 26 |
-| **[Vent Now](https://www.ventnow.ai/)** | **[Intern, Content Marketing – Remote](https://jobright.ai/jobs/info/6b3015b476ff64cd1eb4a0c7?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 26 |
 | **[Listen In With KNN](http://www.listeninwithknn.com)** | **[Public Relations Intern](https://jobright.ai/jobs/info/6b30079876ff64cd1eb4a057?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 26 |
 | **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Digital Payments Strategist)](https://jobright.ai/jobs/info/6aa19548dbc0e60e37e1241f?utm_campaign=1065&utm_source=git)** | Pensacola, FL, United States | Hybrid | Dec 26 |
 | **[Simon Property Group](https://www.simon.com/)** | **[Intern, Marketing](https://jobright.ai/jobs/info/6ad28d0383ada13a9da06780?utm_campaign=1065&utm_source=git)** | Wrentham, MA, United States | On Site | Dec 26 |
@@ -72,17 +71,14 @@ For a complete list, click the following sortable link below:
 | **[Electro](https://electrogum.com)** | **[Social Media & College Athlete Partnerships Intern](https://jobright.ai/jobs/info/6b2ffdbf253dbcd7bb0238be?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 26 |
 | **[Marmon Foodservice Technologies](https://marmonfoodservice.com)** | **[Marketing Intern](https://jobright.ai/jobs/info/6b132452593d8542eff54a28?utm_campaign=1065&utm_source=git)** | Milford, NH, United States | On Site | Dec 26 |
 | **[National Life Group](https://www.nationallife.com)** | **[Affiliated Distribution Strategy & Marketing Intern – Summer 2027](https://jobright.ai/jobs/info/6aa036613b5aa83237b07738?utm_campaign=1065&utm_source=git)** | Montpelier, VT, United States | On Site | Dec 26 |
-| **[Dexter](https://dextergroup.com)** | **[Marketing Intern- Summer 2027](https://jobright.ai/jobs/info/6ac68efe0e027c0f3b3b30ae?utm_campaign=1065&utm_source=git)** | Elkhart, IN, United States | On Site | Dec 26 |
-| **[PathQuest](https://www.linkedin.com/company/88472978)** | **[Marketing & Communications Intern](https://jobright.ai/jobs/info/6b2fe0702b2cc6cccfe75d34?utm_campaign=1065&utm_source=git)** | El Segundo, CA, United States | On Site | Dec 26 |
-| **[D.R. Horton](http://drhorton.com)** | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6aa177e13272060a8e3efe84?utm_campaign=1065&utm_source=git)** | Knoxville, TN, United States | On Site | Dec 26 |
+| **[D.R. Horton](http://drhorton.com)** | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6abfea15372c01f6cd7297a9?utm_campaign=1065&utm_source=git)** | High Point, North Carolina, United States | On Site | Dec 26 |
+| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6aa17849ef23570cae243ffb?utm_campaign=1065&utm_source=git)** | Knoxville, TN, United States | On Site | Dec 26 |
 | ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6ab4b2a13362fb9a8705ef19?utm_campaign=1065&utm_source=git)** | Greenville, South Carolina, United States | On Site | Dec 26 |
-| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6abfea15372c01f6cd7297a9?utm_campaign=1065&utm_source=git)** | High Point, North Carolina, United States | On Site | Dec 26 |
 | ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6aa1781f500b01124c77cca9?utm_campaign=1065&utm_source=git)** | Florida, United States | On Site | Dec 26 |
+| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6abaa3d4ee0b348be729a9f8?utm_campaign=1065&utm_source=git)** | Mason, OH, United States | On Site | Dec 26 |
 | ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6ab4c62e3362fb9a8705f0a5?utm_campaign=1065&utm_source=git)** | Smyrna, Delaware, United States | On Site | Dec 26 |
-| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6aba995f7220f52e62ae724e?utm_campaign=1065&utm_source=git)** | Mason, OH, United States | On Site | Dec 26 |
 | **[Hydromenta Systems](hydromentasystems.com)** | **[Optical Marketing Intern](https://jobright.ai/jobs/info/6b2fdbb64eb7c84abddaa06c?utm_campaign=1065&utm_source=git)** | Irvine, CA, United States | On Site | Dec 26 |
 | **[Navy Federal Credit Union](http://www.navyfederal.org)** | **[Summer Associate Internship (Social Media Strategist - Influencer Program)](https://jobright.ai/jobs/info/6b2fdba82b2cc6cccfe75cae?utm_campaign=1065&utm_source=git)** | Vienna, VA, United States | On Site | Dec 26 |
-| **[Electro](https://electrogum.com)** | **[Social Media & Creator Partnerships Intern](https://jobright.ai/jobs/info/6b2fdb14a1c613142a3b3886?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 26 |
 | **[Smith Seckman Reid, Inc.](http://www.ssr-inc.com)** | **[Marketing Intern](https://jobright.ai/jobs/info/6aa1f81c2f936e4a53daef6c?utm_campaign=1065&utm_source=git)** | Nashville, TN, United States | On Site | Dec 26 |
 | **[Moomoo](https://www.moomoo.com)** | **[Unpaid - Integrated Marketing & Business Development Intern](https://jobright.ai/jobs/info/6aa04063500b01124c777cf2?utm_campaign=1065&utm_source=git)** | Jersey City, NJ, United States | On Site | Dec 26 |
 | **[Rutgers University Foundation](https://rutgersfoundation.org/)** | **[Foundation Communications Social Media Intern](https://jobright.ai/jobs/info/6abd1f84d9621c5b2838a114?utm_campaign=1065&utm_source=git)** | New Brunswick, NJ, United States | Hybrid | Dec 26 |
@@ -96,8 +92,8 @@ For a complete list, click the following sortable link below:
 | **[Live Nation Entertainment](https://www.livenationentertainment.com)** | **[Media & Sponsorship New Ventures Internship](https://jobright.ai/jobs/info/6b13696c77e3753873e1e5f7?utm_campaign=1065&utm_source=git)** | Hollywood, CA, United States | On Site | Dec 26 |
 | **[Franklin Electric](http://www.franklin-electric.com/corporate/default.aspx)** | **[Marketing Intern](https://jobright.ai/jobs/info/6b1306f21d0a5ca530b3fe98?utm_campaign=1065&utm_source=git)** | Madison, WI, United States | On Site | Dec 26 |
 | **[Live Nation Entertainment](https://www.livenationentertainment.com)** | **[Regional Brand Management, College Associate](https://jobright.ai/jobs/info/6b13695519a2251d9057d51e?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 26 |
-| **[AAR](http://aarcorp.com)** | **[Marketing Intern](https://jobright.ai/jobs/info/6af5ebb879862a378dceeda7?utm_campaign=1065&utm_source=git)** | Chicago, IL, United States | On Site | Dec 26 |
-| ↳ | **[Marketing Intern](https://jobright.ai/jobs/info/6af5f9a080054650a5e7aa3b?utm_campaign=1065&utm_source=git)** | Chicago, IL, United States | On Site | Dec 26 |
+| **[AAR](http://aarcorp.com)** | **[Marketing Intern](https://jobright.ai/jobs/info/6af5f9a080054650a5e7aa3b?utm_campaign=1065&utm_source=git)** | Chicago, IL, United States | On Site | Dec 26 |
+| ↳ | **[Marketing Intern](https://jobright.ai/jobs/info/6af5ebb879862a378dceeda7?utm_campaign=1065&utm_source=git)** | Chicago, IL, United States | On Site | Dec 26 |
 | **[Mars](https://www.mars.com)** | **[Summer 2027 Mars Petcare Market Insights Internship](https://jobright.ai/jobs/info/6b174312b9f85466568f5088?utm_campaign=1065&utm_source=git)** | Franklin, TN, United States | On Site | Dec 26 |
 | **[Waupaca Foundry](http://www.waupacafoundry.com/)** | **[Marketing (Internship-Summer 2027)](https://jobright.ai/jobs/info/6b12ab5d59467c9f3c09c0d2?utm_campaign=1065&utm_source=git)** | Waupaca, WI, United States | On Site | Dec 26 |
 | **[DRB Homes](http://www.drbhomes.com/)** | **[Marketing Intern (2064)](https://jobright.ai/jobs/info/6a9c7f2a68f82b403673669d?utm_campaign=1065&utm_source=git)** | Franklin, Tennessee, United States | On Site | Dec 26 |
@@ -157,4 +153,8 @@ For a complete list, click the following sortable link below:
 | **[Primergy](https://www.primergypower.com)** | **[Origination and Market Strategy Intern](https://jobright.ai/jobs/info/6b2d96b301d02c0be7f13112?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 24 |
 | **[STCU](https://stcu.org/)** | **[Community Engagement Intern](https://jobright.ai/jobs/info/6b2db038c470f06583e498f3?utm_campaign=1065&utm_source=git)** | Liberty Lake, WA, United States | On Site | Dec 24 |
 | ↳ | **[Community Engagement Intern](https://jobright.ai/jobs/info/6b17812b846376c5e53cbaa7?utm_campaign=1065&utm_source=git)** | Liberty Lake, WA, United States | On Site | Dec 24 |
+| ↳ | **[Community Engagement Intern](https://jobright.ai/jobs/info/6b1a31284d6c2f815f48b206?utm_campaign=1065&utm_source=git)** | Liberty Lake, WA, United States | On Site | Dec 24 |
+| **[Harbor Freight Tools](https://www.harborfreightjobs.com/)** | **[Intern - Merchandising Leadership Development Program](https://jobright.ai/jobs/info/6b2da3471ed0bb0535071d2c?utm_campaign=1065&utm_source=git)** | Calabasas, CA, United States | Remote | Dec 24 |
+| **[Enformion](https://www.enformion.com/)** | **[Marketing Operations Intern - Part Time](https://jobright.ai/jobs/info/6b0f1737bfbd3c7230fb64a3?utm_campaign=1065&utm_source=git)** | Tampa, FL, United States | On Site | Dec 24 |
+| **[Chartway Credit Union](https://chartway.com)** | **[Summer Internship - Lifecycle Marketing & Automation](https://jobright.ai/jobs/info/6b2d7af1baa602310700ce3b?utm_campaign=1065&utm_source=git)** | Virginia Beach, VA, United States | On Site | Dec 24 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
