@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[Vent Now](https://www.ventnow.ai/)** | **[Intern: Marketing Research](https://jobright.ai/jobs/info/6b2f66b3253dbcd7bb02291e?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 25 |
 | **[DeVry University](http://www.devry.edu)** | **[FWS Student Worker III, Off Campus (Development & Communication Intern)](https://jobright.ai/jobs/info/6b2f5cd84eb7c84abdda966e?utm_campaign=1065&utm_source=git)** | United States | Remote | Dec 25 |
 | **[Stellar Socials By Limitless](https://www.stellarsocialsbylimitless.com/)** | **[Events Marketing Intern ($200)](https://jobright.ai/jobs/info/6b2f40bb241a73c892d440d6?utm_campaign=1065&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 25 |
 | **[ai.moms™](https://aimoms.ai/)** | **[Social Media Intern](https://jobright.ai/jobs/info/6b2f0ced76ff64cd1eb489b9?utm_campaign=1065&utm_source=git)** | New York, NY, United States | Remote | Dec 25 |
@@ -79,12 +80,12 @@ For a complete list, click the following sortable link below:
 | **[Bose Corporation](https://www.bose.com/en_us/index.html)** | **[Copywriter Co-op](https://jobright.ai/jobs/info/6b117ea51ea92104b5f81974?utm_campaign=1065&utm_source=git)** | Framingham, MA, United States | On Site | Dec 25 |
 | **[The Bluebird Group](http://www.thebluebirdgrp.com)** | **[Client Strategy Intern - Digital Commerce](https://jobright.ai/jobs/info/6b11c0a21ea92104b5f854e5?utm_campaign=1065&utm_source=git)** | Rogers, AR, United States | On Site | Dec 25 |
 | **[CohnReznick](http://www.cohnreznick.com/)** | **[Marketing Automations & Data Summer 2027 Internship – Holmdel, NJ](https://jobright.ai/jobs/info/6b1c1e1f5ce7b69084d9c3b7?utm_campaign=1065&utm_source=git)** | Holmdel, NJ, United States | Hybrid | Dec 25 |
-| **[D.R. Horton](http://drhorton.com)** | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6ab4b2a13362fb9a8705ef19?utm_campaign=1065&utm_source=git)** | Greenville, South Carolina, United States | On Site | Dec 25 |
-| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6aa1781f500b01124c77cca9?utm_campaign=1065&utm_source=git)** | Florida, United States | On Site | Dec 25 |
-| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6aa177e13272060a8e3efe84?utm_campaign=1065&utm_source=git)** | Knoxville, TN, United States | On Site | Dec 25 |
+| **[D.R. Horton](http://drhorton.com)** | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6aa17849ef23570cae243ffb?utm_campaign=1065&utm_source=git)** | Knoxville, TN, United States | On Site | Dec 25 |
 | ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6abfea15372c01f6cd7297a9?utm_campaign=1065&utm_source=git)** | High Point, North Carolina, United States | On Site | Dec 25 |
-| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6aba995f7220f52e62ae724e?utm_campaign=1065&utm_source=git)** | Mason, OH, United States | On Site | Dec 25 |
-| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6aea55154f991d64376cd146?utm_campaign=1065&utm_source=git)** | Smyrna, Delaware, United States | On Site | Dec 25 |
+| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6abaa346ee0b348be729a9b9?utm_campaign=1065&utm_source=git)** | Mason, OH, United States | On Site | Dec 25 |
+| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6aa177e60ffb3d4fea6b4dec?utm_campaign=1065&utm_source=git)** | Florida, United States | On Site | Dec 25 |
+| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6ac0337fd9621c5b28396eba?utm_campaign=1065&utm_source=git)** | Greenville, South Carolina, United States | On Site | Dec 25 |
+| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6ab4c62e3362fb9a8705f0a5?utm_campaign=1065&utm_source=git)** | Smyrna, Delaware, United States | On Site | Dec 25 |
 | **[Mercedes-Benz in the UK](https://www.mercedes-benz.co.uk)** | **[Utilization and Marketing Intern](https://jobright.ai/jobs/info/6b1c13d1c556152b409206bd?utm_campaign=1065&utm_source=git)** | New York, New York, United States | On Site | Dec 25 |
 | **[Autism Speaks](https://www.autismspeaks.org/)** | **[Spring Events Intern (Eastern PA / NJ area)](https://jobright.ai/jobs/info/6b11d90dd9699dd7c0d8f610?utm_campaign=1065&utm_source=git)** | Eastern PA | Remote | Dec 25 |
 | **[Newell Brands](https://www.newellbrands.com/)** | **[2027 Newell Brands Intern- eCommerce](https://jobright.ai/jobs/info/6afeb12a97dcc4fc8dca6c26?utm_campaign=1065&utm_source=git)** | Hoboken, New Jersey, United States | On Site | Dec 25 |
@@ -129,12 +130,12 @@ For a complete list, click the following sortable link below:
 | **[Klick](https://www.klick.com)** | **[Media Planning Coordinator, Summer 2027](https://jobright.ai/jobs/info/6b0f854730338aab090abd69?utm_campaign=1065&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 24 |
 | **[Antenna Group](http://www.antennagroup.com/)** | **[Climate & Energy Communications Intern](https://jobright.ai/jobs/info/6b1b5bae33da2cbc90ec75cc?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 24 |
 | **[Crocs, Inc.](http://www.crocs.com)** | **[Global Merchandising Intern Job Details / Crocs, Inc.](https://jobright.ai/jobs/info/6b10164a2359c0f0a54e819d?utm_campaign=1065&utm_source=git)** | Broomfield, CO, United States | Hybrid | Dec 24 |
-| **[HealthCorps](https://www.HealthCorps.org)** | **[Teens Make Health Happen Marketing & Communications Internship at HealthCorps](https://jobright.ai/jobs/info/6b22fdee93b485be5434392d?utm_campaign=1065&utm_source=git)** | Houston, TX, United States | Hybrid | Dec 24 |
-| ↳ | **[Teens Make Health Happen Marketing & Communications Internship](https://jobright.ai/jobs/info/6b0f3d1631395938f8c3f640?utm_campaign=1065&utm_source=git)** | Philadelphia, PA, United States | Hybrid | Dec 24 |
-| ↳ | **[Teens Make Health Happen Marketing & Communications Internship Palm Beach County](https://jobright.ai/jobs/info/6a502b73fc327f422fef8162?utm_campaign=1065&utm_source=git)** | West Palm Beach, FL, United States | Hybrid | Dec 24 |
-| ↳ | **[Teens Make Health Happen Marketing & Communications Internship](https://jobright.ai/jobs/info/6b2d5c031ed0bb05350711e0?utm_campaign=1065&utm_source=git)** | Egg Harbor Township, NJ, United States | Hybrid | Dec 24 |
-| ↳ | **[Teens Make Health Happen Marketing and Communication Internship](https://jobright.ai/jobs/info/6b0f3d2ee67c242f7793ff3c?utm_campaign=1065&utm_source=git)** | Tucson, AZ, United States | Hybrid | Dec 24 |
+| **[HealthCorps](https://www.HealthCorps.org)** | **[Teens Make Health Happen Marketing & Communications Internship](https://jobright.ai/jobs/info/6b2d5c031ed0bb05350711e0?utm_campaign=1065&utm_source=git)** | Egg Harbor Township, NJ, United States | Hybrid | Dec 24 |
 | ↳ | **[Teens Make Health Happen Marketing & Communications Internship](https://jobright.ai/jobs/info/6afe8658d1039435d0dcecdd?utm_campaign=1065&utm_source=git)** | Flagstaff, AZ, United States | Hybrid | Dec 24 |
+| ↳ | **[Teens Make Health Happen Marketing & Communications Internship Palm Beach County](https://jobright.ai/jobs/info/6a502b73fc327f422fef8162?utm_campaign=1065&utm_source=git)** | West Palm Beach, FL, United States | Hybrid | Dec 24 |
+| ↳ | **[Teens Make Health Happen Marketing & Communications Internship](https://jobright.ai/jobs/info/6b0f3d1631395938f8c3f640?utm_campaign=1065&utm_source=git)** | Philadelphia, PA, United States | Hybrid | Dec 24 |
+| ↳ | **[Teens Make Health Happen Marketing & Communications Internship at HealthCorps](https://jobright.ai/jobs/info/6b22fdee93b485be5434392d?utm_campaign=1065&utm_source=git)** | Houston, TX, United States | Hybrid | Dec 24 |
+| ↳ | **[Teens Make Health Happen Marketing and Communication Internship](https://jobright.ai/jobs/info/6b0f3d2ee67c242f7793ff3c?utm_campaign=1065&utm_source=git)** | Tucson, AZ, United States | Hybrid | Dec 24 |
 | **[Sandhills Global](https://www.sandhills.com/)** | **[Bilingual Spanish Marketing Intern](https://jobright.ai/jobs/info/6b0104e2f6ef85c61a50e412?utm_campaign=1065&utm_source=git)** | Lincoln, NE, United States | On Site | Dec 24 |
 | **[Valeo](http://www.valeo.com/en/)** | **[Marketing Intern (Year-Round)](https://jobright.ai/jobs/info/6ab9e7ab3a2ec87116e2944c?utm_campaign=1065&utm_source=git)** | Auburn Hills, Michigan, United States | On Site | Dec 24 |
 | **[StandardAero](http://www.standardaero.com)** | **[Marketing Intern (Summer)](https://jobright.ai/jobs/info/6abbeecab23c6fb2b81a3e88?utm_campaign=1065&utm_source=git)** | Scottsdale, AZ, United States | On Site | Dec 24 |
@@ -156,5 +157,4 @@ For a complete list, click the following sortable link below:
 | ↳ | **[Marketing Intern – TQL Gear Shop (Summer 2027)](https://jobright.ai/jobs/info/6b0745ca08b131a5c6579304?utm_campaign=1065&utm_source=git)** | Cincinnati, OH, United States | On Site | Dec 24 |
 | **[ROCKWOOL Group](https://www.rockwoolgroup.com/)** | **[Marketing Intern](https://jobright.ai/jobs/info/6af3493c80020ca3a8973fa0?utm_campaign=1065&utm_source=git)** | Houston, TX, United States | On Site | Dec 24 |
 | **[Guardant Health](http://guardanthealth.com)** | **[Consumer Marketing Intern](https://jobright.ai/jobs/info/6b2ceb0da4f4b6d2639c1256?utm_campaign=1065&utm_source=git)** | Palo Alto, CA, United States | Hybrid | Dec 24 |
-| **[Nordson Corporation](http://www.nordson.com)** | **[Marketing Intern](https://jobright.ai/jobs/info/6ad76f9c3dc655658d8ec32b?utm_campaign=1065&utm_source=git)** | Clinton, SC, United States | On Site | Dec 24 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
