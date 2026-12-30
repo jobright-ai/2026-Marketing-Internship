@@ -57,6 +57,7 @@ For a complete list, click the following sortable link below:
 
 | Company | Job Title | Location | Work Model | Date Posted |
 | ----- | --------- |  --------- | ---- | ------- |
+| **[GoZuwee](https://gozuwee.com)** | **[Marketing Intern (Paid, Part Time, Summer 2027)](https://jobright.ai/jobs/info/6b34c0cf8c97ce6de297a25b?utm_campaign=1065&utm_source=git)** | California, United States | Remote | Dec 30 |
 | **[DeVry University](http://www.devry.edu)** | **[FWS Student Worker III, Off Campus (Social Media & Marketing Intern)](https://jobright.ai/jobs/info/6b34a64c7705faf5cbe8ed37?utm_campaign=1065&utm_source=git)** | Dallas, TX, United States | Remote | Dec 29 |
 | **[DC Water](https://dcwater.com/)** | **[103000-063:Summer Intern, Communications](https://jobright.ai/jobs/info/6b34a32829124bfbce9be925?utm_campaign=1065&utm_source=git)** | Washington, DC, United States | On Site | Dec 29 |
 | **[Lifetime Reserve Artistry Collective](www.lifetimereserve.co)** | **[Chief of Marketing Intern — WWO ALGOS](https://jobright.ai/jobs/info/6b34886e266ae79a6dd83ea1?utm_campaign=1065&utm_source=git)** | Austin, TX, United States | Hybrid | Dec 29 |
@@ -75,7 +76,7 @@ For a complete list, click the following sortable link below:
 | **[ai.moms™](https://aimoms.ai/)** | **[Social Media Intern](https://jobright.ai/jobs/info/6b344f427705faf5cbe8defd?utm_campaign=1065&utm_source=git)** | New York, NY, United States | Remote | Dec 29 |
 | **[Walgreens](https://www.walgreens.com)** | **[Marketing Intern, Digital &amp; Loyalty](https://jobright.ai/jobs/info/6b3441f88a2fac6e2201dbca?utm_campaign=1065&utm_source=git)** | Deerfield, IL, United States | On Site | Dec 29 |
 | **[Chartway Credit Union](https://chartway.com)** | **[Summer Internship - Lifecycle Marketing & Automation](https://jobright.ai/jobs/info/6b2d7af1baa602310700ce3b?utm_campaign=1065&utm_source=git)** | Virginia Beach, VA, United States | On Site | Dec 29 |
-| **[The Church of Jesus Christ of Latter-day Saints](https://www.lds.org)** | **[Social Media Strategy Intern](https://jobright.ai/jobs/info/6b34094f29124bfbce9bc6e6?utm_campaign=1065&utm_source=git)** | Salt Lake City, UT, United States | Hybrid | Dec 29 |
+| **[The Church of Jesus Christ of Latter-day Saints](https://www.lds.org)** | **[Social Media Strategy Intern](https://jobright.ai/jobs/info/6b3412afcf95b79b8de64fcd?utm_campaign=1065&utm_source=git)** | Salt Lake City, UT, United States | Hybrid | Dec 29 |
 | **[Kerry](https://www.kerry.com/)** | **[Marketing Intern](https://jobright.ai/jobs/info/6b341f217705faf5cbe8d13f?utm_campaign=1065&utm_source=git)** | Beloit, WI, United States | On Site | Dec 29 |
 | **[North Carolina Department of Agriculture and Consumer Services](http://ncagr.gov)** | **[Communications Intern](https://jobright.ai/jobs/info/6b3434af8c97ce6de2978bc1?utm_campaign=1065&utm_source=git)** | Houston, TX, United States | On Site | Dec 29 |
 | ↳ | **[COMMUNICATIONS STUDENT INTERN/STUDENT WORKER](https://jobright.ai/jobs/info/6b3434ad266ae79a6dd82f80?utm_campaign=1065&utm_source=git)** | Baton Rouge, LA, United States | On Site | Dec 29 |
@@ -120,12 +121,12 @@ For a complete list, click the following sortable link below:
 | **[Cohen & Steers](http://www.cohenandsteers.com/)** | **[Summer Associate, Corporate Communications](https://jobright.ai/jobs/info/6b33c4f68a2fac6e2201b153?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 29 |
 | **[Mi-Jack Products](http://www.mi-jack.com/)** | **[Spring 2027 - Corporate Communications Intern](https://jobright.ai/jobs/info/6afe3f680324c008a17e5c98?utm_campaign=1065&utm_source=git)** | Markham, Illinois, United States | On Site | Dec 29 |
 | **[NEXA Ventures](nexaventuresatl.com)** | **[Direct Marketing Intern](https://jobright.ai/jobs/info/6b33bd0529124bfbce9bac8e?utm_campaign=1065&utm_source=git)** | Sandy Springs, GA, United States | On Site | Dec 29 |
-| **[D.R. Horton](http://drhorton.com)** | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6ab4c62e3362fb9a8705f0a5?utm_campaign=1065&utm_source=git)** | Smyrna, Delaware, United States | On Site | Dec 29 |
-| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6afe63de4ab3081626ab12b9?utm_campaign=1065&utm_source=git)** | Knoxville, TN, United States | On Site | Dec 29 |
-| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6aa177e60ffb3d4fea6b4dec?utm_campaign=1065&utm_source=git)** | Florida, United States | On Site | Dec 29 |
-| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6ab4b2a13362fb9a8705ef19?utm_campaign=1065&utm_source=git)** | Greenville, South Carolina, United States | On Site | Dec 29 |
-| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6aba995f7220f52e62ae724e?utm_campaign=1065&utm_source=git)** | Mason, OH, United States | On Site | Dec 29 |
+| **[D.R. Horton](http://drhorton.com)** | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6aa177e13272060a8e3efe84?utm_campaign=1065&utm_source=git)** | Knoxville, TN, United States | On Site | Dec 29 |
+| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6aea55154f991d64376cd146?utm_campaign=1065&utm_source=git)** | Smyrna, Delaware, United States | On Site | Dec 29 |
 | ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6abfe9708ff3fb9b3bc798ad?utm_campaign=1065&utm_source=git)** | High Point, North Carolina, United States | On Site | Dec 29 |
+| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6aba995f7220f52e62ae724e?utm_campaign=1065&utm_source=git)** | Mason, OH, United States | On Site | Dec 29 |
+| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6aa1781f500b01124c77cca9?utm_campaign=1065&utm_source=git)** | Florida, United States | On Site | Dec 29 |
+| ↳ | **[Summer 2027 Marketing Intern](https://jobright.ai/jobs/info/6ac0337fd9621c5b28396eba?utm_campaign=1065&utm_source=git)** | Greenville, South Carolina, United States | On Site | Dec 29 |
 | **[15Wins](https://www.15wins.com)** | **[Sales And Marketing Intern](https://jobright.ai/jobs/info/6b33aa8029124bfbce9ba9a3?utm_campaign=1065&utm_source=git)** | New York, NY, United States | Hybrid | Dec 29 |
 | **[Drive](thisisdrive.com)** | **[Spring Marketing Intern](https://jobright.ai/jobs/info/6b32ca7b253dbcd7bb02b882?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 29 |
 | ↳ | **[Spring Intern Wanted-Marketing Department](https://jobright.ai/jobs/info/6b2039bfa3e8a71b2c7df3e6?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 29 |
@@ -145,16 +146,15 @@ For a complete list, click the following sortable link below:
 | **[Computers 4 People](https://www.computers4people.org)** | **[Social Impact Intern](https://jobright.ai/jobs/info/6b33c454266ae79a6dd808b2?utm_campaign=1065&utm_source=git)** | Hoboken, NJ, United States | On Site | Dec 29 |
 | **[City of Orlando Careers](https://www.governmentjobs.com/careers/orlando)** | **[Social Media & Communications Intern](https://jobright.ai/jobs/info/6b2ae510fa9450e2fd07ce48?utm_campaign=1065&utm_source=git)** | Orlando, FL, United States | On Site | Dec 28 |
 | **[Sports Endeavors](http://sportsendeavors.com)** | **[Experiential Marketing Internship (Summer 2027)](https://jobright.ai/jobs/info/6b33517276ff64cd1eb53d14?utm_campaign=1065&utm_source=git)** | Hillsborough, North Carolina, United States | On Site | Dec 28 |
-| **[Mall of America](https://www.mallofamerica.com)** | **[Experiential Events Intern - Spring 2027](https://jobright.ai/jobs/info/6b33ffe67705faf5cbe8c6e1?utm_campaign=1065&utm_source=git)** | Bloomington, MN, United States | On Site | Dec 28 |
-| ↳ | **[Marketing Intern - Spring 2027](https://jobright.ai/jobs/info/6b33ffe829124bfbce9bc3d6?utm_campaign=1065&utm_source=git)** | Bloomington, MN, United States | On Site | Dec 28 |
+| **[Mall of America](https://www.mallofamerica.com)** | **[Marketing Intern - Spring 2027](https://jobright.ai/jobs/info/6b33ffe829124bfbce9bc3d6?utm_campaign=1065&utm_source=git)** | Bloomington, MN, United States | On Site | Dec 28 |
+| ↳ | **[Experiential Events Intern - Spring 2027](https://jobright.ai/jobs/info/6b33ffe67705faf5cbe8c6e1?utm_campaign=1065&utm_source=git)** | Bloomington, MN, United States | On Site | Dec 28 |
 | ↳ | **[Digital Marketing Intern - Spring 2027](https://jobright.ai/jobs/info/6b33ffe08a2fac6e2201c6ea?utm_campaign=1065&utm_source=git)** | Bloomington, MN, United States | On Site | Dec 28 |
-| ↳ | **[Corporate Social Responsibility Intern - Spring 2027](https://jobright.ai/jobs/info/6b33ffef7705faf5cbe8c6e3?utm_campaign=1065&utm_source=git)** | Bloomington, MN, United States | On Site | Dec 28 |
 | ↳ | **[Marketing Intern - Spring 2027](https://jobright.ai/jobs/info/6b3405b78a2fac6e2201c902?utm_campaign=1065&utm_source=git)** | Bloomington, MN, United States | On Site | Dec 28 |
+| ↳ | **[Corporate Social Responsibility Intern - Spring 2027](https://jobright.ai/jobs/info/6b33ffef7705faf5cbe8c6e3?utm_campaign=1065&utm_source=git)** | Bloomington, MN, United States | On Site | Dec 28 |
 | **[Harris County](https://www.harriscountytx.gov/)** | **[Communications Intern](https://jobright.ai/jobs/info/6b343a5829124bfbce9bd70d?utm_campaign=1065&utm_source=git)** | Houston, TX 77098, United States | On Site | Dec 28 |
 | **[Gensler](http://www.gensler.com)** | **[Student Internship – Public Relations - New York – Summer 2027](https://jobright.ai/jobs/info/6b347824cf95b79b8de668da?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 28 |
 | ↳ | **[Student Internship – Marketing – New York – Summer 2027](https://jobright.ai/jobs/info/6b3478308c97ce6de29798bf?utm_campaign=1065&utm_source=git)** | New York, NY, United States | On Site | Dec 28 |
 | **[Creo Social Agency](www.creosocialagency.com)** | **[Social Media Marketing Intern](https://jobright.ai/jobs/info/6b3349ae8e18639b543895e0?utm_campaign=1065&utm_source=git)** | New York City metropolitan area, United States | On Site | Dec 28 |
 | **[Stellar Socials By Limitless](https://www.stellarsocialsbylimitless.com/)** | **[Events Marketing Intern ($200)](https://jobright.ai/jobs/info/6b33ff05cf95b79b8de64975?utm_campaign=1065&utm_source=git)** | Toronto, ON, Canada | Hybrid | Dec 28 |
 | **[County of Grey](https://grey.ca)** | **[Tourism Marketing Student Lead - Economic Development, Tourism & Culture](https://jobright.ai/jobs/info/6b337217266ae79a6dd7fc3b?utm_campaign=1065&utm_source=git)** | Owen Sound, ON, Canada | On Site | Dec 28 |
-| **[Uplane](https://uplane.com)** | **[AI Marketing Strategist Intern - San Francisco](https://jobright.ai/jobs/info/6b327733253dbcd7bb0261d5?utm_campaign=1065&utm_source=git)** | San Francisco, CA, United States | On Site | Dec 28 |
 <!-- Please leave a one line gap between this and the table TABLE_END (DO NOT CHANGE THIS LINE) -->
